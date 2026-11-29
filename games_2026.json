@@ -1123946,13 +1123946,16 @@
     "inningInfo": "9회초",
     "liveState": {
       "pitcher": "Aidan Torpey",
-      "batter": "Guillermo Rosario",
+      "batter": "Daunte Stuart",
       "pitcherPid": "mlb:800792",
-      "batterPid": "mlb:806518",
-      "ball": 0,
+      "batterPid": "mlb:690715",
+      "ball": 1,
       "strike": 1,
-      "out": 0,
-      "bases": []
+      "out": 1,
+      "bases": [
+        1,
+        2
+      ]
     }
   },
   {
@@ -1123966,7 +1123969,7 @@
     "timeTbd": false,
     "gameId": "WOMENFRIENDLY_ESPN_401930956",
     "status": "live",
-    "matchPeriod": "후반 71'",
+    "matchPeriod": "후반 76'",
     "homeScore": 3,
     "awayScore": 0,
     "scorers": {
@@ -1123995,6 +1123998,17 @@
         }
       ],
       "away": []
+    },
+    "cards": {
+      "home": [],
+      "away": [
+        {
+          "n": "Katana Norman",
+          "type": "Y",
+          "m": 75,
+          "pid": "espn:5334550"
+        }
+      ]
     }
   },
   {
@@ -1124011,12 +1124025,20 @@
     "phaseCode": "T8",
     "leg": 2,
     "homeAggregateScore": 0,
-    "awayAggregateScore": 0,
-    "matchPeriod": "후반 69'",
+    "awayAggregateScore": 1,
+    "matchPeriod": "후반 71'",
     "homeScore": 0,
-    "awayScore": 0,
+    "awayScore": 1,
     "cards": {
-      "home": [],
+      "home": [
+        {
+          "n": "Edwin Cerrillo",
+          "type": "Y",
+          "m": 68,
+          "pid": "espn:286198",
+          "nat": "USA"
+        }
+      ],
       "away": [
         {
           "n": "Fidel Ambríz",
@@ -1124031,6 +1124053,18 @@
           "m": 49,
           "pid": "espn:79608",
           "nat": "Argentina"
+        }
+      ]
+    },
+    "scorers": {
+      "home": [],
+      "away": [
+        {
+          "n": "Luca Orellano",
+          "m": 70,
+          "pk": true,
+          "nat": "Argentina",
+          "pid": "espn:276305"
         }
       ]
     },
