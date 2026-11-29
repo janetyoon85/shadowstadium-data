@@ -1123748,12 +1123748,12 @@
     "inningInfo": "7회말",
     "liveState": {
       "pitcher": "Gerardo Lopez",
-      "batter": "Chavez Young",
+      "batter": "Albert Fabian",
       "pitcherPid": "mlb:825751",
-      "batterPid": "mlb:669945",
-      "ball": 0,
-      "strike": 0,
-      "out": 0,
+      "batterPid": "mlb:683546",
+      "ball": 1,
+      "strike": 1,
+      "out": 2,
       "bases": []
     }
   },
@@ -1123770,18 +1123770,16 @@
     "status": "live",
     "homeScore": 7,
     "awayScore": 7,
-    "inningInfo": "8회말",
+    "inningInfo": "9회초",
     "liveState": {
-      "pitcher": "Edwin Fierro",
-      "batter": "Dayson Croes",
-      "pitcherPid": "mlb:616623",
-      "batterPid": "mlb:806401",
+      "pitcher": "Yoan López",
+      "batter": "Roberto Valenzuela",
+      "pitcherPid": "mlb:661255",
+      "batterPid": "mlb:672438",
       "ball": 0,
-      "strike": 2,
-      "out": 1,
-      "bases": [
-        1
-      ]
+      "strike": 0,
+      "out": 0,
+      "bases": []
     }
   },
   {
@@ -1123814,15 +1123812,16 @@
     "inningInfo": "8회초",
     "liveState": {
       "pitcher": "Isaac Jimenez",
-      "batter": "Rosman Verdugo",
+      "batter": "J.P. Martínez",
       "pitcherPid": "mlb:645799",
-      "batterPid": "mlb:698916",
+      "batterPid": "mlb:679881",
       "ball": 0,
-      "strike": 3,
-      "out": 1,
+      "strike": 0,
+      "out": 2,
       "bases": [
         1,
-        2
+        2,
+        3
       ]
     }
   },
@@ -1123981,60 +1123980,16 @@
     "status": "live",
     "homeScore": 1,
     "awayScore": 12,
-    "inningInfo": "5회말",
+    "inningInfo": "6회초",
     "liveState": {
-      "pitcher": "Frank Martinez",
-      "batter": "Junhyeok Yun",
-      "pitcherPid": "mlb:808347",
-      "batterPid": "mlb:845188",
-      "ball": 3,
-      "strike": 1,
-      "out": 1,
-      "bases": [
-        1,
-        2
-      ]
-    }
-  },
-  {
-    "date": "2026-11-29",
-    "time": "11:00",
-    "league": "HONDURAS",
-    "venueId": "dyn_4ur6kw",
-    "home": "인디펜디엔테 시구아테페케",
-    "away": "플라텐세",
-    "stadium": "Estadio Municipal Carlos Miranda",
-    "timeTbd": false,
-    "gameId": "HONDURAS_ESPN_401926704",
-    "status": "live",
-    "matchPeriod": "후반 79'",
-    "homeScore": 2,
-    "awayScore": 2,
-    "scorers": {
-      "home": [
-        {
-          "n": "Eduardo Andrés Peñaloza",
-          "m": 39,
-          "pid": "espn:3120768"
-        },
-        {
-          "n": "Sendel Cruz",
-          "m": 70,
-          "pid": "espn:235960"
-        }
-      ],
-      "away": [
-        {
-          "n": "Maynor Arzú",
-          "m": 42,
-          "pid": "espn:362696"
-        },
-        {
-          "n": "Eduardo Urbina",
-          "m": 64,
-          "pid": "espn:360011"
-        }
-      ]
+      "pitcher": "Josh Guyer",
+      "batter": "Victor Cardoza",
+      "pitcherPid": "mlb:626927",
+      "batterPid": "mlb:808282",
+      "ball": 1,
+      "strike": 2,
+      "out": 0,
+      "bases": []
     }
   },
   {
@@ -1124048,7 +1124003,7 @@
     "timeTbd": false,
     "gameId": "WOMENFRIENDLY_ESPN_401930956",
     "status": "live",
-    "matchPeriod": "전반 29'",
+    "matchPeriod": "전반 34'",
     "homeScore": 2,
     "awayScore": 0,
     "scorers": {
@@ -1124088,11 +1124043,23 @@
     "leg": 2,
     "homeAggregateScore": 0,
     "awayAggregateScore": 0,
-    "matchPeriod": "전반 32'",
+    "matchPeriod": "전반 33'",
     "homeScore": 0,
     "awayScore": 0,
     "l1H": 0,
-    "l1A": 0
+    "l1A": 0,
+    "cards": {
+      "home": [],
+      "away": [
+        {
+          "n": "Fidel Ambríz",
+          "type": "Y",
+          "m": 32,
+          "pid": "espn:298860",
+          "nat": "Mexico"
+        }
+      ]
+    }
   },
   {
     "date": "2026-11-29",
@@ -1125821,6 +1125788,47 @@
     "awayAggregateScore": 2,
     "l1H": 1,
     "l1A": 2
+  },
+  {
+    "date": "2026-11-30",
+    "time": "11:00",
+    "league": "HONDURAS",
+    "venueId": "dyn_4ur6kw",
+    "home": "인디펜디엔테 시구아테페케",
+    "away": "플라텐세",
+    "stadium": "Estadio Municipal Carlos Miranda",
+    "timeTbd": false,
+    "gameId": "HONDURAS_ESPN_401926704",
+    "status": "live",
+    "matchPeriod": "후반 84'",
+    "homeScore": 2,
+    "awayScore": 2,
+    "scorers": {
+      "home": [
+        {
+          "n": "Eduardo Andrés Peñaloza",
+          "m": 39,
+          "pid": "espn:3120768"
+        },
+        {
+          "n": "Sendel Cruz",
+          "m": 70,
+          "pid": "espn:235960"
+        }
+      ],
+      "away": [
+        {
+          "n": "Maynor Arzú",
+          "m": 42,
+          "pid": "espn:362696"
+        },
+        {
+          "n": "Eduardo Urbina",
+          "m": 64,
+          "pid": "espn:360011"
+        }
+      ]
+    }
   },
   {
     "date": "2026-11-30",
