@@ -44,13 +44,21 @@ jobs:
         run: node scripts/backfill-venue-photos-extra.mjs
         continue-on-error: true
 
+      - name: 농구 구장 좌표·이름·도시 다국어(새 구장 자동 — FIBA 대표팀 경기장 등, 2026-11-30)
+        run: |
+          node scripts/build-basketball-venue-coords.mjs
+          node scripts/build-basketball-venue-coords-osm.mjs
+          node scripts/build-basketball-venue-i18n.mjs
+          node scripts/build-basketball-venue-city-i18n.mjs
+        continue-on-error: true
+
       - name: 농구 구장 국가(국기) 백필
         run: node scripts/backfill-bk-venue-country.mjs
 
       - name: Check for changes
         id: changes
         run: |
-          if [[ -n "$(git status --porcelain venue-photos.json venue-photos-commons-tried.json venues-meta.json venue-name-en.json venue-country.json venue-photos-tsdb-cooldown.json venue-photos-extra-tried.json)" ]]; then
+          if [[ -n "$(git status --porcelain venue-photos.json venue-photos-commons-tried.json venues-meta.json venue-name-en.json venue-country.json venue-photos-tsdb-cooldown.json venue-photos-extra-tried.json basketball/venue-coords.json basketball/venue-i18n.json basketball/venue-city-i18n.json)" ]]; then
             echo "changed=true" >> $GITHUB_OUTPUT
           else
             echo "changed=false" >> $GITHUB_OUTPUT
@@ -61,7 +69,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add venue-photos.json venue-photos-commons-tried.json venues-meta.json venue-name-en.json venue-country.json venue-photos-tsdb-cooldown.json venue-photos-extra-tried.json
+          git add venue-photos.json venue-photos-commons-tried.json venues-meta.json venue-name-en.json venue-country.json venue-photos-tsdb-cooldown.json venue-photos-extra-tried.json basketball/venue-coords.json basketball/venue-i18n.json basketball/venue-city-i18n.json
           git commit -m "chore(data): 경기장 사진 백필 ($(date +'%Y-%m-%d %H:%M'))"
           for i in $(seq 1 20); do
             if git push; then
