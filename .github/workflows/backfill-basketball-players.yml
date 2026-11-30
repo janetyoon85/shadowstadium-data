@@ -29,6 +29,10 @@ jobs:
           node-version: '20'
       - name: Run basketball player info backfill
         run: node scripts/backfill-basketball-players.mjs
+
+      - name: FIBA 농구 국가대표 선수 프로필(생년월일·신장·국적 — 위키데이터 매칭의 열쇠, 2026-11-30)
+        run: node scripts/backfill-basketball-fiba-players.mjs
+        continue-on-error: true
       - name: Fill B.LEAGUE / EuroLeague / Wikidata profiles (2026-11-20)
         run: node scripts/backfill-basketball-extra-info.mjs
         env:
