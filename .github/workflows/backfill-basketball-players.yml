@@ -37,12 +37,16 @@ jobs:
         run: node scripts/backfill-basketball-extra-info.mjs
         env:
           BK_EXTRA_BUDGET: '250'
+      - name: FIBA 대표팀 선수 ↔ 소속 클럽 선수 연결(사진·포지션·이름 다국어 복사, 2026-11-30)
+        run: node scripts/link-fiba-players.mjs
+        continue-on-error: true
       - name: Commit and push
         run: |
-          if [[ -z "$(git status --porcelain basketball/player-info.json basketball/player-info-extra.json basketball/api-cooldown.json ops-ledger)" ]]; then exit 0; fi
+          if [[ -z "$(git status --porcelain basketball/player-info.json basketball/player-wd.json basketball/fiba-link.json player-photos.json basketball/player-info-extra.json basketball/api-cooldown.json ops-ledger)" ]]; then exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add basketball/player-info.json
+          for f in basketball/player-wd.json basketball/fiba-link.json player-photos.json; do if [ -f "$f" ]; then git add "$f"; fi; done
           if [ -f basketball/player-info-extra.json ]; then git add basketball/player-info-extra.json; fi
           if [ -f basketball/api-cooldown.json ]; then git add basketball/api-cooldown.json; fi
           git add ops-ledger 2>/dev/null || true
