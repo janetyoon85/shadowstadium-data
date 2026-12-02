@@ -139,7 +139,7 @@
     ],
     "homeNats": [],
     "awayNats": [
-      null
+      "Italy"
     ],
     "homeANats": [],
     "awayANats": [
@@ -147,7 +147,7 @@
     ],
     "homePids": [],
     "awayPids": [
-      null
+      "espn:384367"
     ],
     "homeAPids": [],
     "homePks": [],
@@ -256,28 +256,40 @@
     "r": 1
   },
   "x8pxw3G6vP79K59": {
-    "homeAssists": [],
+    "homeAssists": [
+      null
+    ],
     "awayAssists": [
       null,
       null
     ],
-    "homeNats": [],
+    "homeNats": [
+      "Republic of Ireland"
+    ],
     "awayNats": [
       "Republic of Ireland",
       "England"
     ],
-    "homeANats": [],
+    "homeANats": [
+      null
+    ],
     "awayANats": [
       null,
       null
     ],
-    "homePids": [],
+    "homePids": [
+      "espn:406350"
+    ],
     "awayPids": [
       "espn:220683",
       "espn:418350"
     ],
-    "homeAPids": [],
-    "homePks": [],
+    "homeAPids": [
+      null
+    ],
+    "homePks": [
+      false
+    ],
     "awayPks": [
       false,
       false
@@ -303,9 +315,9 @@
       "Scotland"
     ],
     "awayNats": [
-      "Scotland",
-      "Wales",
-      "England"
+      null,
+      null,
+      null
     ],
     "homeANats": [
       null
@@ -319,9 +331,9 @@
       "espn:308606"
     ],
     "awayPids": [
-      "espn:388850",
-      "espn:133463",
-      "espn:304274"
+      null,
+      null,
+      null
     ],
     "homeAPids": [
       null
@@ -344,24 +356,36 @@
     "r": 1
   },
   "xP58uvssKW1mCsU": {
-    "homeAssists": [],
+    "homeAssists": [
+      null
+    ],
     "awayAssists": [
       null
     ],
-    "homeNats": [],
+    "homeNats": [
+      "Scotland"
+    ],
     "awayNats": [
       "Austria"
     ],
-    "homeANats": [],
+    "homeANats": [
+      null
+    ],
     "awayANats": [
       null
     ],
-    "homePids": [],
+    "homePids": [
+      "espn:317785"
+    ],
     "awayPids": [
       "espn:274022"
     ],
-    "homeAPids": [],
-    "homePks": [],
+    "homeAPids": [
+      null
+    ],
+    "homePks": [
+      false
+    ],
     "awayPks": [
       true
     ],
@@ -376,6 +400,7 @@
     "homeAssists": [
       null,
       null,
+      null,
       null
     ],
     "awayAssists": [
@@ -384,12 +409,14 @@
     "homeNats": [
       "Portugal",
       "Burkina Faso",
-      "Scotland"
+      "Scotland",
+      "Portugal"
     ],
     "awayNats": [
       "Morocco"
     ],
     "homeANats": [
+      null,
       null,
       null,
       null
@@ -400,7 +427,8 @@
     "homePids": [
       "espn:405624",
       "espn:315335",
-      "espn:178894"
+      "espn:178894",
+      "espn:405624"
     ],
     "awayPids": [
       "espn:408153"
@@ -408,12 +436,14 @@
     "homeAPids": [
       null,
       null,
+      null,
       null
     ],
     "homePks": [
       true,
       false,
-      false
+      false,
+      true
     ],
     "awayPks": [
       false
@@ -469,45 +499,98 @@
   "LE1rkofZUpGda5H": {
     "homeAssists": [
       null,
+      null,
       null
     ],
     "awayAssists": [
+      null,
       null
     ],
     "homeNats": [
       "Germany",
+      "Germany",
       "Germany"
     ],
     "awayNats": [
-      "Portugal"
+      "Portugal",
+      "Germany"
     ],
     "homeANats": [
+      null,
       null,
       null
     ],
     "awayANats": [
+      null,
       null
     ],
     "homePids": [
       "espn:274887",
+      "espn:359793",
       "espn:359793"
     ],
     "awayPids": [
-      "espn:291629"
+      "espn:291629",
+      "espn:281122"
     ],
     "homeAPids": [
+      null,
       null,
       null
     ],
     "homePks": [
       true,
+      false,
       false
+    ],
+    "awayPks": [
+      false,
+      false
+    ],
+    "awayAPids": [
+      null,
+      null
+    ],
+    "final": false,
+    "sv": 5,
+    "r": 1
+  },
+  "tsAxJ0qltVB7Kzh": {
+    "homeAssists": [
+      null
+    ],
+    "awayAssists": [
+      "Morgan Gibbs-White"
+    ],
+    "homeNats": [
+      "Scotland"
+    ],
+    "awayNats": [
+      "England"
+    ],
+    "homeANats": [
+      null
+    ],
+    "awayANats": [
+      "England"
+    ],
+    "homePids": [
+      "espn:193010"
+    ],
+    "awayPids": [
+      "espn:241253"
+    ],
+    "homeAPids": [
+      null
+    ],
+    "homePks": [
+      true
     ],
     "awayPks": [
       false
     ],
     "awayAPids": [
-      null
+      "espn:243396"
     ],
     "final": false,
     "sv": 5,
@@ -556,7 +639,7 @@
     "awayAPids": [
       "espn:290207"
     ],
-    "final": false,
+    "final": true,
     "sv": 5,
     "r": 1
   },
@@ -603,48 +686,7 @@
     "awayAPids": [
       null
     ],
-    "final": false,
-    "sv": 5,
-    "r": 1
-  },
-  "tsAxJ0qltVB7Kzh": {
-    "homeAssists": [
-      null
-    ],
-    "awayAssists": [
-      "Morgan Gibbs-White"
-    ],
-    "homeNats": [
-      "Scotland"
-    ],
-    "awayNats": [
-      "England"
-    ],
-    "homeANats": [
-      null
-    ],
-    "awayANats": [
-      "England"
-    ],
-    "homePids": [
-      "espn:193010"
-    ],
-    "awayPids": [
-      "espn:241253"
-    ],
-    "homeAPids": [
-      null
-    ],
-    "homePks": [
-      true
-    ],
-    "awayPks": [
-      false
-    ],
-    "awayAPids": [
-      "espn:243396"
-    ],
-    "final": false,
+    "final": true,
     "sv": 5,
     "r": 1
   },
@@ -1436,7 +1478,7 @@
     "awayAPids": [],
     "final": true,
     "sv": 5,
-    "at": 1796246892283,
+    "at": 1796247193842,
     "r": 1
   },
   "724wMeuMUD4nmXL": {
@@ -4039,7 +4081,7 @@
     "awayAPids": [],
     "final": true,
     "sv": 5,
-    "at": 1796246893958,
+    "at": 1796247195796,
     "r": 1
   },
   "U3tVuSiLWqILXKH": {
