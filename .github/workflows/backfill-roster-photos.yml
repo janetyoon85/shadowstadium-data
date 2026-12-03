@@ -41,6 +41,8 @@ jobs:
       - name: Backfill roster photos
         env:
           ROSTER_PHOTO_BUDGET: ${{ github.event.inputs.budget || '700' }}
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          DISCORD_WEBHOOK_URL_AUTO: ${{ secrets.DISCORD_WEBHOOK_URL_AUTO }}
         run: node scripts/backfill-roster-photos.mjs
 
       - name: Apply face veto
