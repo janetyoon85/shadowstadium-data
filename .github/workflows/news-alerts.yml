@@ -1,0 +1,67 @@
+name: News Alerts
+
+# 스포츠 뉴스 알림(2026-12-04) — 30분마다 구독자가 있는 (지역·종목)의 뉴스 RSS 를 보고 알림 1건을 고른다(하루 종목당 2건·3시간 간격·현지 08~22시).
+# 상태 sent-news.json 은 이 워크플로만 쓰는 파일이다(워크플로 커밋 목록에 빠지면 중복 발송 — stale-espn-state 사고 참고).
+
+on:
+  schedule:
+    - cron: '7,37 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: news-alerts
+  cancel-in-progress: false
+
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Fetch crawler code (private)
+        uses: ./.github/actions/fetch-code
+        with:
+          token: ${{ secrets.PRIVATE_DATA_TOKEN }}
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Install deps
+        run: npm ci
+
+      - name: Send news alerts
+        env:
+          FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+          FIREBASE_DATABASE_URL: ${{ vars.FIREBASE_DATABASE_URL }}
+        run: node scripts/notify-news.mjs
+
+      - name: Commit sent state
+        if: ${{ !cancelled() }}
+        timeout-minutes: 4
+        run: |
+          F="sent-news.json"
+          git add $F
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # 이 파일은 이 워크플로만 쓴다 — 내 것으로 덮어쓴다(원격 최신으로 리셋한 뒤 복사해 커밋·푸시, 충돌이 날 수 없다).
+          rm -rf "$RUNNER_TEMP/mine" && mkdir -p "$RUNNER_TEMP/mine" && cp $F "$RUNNER_TEMP/mine/"
+          for i in $(seq 1 10); do
+            timeout 60 git fetch -q origin main && git reset -q --hard origin/main \
+              && cp "$RUNNER_TEMP/mine/$F" $F \
+              && git add $F \
+              && { git diff --cached --quiet && exit 0; git commit -q -m "chore(news): update sent state [skip ci]" && timeout 60 git push -q origin main && exit 0; } \
+              || sleep $((RANDOM % 10 + 1))
+          done
+          echo "::error::Failed to push news state"
+          exit 1
