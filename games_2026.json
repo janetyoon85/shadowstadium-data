@@ -1145079,7 +1145079,7 @@
     "status": "live",
     "homeScore": 9,
     "awayScore": 0,
-    "matchPeriod": "후반 90'+4'",
+    "matchPeriod": "후반 90'+5'",
     "scorers": {
       "home": [
         {
@@ -1145154,8 +1145154,7 @@
           "n": "Shekiera Martinez",
           "type": "Y",
           "m": 56,
-          "pid": "espn:374905",
-          "nat": "Germany"
+          "pid": "espn:374905"
         }
       ],
       "away": [
@@ -1145181,7 +1145180,7 @@
     "status": "live",
     "homeScore": 2,
     "awayScore": 1,
-    "matchPeriod": "후반 51'",
+    "matchPeriod": "후반 53'",
     "scorers": {
       "home": [
         {
@@ -1145198,7 +1145197,14 @@
           "pid": "espn:331481"
         }
       ],
-      "away": []
+      "away": [
+        {
+          "n": "Sophie Braun",
+          "m": 48,
+          "og": true,
+          "pid": "espn:313734"
+        }
+      ]
     },
     "cards": {
       "home": [
@@ -1145235,13 +1145241,15 @@
     "inningInfo": "1회초",
     "liveState": {
       "pitcher": "Abdiel Mendoza",
-      "batter": "Herlis Rodriguez",
+      "batter": "Omar Alfonzo",
       "pitcherPid": "mlb:665959",
-      "batterPid": "mlb:607439",
+      "batterPid": "mlb:692657",
       "ball": 0,
-      "strike": 0,
-      "out": 0,
-      "bases": []
+      "strike": 1,
+      "out": 2,
+      "bases": [
+        1
+      ]
     }
   },
   {
@@ -1145260,13 +1145268,16 @@
     "inningInfo": "1회초",
     "liveState": {
       "pitcher": "Yorman Gómez",
-      "batter": "Edward Olivares",
+      "batter": "Carlos Pérez",
       "pitcherPid": "mlb:691414",
-      "batterPid": "mlb:658668",
+      "batterPid": "mlb:656024",
       "ball": 0,
-      "strike": 0,
-      "out": 0,
-      "bases": []
+      "strike": 1,
+      "out": 1,
+      "bases": [
+        1,
+        2
+      ]
     }
   },
   {
@@ -1145282,15 +1145293,15 @@
     "status": "live",
     "homeScore": 0,
     "awayScore": 0,
-    "inningInfo": "1회초",
+    "inningInfo": "1회말",
     "liveState": {
-      "pitcher": "Richard Gallardo",
-      "batter": "Símon Muzziotti",
-      "pitcherPid": "mlb:682620",
-      "batterPid": "mlb:665922",
-      "ball": 3,
+      "pitcher": "Henry Centeno",
+      "batter": "Leobaldo Piña",
+      "pitcherPid": "mlb:605636",
+      "batterPid": "mlb:600951",
+      "ball": 1,
       "strike": 1,
-      "out": 2,
+      "out": 1,
       "bases": []
     }
   },
@@ -1145306,16 +1145317,16 @@
     "gameId": "LVBP_MLBSTATS_869942",
     "status": "live",
     "homeScore": 0,
-    "awayScore": 0,
+    "awayScore": 1,
     "inningInfo": "1회초",
     "liveState": {
       "pitcher": "Luis Palacios",
-      "batter": "Jackson Chourio",
+      "batter": "Aron Estrada",
       "pitcherPid": "mlb:672712",
-      "batterPid": "mlb:694192",
-      "ball": 1,
-      "strike": 1,
-      "out": 0,
+      "batterPid": "mlb:800406",
+      "ball": 0,
+      "strike": 0,
+      "out": 1,
       "bases": []
     }
   },
@@ -1145332,7 +1145343,7 @@
     "status": "live",
     "homeScore": 0,
     "awayScore": 0,
-    "matchPeriod": "전반 10'",
+    "matchPeriod": "전반 11'",
     "cards": {
       "home": [
         {
@@ -1146920,18 +1146931,6 @@
     "date": "2026-12-06",
     "time": "09:00",
     "league": "LMP",
-    "venueId": "coloso_del_pacifico_tepic",
-    "home": "하과레스 데 나야리트",
-    "away": "베나도스 데 마사틀란",
-    "stadium": "Coloso del Pacifico",
-    "timeTbd": false,
-    "gameId": "LMP_MLBSTATS_850348",
-    "status": "scheduled"
-  },
-  {
-    "date": "2026-12-06",
-    "time": "09:00",
-    "league": "LMP",
     "venueId": "estadio_panamericano_zapopan",
     "home": "차로스 데 할리스코",
     "away": "토마테로스 데 쿨리아칸",
@@ -1146995,6 +1146994,18 @@
     "l1H": 3,
     "l1A": 2,
     "l1s": 1
+  },
+  {
+    "date": "2026-12-06",
+    "time": "10:00",
+    "league": "LMP",
+    "venueId": "coloso_del_pacifico_tepic",
+    "home": "하과레스 데 나야리트",
+    "away": "베나도스 데 마사틀란",
+    "stadium": "Coloso del Pacifico",
+    "timeTbd": false,
+    "gameId": "LMP_MLBSTATS_850348",
+    "status": "scheduled"
   },
   {
     "date": "2026-12-06",
@@ -1147080,18 +1147091,6 @@
     "stadium": "Estadio Nido de los Aguilas",
     "timeTbd": false,
     "gameId": "LMP_MLBSTATS_850340",
-    "status": "scheduled"
-  },
-  {
-    "date": "2026-12-06",
-    "time": "11:30",
-    "league": "LMP",
-    "venueId": "coloso_del_pacifico_tepic",
-    "home": "하과레스 데 나야리트",
-    "away": "베나도스 데 마사틀란",
-    "stadium": "Coloso del Pacifico",
-    "timeTbd": true,
-    "gameId": "LMP_MLBSTATS_850336",
     "status": "scheduled"
   },
   {
@@ -1148329,6 +1148328,18 @@
     "awayAggregateScore": 0,
     "l1H": 0,
     "l1A": 0
+  },
+  {
+    "date": "2026-12-07",
+    "time": "11:30",
+    "league": "LMP",
+    "venueId": "coloso_del_pacifico_tepic",
+    "home": "하과레스 데 나야리트",
+    "away": "베나도스 데 마사틀란",
+    "stadium": "Coloso del Pacifico",
+    "timeTbd": true,
+    "gameId": "LMP_MLBSTATS_850336",
+    "status": "scheduled"
   },
   {
     "date": "2026-12-07",
