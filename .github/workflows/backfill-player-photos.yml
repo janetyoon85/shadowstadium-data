@@ -35,6 +35,14 @@ jobs:
         with:
           node-version: '20'
 
+      - name: Load match-maps from private repo
+        env:
+          PRIV_TOKEN: ${{ secrets.MM_PRIVATE_TOKEN }}
+        run: |
+          # 경기 지도는 비공개 저장소에 둔다(2026-12-04). 읽기 실패하면 빈 상태로 이어 달리지 않게 여기서 멈춘다.
+          git clone --depth 1 "https://x-access-token:${PRIV_TOKEN}@github.com/janetyoon85/shadowstadium-private.git" /tmp/priv
+          rm -rf match-maps && cp -r /tmp/priv/match-maps match-maps
+
       - name: Run player photos backfill
         run: node scripts/backfill-player-photos.mjs
 
