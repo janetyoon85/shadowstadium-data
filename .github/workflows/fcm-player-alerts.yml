@@ -63,18 +63,20 @@ jobs:
         if: ${{ !cancelled() }}  # 2026-11-14: 발송 단계가 실패해도 보낸 기록은 반드시 저장 — 건너뛰면 다음 실행이 같은 알림(경기 시작 등)을 다시 보낸다
         timeout-minutes: 4  # 2026-10-26: git 이 응답 없이 멈추면(서버 쪽 지연) 이 단계가 10분까지 흐름을 막았다 — 짧게 끊고 다음 실행이 이어가게 한다
         run: |
-          FILES="sent-player-alerts.json sent-bk-alerts.json sent-team-final.json sent-team-highlights.json sent-team-live.json sent-player-clips.json sent-cheer-events.json sent-bigday.json"
-          git add $FILES
+          FILES="sent-player-alerts.json sent-bk-alerts.json sent-team-final.json sent-team-highlights.json sent-team-live.json sent-player-clips.json sent-cheer-events.json sent-bigday.json sent-pre-lineups.json"
+          ONE="pre-lineups.json"  # 경기 전 선발 명단 — 이 루프만 쓰는 파일이라 합집합 병합(배열이 겹쳐 늘어남) 대신 내 것으로 덮어쓴다
+          git add $FILES $ONE
           git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           # 1분 주기(2026-10-26)에서 줄 단위 rebase 가 큰 JSON 에서 충돌해 저장이 20번 모두 실패했다(알림 중복 발송 위험).
           # 기록은 추가만 되므로: 내 파일을 따로 두고 → 원격 최신으로 리셋 → 합집합으로 합쳐 → 커밋·푸시. 충돌이 날 수 없다.
-          rm -rf "$RUNNER_TEMP/mine" && mkdir -p "$RUNNER_TEMP/mine" && cp $FILES "$RUNNER_TEMP/mine/"
+          rm -rf "$RUNNER_TEMP/mine" && mkdir -p "$RUNNER_TEMP/mine" && cp $FILES $ONE "$RUNNER_TEMP/mine/"
           for i in $(seq 1 20); do
             timeout 60 git fetch -q origin main && git reset -q --hard origin/main \
               && node scripts/merge-sent-state.mjs "$RUNNER_TEMP/mine" $FILES \
-              && git add $FILES \
+              && cp "$RUNNER_TEMP/mine/$ONE" $ONE \
+              && git add $FILES $ONE \
               && { git diff --cached --quiet && exit 0; git commit -q -m "chore(player-alerts): update sent state [skip ci]" && timeout 60 git push -q origin main && exit 0; } \
               || sleep $((RANDOM % 10 + 1))
           done
