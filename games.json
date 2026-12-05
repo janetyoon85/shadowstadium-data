@@ -399849,7 +399849,7 @@
     "stadium": "한신 고시엔 구장",
     "timeTbd": false,
     "gameId": "20260608RTHS0",
-    "status": "scheduled"
+    "status": "cancelled"
   },
   {
     "date": "2026-06-09",
@@ -1150593,7 +1150593,7 @@
     "status": "live",
     "homeScore": 3,
     "awayScore": 3,
-    "matchPeriod": "후반 90'+4'",
+    "matchPeriod": "후반 90'+5'",
     "cards": {
       "home": [
         {
@@ -1150618,7 +1150618,16 @@
           "nat": "Norway"
         }
       ],
-      "away": []
+      "away": [
+        {
+          "n": "Tomas Nemcik",
+          "type": "Y",
+          "m": 90,
+          "x": 4,
+          "pid": "espn:304964",
+          "nat": "Slovakia"
+        }
+      ]
     },
     "scorers": {
       "home": [
@@ -1150915,7 +1150924,7 @@
     "stadium": "Mohammed VI Football Academy",
     "timeTbd": false,
     "gameId": "WWCQPLAYOFF_ESPN_401932295",
-    "status": "live",
+    "status": "completed",
     "homeScore": 0,
     "awayScore": 7,
     "matchPeriod": "후반 90'+6'",
@@ -1150974,7 +1150983,7 @@
     "status": "live",
     "awayScore": 1,
     "homeScore": 2,
-    "matchPeriod": "후반 67'",
+    "matchPeriod": "후반 68'",
     "scorers": {
       "home": [
         {
@@ -1151040,7 +1151049,7 @@
     "status": "live",
     "awayScore": 0,
     "homeScore": 0,
-    "matchPeriod": "후반 71'"
+    "matchPeriod": "후반 72'"
   },
   {
     "date": "2026-12-06",
@@ -1151055,7 +1151064,7 @@
     "status": "live",
     "awayScore": 0,
     "homeScore": 2,
-    "matchPeriod": "후반 71'",
+    "matchPeriod": "후반 73'",
     "cards": {
       "home": [
         {
@@ -1151090,7 +1151099,7 @@
     "status": "live",
     "awayScore": 3,
     "homeScore": 0,
-    "matchPeriod": "후반 68'",
+    "matchPeriod": "후반 70'",
     "scorers": {
       "home": [],
       "away": [
@@ -1151164,7 +1151173,7 @@
     "status": "live",
     "awayScore": 3,
     "homeScore": 0,
-    "matchPeriod": "후반 55'",
+    "matchPeriod": "후반 56'",
     "scorers": {
       "home": [],
       "away": [
@@ -1151288,14 +1151297,23 @@
     "homeScore": 0,
     "awayScore": 1,
     "matchPeriod": "전반 28'",
-    "scorers": {
-      "home": [],
+    "cards": {
+      "home": [
+        {
+          "n": "Ercan Kara",
+          "type": "Y",
+          "m": 28,
+          "pid": "espn:302234",
+          "nat": "Austria"
+        }
+      ],
       "away": [
         {
-          "n": "Miguel Freckleton",
-          "m": 21,
-          "nat": "England",
-          "pid": "espn:354730"
+          "n": "Melayro Bogarde",
+          "type": "Y",
+          "m": 28,
+          "pid": "espn:290638",
+          "nat": "Suriname"
         }
       ]
     }
