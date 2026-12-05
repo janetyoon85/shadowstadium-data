@@ -399849,7 +399849,7 @@
     "stadium": "한신 고시엔 구장",
     "timeTbd": false,
     "gameId": "20260608RTHS0",
-    "status": "cancelled"
+    "status": "scheduled"
   },
   {
     "date": "2026-06-09",
@@ -1141648,9 +1141648,9 @@
         {
           "n": "카라스코",
           "m": 90,
-          "pk": true,
           "nat": "Belgium",
-          "pid": "espn:174893"
+          "pid": "espn:174893",
+          "pk": true
         }
       ],
       "away": []
@@ -1142874,7 +1142874,7 @@
       "away": []
     },
     "assistsChecked": true,
-    "assistsAt": 1796474132268
+    "assistsAt": 1796481336883
   },
   {
     "date": "2026-12-04",
@@ -1143756,7 +1143756,7 @@
       ]
     },
     "assistsChecked": true,
-    "assistsAt": 1796474198761
+    "assistsAt": 1796481455553
   },
   {
     "date": "2026-12-05",
@@ -1146030,9 +1146030,9 @@
         {
           "n": "저메인",
           "m": 80,
+          "pk": true,
           "nat": "Japan",
-          "pid": "espn:259038",
-          "pk": true
+          "pid": "espn:259038"
         },
         {
           "n": "저메인",
@@ -1147086,17 +1147086,17 @@
         {
           "n": "랭크셔",
           "m": 88,
-          "nat": "England",
-          "pid": "espn:349181"
+          "pid": "espn:349181",
+          "nat": "England"
         }
       ],
       "away": [
         {
           "n": "브루스터",
           "m": 3,
+          "pid": "espn:255765",
           "a": "Bobby Clark",
           "nat": "England",
-          "pid": "espn:255765",
           "aNat": "England",
           "apid": "espn:330607"
         }
@@ -1147226,9 +1147226,9 @@
         {
           "n": "모이세스 카이세도",
           "m": 17,
+          "pid": "espn:289877",
           "a": "Pedro Neto",
           "nat": "Ecuador",
-          "pid": "espn:289877",
           "aNat": "Portugal",
           "apid": "espn:256115"
         },
@@ -1147243,8 +1147243,8 @@
           "m": 87,
           "a": "Moisés Caicedo",
           "nat": "Brazil",
-          "pid": "espn:376481",
           "aNat": "Ecuador",
+          "pid": "espn:376481",
           "apid": "espn:289877"
         }
       ],
@@ -1147370,8 +1147370,7 @@
           "n": "Owen Mwamba",
           "type": "Y",
           "m": 32,
-          "pid": "espn:386142",
-          "nat": "Zambia"
+          "pid": "espn:386142"
         }
       ],
       "away": [
@@ -1147379,8 +1147378,7 @@
           "n": "Prince Sousou",
           "type": "R",
           "m": 67,
-          "pid": "espn:359003",
-          "nat": "Congo"
+          "pid": "espn:359003"
         }
       ]
     },
@@ -1147442,7 +1147440,7 @@
     "status": "live",
     "awayScore": 2,
     "homeScore": 1,
-    "matchPeriod": "후반 78'",
+    "matchPeriod": "후반 32'",
     "scorers": {
       "home": [
         {
@@ -1147487,7 +1147485,7 @@
     "status": "live",
     "homeScore": 0,
     "awayScore": 1,
-    "matchPeriod": "후반 77'",
+    "matchPeriod": "후반 79'",
     "scorers": {
       "home": [],
       "away": [
@@ -1147528,6 +1147526,13 @@
           "m": 60,
           "pid": "espn:275141",
           "nat": "Türkiye"
+        },
+        {
+          "n": "David Bates",
+          "type": "Y",
+          "m": 78,
+          "pid": "espn:190262",
+          "nat": "Scotland"
         }
       ],
       "away": [
@@ -1147650,7 +1147655,7 @@
     "timeTbd": false,
     "gameId": "SOUTHAFRICA_ESPN_401901999",
     "status": "live",
-    "matchPeriod": "후반 47'",
+    "matchPeriod": "후반 49'",
     "homeScore": 0,
     "awayScore": 0
   },
@@ -1147665,7 +1147670,7 @@
     "timeTbd": false,
     "gameId": "SOUTHAFRICA_ESPN_401901995",
     "status": "live",
-    "matchPeriod": "후반 48'",
+    "matchPeriod": "후반 50'",
     "homeScore": 1,
     "awayScore": 2,
     "scorers": {
@@ -1147715,9 +1147720,20 @@
     "timeTbd": false,
     "gameId": "INDIA_ESPN_401925398",
     "status": "live",
-    "matchPeriod": "전반 35'",
+    "matchPeriod": "전반 37'",
     "homeScore": 0,
-    "awayScore": 0
+    "awayScore": 1,
+    "scorers": {
+      "home": [],
+      "away": [
+        {
+          "n": "Jamie Maclaren",
+          "m": 35,
+          "nat": "Australia",
+          "pid": "espn:187777"
+        }
+      ]
+    }
   },
   {
     "date": "2026-12-05",
@@ -1147731,8 +1147747,22 @@
     "gameId": "xt62ugOsplp772L",
     "status": "live",
     "awayScore": 0,
-    "matchPeriod": "전반 32'",
-    "homeScore": 1
+    "homeScore": 1,
+    "matchPeriod": "전반 31'",
+    "scorers": {
+      "home": [
+        {
+          "n": "구스타보 바렐라",
+          "m": 29,
+          "a": "Ricardo Mangas",
+          "nat": "Portugal",
+          "pid": "espn:384482",
+          "aNat": "Portugal",
+          "apid": "espn:259871"
+        }
+      ],
+      "away": []
+    }
   },
   {
     "date": "2026-12-05",
@@ -1147745,9 +1147775,9 @@
     "timeTbd": false,
     "gameId": "zwkqydtF3P1U75f",
     "status": "live",
-    "homeScore": 0,
     "awayScore": 0,
-    "matchPeriod": "전반 6'"
+    "homeScore": 0,
+    "matchPeriod": "전반 5'"
   },
   {
     "date": "2026-12-05",
@@ -1147760,9 +1147790,23 @@
     "timeTbd": false,
     "gameId": "cPO824kcZgoCnWR",
     "status": "live",
-    "homeScore": 0,
     "awayScore": 1,
-    "matchPeriod": "전반 5'"
+    "homeScore": 0,
+    "matchPeriod": "전반 5'",
+    "scorers": {
+      "home": [],
+      "away": [
+        {
+          "n": "모야",
+          "m": 4,
+          "a": "Shuto Machino",
+          "nat": "Germany",
+          "pid": "espn:408539",
+          "aNat": "Japan",
+          "apid": "espn:271352"
+        }
+      ]
+    }
   },
   {
     "date": "2026-12-05",
@@ -1147775,8 +1147819,8 @@
     "timeTbd": false,
     "gameId": "zf1ciM7yhdiY12a",
     "status": "live",
-    "homeScore": 0,
     "awayScore": 0,
+    "homeScore": 0,
     "matchPeriod": "전반 4'"
   },
   {
@@ -1147790,9 +1147834,23 @@
     "timeTbd": false,
     "gameId": "WjzVHwU5nbGG0LB",
     "status": "live",
-    "homeScore": 0,
     "awayScore": 1,
-    "matchPeriod": "전반 5'"
+    "homeScore": 0,
+    "matchPeriod": "전반 5'",
+    "scorers": {
+      "home": [],
+      "away": [
+        {
+          "n": "티에츠",
+          "m": 2,
+          "a": "Stefan Posch",
+          "nat": "Germany",
+          "pid": "espn:234376",
+          "aNat": "Austria",
+          "apid": "espn:238906"
+        }
+      ]
+    }
   },
   {
     "date": "2026-12-05",
@@ -1147805,8 +1147863,8 @@
     "timeTbd": false,
     "gameId": "4Ts1QKgHtgJeVj7",
     "status": "live",
-    "homeScore": 0,
     "awayScore": 0,
+    "homeScore": 0,
     "matchPeriod": "전반 5'"
   },
   {
@@ -1147820,7 +1147878,7 @@
     "timeTbd": false,
     "gameId": "RUSSIA_ESPN_401879785",
     "status": "live",
-    "matchPeriod": "전반 2'",
+    "matchPeriod": "전반 4'",
     "homeScore": 0,
     "awayScore": 0
   },
