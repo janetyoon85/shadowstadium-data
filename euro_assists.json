@@ -1,17 +1,29 @@
 {
   "hHZ4wIv0HXpGT5L": {
     "homeAssists": [],
-    "awayAssists": [],
+    "awayAssists": [
+      null
+    ],
     "homeNats": [],
-    "awayNats": [],
+    "awayNats": [
+      "England"
+    ],
     "homeANats": [],
-    "awayANats": [],
+    "awayANats": [
+      null
+    ],
     "homePids": [],
-    "awayPids": [],
+    "awayPids": [
+      "espn:293347"
+    ],
     "homeAPids": [],
     "homePks": [],
-    "awayPks": [],
-    "awayAPids": [],
+    "awayPks": [
+      false
+    ],
+    "awayAPids": [
+      null
+    ],
     "final": false,
     "sv": 5,
     "r": 1
@@ -76,25 +88,31 @@
   },
   "9xi6dzEjedjt6fp": {
     "homeAssists": [
-      "Andrei Ratiu"
+      "Andrei Ratiu",
+      null
     ],
     "awayAssists": [],
     "homeNats": [
+      "Spain",
       "Spain"
     ],
     "awayNats": [],
     "homeANats": [
-      "Romania"
+      "Romania",
+      null
     ],
     "awayANats": [],
     "homePids": [
-      "espn:260740"
+      "espn:260740",
+      "espn:125200"
     ],
     "awayPids": [],
     "homeAPids": [
-      "espn:287224"
+      "espn:287224",
+      null
     ],
     "homePks": [
+      false,
       false
     ],
     "awayPks": [],
@@ -142,27 +160,39 @@
     "homeAssists": [
       "Nico Elvedi"
     ],
-    "awayAssists": [],
+    "awayAssists": [
+      "Jack Clarke"
+    ],
     "homeNats": [
       "England"
     ],
-    "awayNats": [],
+    "awayNats": [
+      "Portugal"
+    ],
     "homeANats": [
       "Switzerland"
     ],
-    "awayANats": [],
+    "awayANats": [
+      "England"
+    ],
     "homePids": [
       "espn:197717"
     ],
-    "awayPids": [],
+    "awayPids": [
+      "espn:256607"
+    ],
     "homeAPids": [
       "espn:212237"
     ],
     "homePks": [
       false
     ],
-    "awayPks": [],
-    "awayAPids": [],
+    "awayPks": [
+      false
+    ],
+    "awayAPids": [
+      "espn:269343"
+    ],
     "final": false,
     "sv": 5,
     "r": 1
@@ -211,7 +241,7 @@
   "0mbXWUfoShK8NP3": {
     "homeAssists": [],
     "awayAssists": [
-      "Kieffer Moore"
+      "Felix Myhre"
     ],
     "homeNats": [],
     "awayNats": [
@@ -219,11 +249,11 @@
     ],
     "homeANats": [],
     "awayANats": [
-      "Wales"
+      "Norway"
     ],
     "homePids": [],
     "awayPids": [
-      "espn:269288"
+      "espn:347415"
     ],
     "homeAPids": [],
     "homePks": [],
@@ -231,7 +261,7 @@
       false
     ],
     "awayAPids": [
-      "espn:189605"
+      "espn:251618"
     ],
     "final": false,
     "sv": 5,
@@ -580,6 +610,7 @@
       null,
       null,
       null,
+      null,
       null
     ],
     "homeNats": [
@@ -591,13 +622,15 @@
       "Angola",
       "Angola",
       "Netherlands",
-      "Mali"
+      "Mali",
+      "Saudi Arabia"
     ],
     "homeANats": [
       null,
       null
     ],
     "awayANats": [
+      null,
       null,
       null,
       null,
@@ -613,7 +646,8 @@
       "espn:259154",
       "espn:259154",
       "espn:195847",
-      "espn:396763"
+      "espn:396763",
+      "espn:329133"
     ],
     "homeAPids": [
       null,
@@ -628,6 +662,7 @@
       false,
       true,
       false,
+      false,
       false
     ],
     "awayAPids": [
@@ -635,54 +670,8 @@
       null,
       null,
       null,
+      null,
       null
-    ],
-    "final": false,
-    "sv": 5,
-    "r": 1
-  },
-  "zwkqydtF3P1U75f": {
-    "homeAssists": [
-      "Emmanuel Latte Lath"
-    ],
-    "awayAssists": [
-      null,
-      "Albert Grønbæk"
-    ],
-    "homeNats": [
-      "Serbia"
-    ],
-    "awayNats": [
-      "Portugal",
-      "Argentina"
-    ],
-    "homeANats": [
-      null
-    ],
-    "awayANats": [
-      null,
-      "Denmark"
-    ],
-    "homePids": [
-      "espn:341441"
-    ],
-    "awayPids": [
-      "espn:88865",
-      "espn:284835"
-    ],
-    "homeAPids": [
-      "espn:242439"
-    ],
-    "homePks": [
-      false
-    ],
-    "awayPks": [
-      true,
-      false
-    ],
-    "awayAPids": [
-      null,
-      "espn:297750"
     ],
     "final": false,
     "sv": 5,
@@ -865,6 +854,53 @@
     ],
     "awayAPids": [
       "espn:331057"
+    ],
+    "final": true,
+    "sv": 5,
+    "r": 1
+  },
+  "zwkqydtF3P1U75f": {
+    "homeAssists": [
+      "Emmanuel Latte Lath"
+    ],
+    "awayAssists": [
+      null,
+      "Albert Grønbæk"
+    ],
+    "homeNats": [
+      "Serbia"
+    ],
+    "awayNats": [
+      "Portugal",
+      "Argentina"
+    ],
+    "homeANats": [
+      null
+    ],
+    "awayANats": [
+      null,
+      "Denmark"
+    ],
+    "homePids": [
+      "espn:341441"
+    ],
+    "awayPids": [
+      "espn:88865",
+      "espn:284835"
+    ],
+    "homeAPids": [
+      "espn:242439"
+    ],
+    "homePks": [
+      false
+    ],
+    "awayPks": [
+      true,
+      false
+    ],
+    "awayAPids": [
+      null,
+      "espn:297750"
     ],
     "final": true,
     "sv": 5,
@@ -4337,7 +4373,7 @@
     "awayAPids": [],
     "final": true,
     "sv": 5,
-    "at": 1796488148615,
+    "at": 1796488444398,
     "r": 1
   },
   "724wMeuMUD4nmXL": {
@@ -6940,7 +6976,7 @@
     "awayAPids": [],
     "final": true,
     "sv": 5,
-    "at": 1796488150239,
+    "at": 1796488445977,
     "r": 1
   },
   "U3tVuSiLWqILXKH": {
