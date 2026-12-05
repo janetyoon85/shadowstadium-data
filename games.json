@@ -399849,7 +399849,7 @@
     "stadium": "한신 고시엔 구장",
     "timeTbd": false,
     "gameId": "20260608RTHS0",
-    "status": "scheduled"
+    "status": "cancelled"
   },
   {
     "date": "2026-06-09",
@@ -1148569,7 +1148569,7 @@
     "status": "live",
     "awayScore": 2,
     "homeScore": 3,
-    "matchPeriod": "후반 90'+2'",
+    "matchPeriod": "후반 90'+4'",
     "scorers": {
       "home": [
         {
@@ -1148635,6 +1148635,14 @@
           "m": 74,
           "pid": "espn:359218",
           "nat": "England"
+        },
+        {
+          "n": "Alex Robertson",
+          "type": "Y",
+          "m": 90,
+          "x": 3,
+          "pid": "espn:311181",
+          "nat": "Australia"
         }
       ],
       "away": [
@@ -1148672,7 +1148680,7 @@
     "stadium": "더 밸리",
     "timeTbd": false,
     "gameId": "20US52qbNq8IbQf",
-    "status": "live",
+    "status": "completed",
     "awayScore": 1,
     "homeScore": 2,
     "matchPeriod": "후반 90'+5'",
@@ -1148746,7 +1148754,7 @@
     "stadium": "캐로 로드",
     "timeTbd": false,
     "gameId": "0mbXWUfoShK8NP3",
-    "status": "live",
+    "status": "completed",
     "awayScore": 1,
     "homeScore": 1,
     "matchPeriod": "후반 90'+5'",
@@ -1148769,6 +1148777,28 @@
           "nat": "Gabon"
         }
       ]
+    },
+    "scorers": {
+      "home": [
+        {
+          "n": "Ruairi McConville",
+          "m": 73,
+          "pid": "espn:328008",
+          "a": "Harry Darling",
+          "apid": "espn:246922",
+          "aNat": "England"
+        }
+      ],
+      "away": [
+        {
+          "n": "Lewis O'Brien",
+          "m": 61,
+          "pid": "espn:269288",
+          "a": "Kieffer Moore",
+          "apid": "espn:189605",
+          "aNat": "Wales"
+        }
+      ]
     }
   },
   {
@@ -1148784,7 +1148814,7 @@
     "status": "live",
     "awayScore": 2,
     "homeScore": 0,
-    "matchPeriod": "후반 90'+6'",
+    "matchPeriod": "후반 90'+8'",
     "scorers": {
       "home": [],
       "away": [
@@ -1148837,6 +1148867,14 @@
           "m": 62,
           "pid": "espn:255481",
           "nat": "St Kitts and Nevis"
+        },
+        {
+          "n": "Ebrima Adams",
+          "type": "Y",
+          "m": 90,
+          "x": 5,
+          "pid": "espn:199193",
+          "nat": "Gambia"
         }
       ],
       "away": []
@@ -1148989,7 +1149027,7 @@
     "stadium": "바이탈리티 스타디움",
     "timeTbd": false,
     "gameId": "7aqQ6QRsgumxRwV",
-    "status": "live",
+    "status": "completed",
     "awayScore": 2,
     "homeScore": 0,
     "matchPeriod": "후반 90'+6'",
@@ -1149137,60 +1149175,70 @@
     "stadium": "빌라 파크",
     "timeTbd": false,
     "gameId": "gruoPTxKEv0QF6P",
-    "status": "live",
+    "status": "completed",
     "awayScore": 3,
-    "homeScore": 2,
+    "homeScore": 3,
     "matchPeriod": "후반 90'+6'",
     "scorers": {
       "home": [
         {
-          "n": "알리손",
+          "n": "Alysson",
           "m": 79,
-          "nat": "Brazil",
           "pid": "espn:382839"
         },
         {
-          "n": "조메니 마조",
+          "n": "Brian Madjo",
           "m": 84,
-          "a": "Ibrahim Mbaye",
-          "nat": "England",
           "pid": "espn:401451",
-          "aNat": "Senegal",
-          "apid": "espn:388522"
+          "a": "Ibrahim Mbaye",
+          "apid": "espn:388522",
+          "aNat": "Senegal"
+        },
+        {
+          "n": "Ibrahim Mbaye",
+          "m": 90,
+          "x": 5,
+          "pid": "espn:388522"
         }
       ],
       "away": [
         {
-          "n": "마테타",
+          "n": "Jean-Philippe Mateta",
           "m": 13,
+          "pid": "espn:241187",
           "a": "Axel Disasi",
-          "nat": "France",
-          "pid": "espn:241187",
-          "aNat": "France",
-          "apid": "espn:231718"
+          "apid": "espn:231718",
+          "aNat": "France"
         },
         {
-          "n": "예레미 피노",
+          "n": "Yéremy Pino",
           "m": 35,
-          "a": "Darío Osorio",
-          "nat": "Spain",
           "pid": "espn:297370",
-          "aNat": "Chile",
-          "apid": "espn:315668"
+          "a": "Darío Osorio",
+          "apid": "espn:315668",
+          "aNat": "Chile"
         },
         {
-          "n": "마테타",
+          "n": "Jean-Philippe Mateta",
           "m": 42,
-          "a": "Yéremy Pino",
-          "nat": "France",
           "pid": "espn:241187",
-          "aNat": "Spain",
-          "apid": "espn:297370"
+          "a": "Yéremy Pino",
+          "apid": "espn:297370",
+          "aNat": "Spain"
         }
       ]
     },
     "cards": {
-      "home": [],
+      "home": [
+        {
+          "n": "Ian Maatsen",
+          "type": "Y",
+          "m": 90,
+          "x": 4,
+          "pid": "espn:281125",
+          "nat": "Netherlands"
+        }
+      ],
       "away": [
         {
           "n": "Yéremy Pino",
@@ -1149243,7 +1149291,7 @@
     "status": "live",
     "homeScore": 1,
     "awayScore": 4,
-    "matchPeriod": "후반 90'+2'",
+    "matchPeriod": "후반 90'+1'",
     "scorers": {
       "home": [
         {
@@ -1149539,7 +1149587,7 @@
     "status": "live",
     "awayScore": 1,
     "homeScore": 2,
-    "matchPeriod": "후반 80'",
+    "matchPeriod": "후반 83'",
     "scorers": {
       "home": [
         {
@@ -1149574,7 +1149622,7 @@
     "status": "live",
     "awayScore": 0,
     "homeScore": 1,
-    "matchPeriod": "후반 66'",
+    "matchPeriod": "후반 68'",
     "scorers": {
       "home": [
         {
@@ -1149812,7 +1149860,7 @@
     "status": "live",
     "awayScore": 1,
     "homeScore": 0,
-    "matchPeriod": "전반종료",
+    "matchPeriod": "하프타임",
     "scorers": {
       "home": [],
       "away": [
@@ -1149942,7 +1149990,7 @@
     "gameId": "hHZ4wIv0HXpGT5L",
     "status": "live",
     "awayScore": 1,
-    "matchPeriod": "전반 36'",
+    "matchPeriod": "전반 41'",
     "homeScore": 0,
     "scorers": {
       "home": [],
@@ -1150000,7 +1150048,7 @@
     "gameId": "R6iKqC7F5AarBS0",
     "status": "live",
     "awayScore": 0,
-    "matchPeriod": "전반 17'",
+    "matchPeriod": "전반 19'",
     "homeScore": 2
   },
   {
