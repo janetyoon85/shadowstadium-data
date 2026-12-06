@@ -1155636,7 +1155636,7 @@
     "stadium": "Dimotiko Gipedo Neapolis Nikaias",
     "timeTbd": false,
     "gameId": "GREECE_ESPN_401896806",
-    "status": "live",
+    "status": "completed",
     "homeScore": 3,
     "awayScore": 1,
     "matchPeriod": "후반 90'+3'",
@@ -1155688,7 +1155688,9 @@
           "nat": "Romania"
         }
       ]
-    }
+    },
+    "assistsChecked": true,
+    "assistsAt": 1796568764893
   },
   {
     "date": "2026-12-06",
@@ -1155756,9 +1155758,9 @@
     "stadium": "Vodafone Park",
     "timeTbd": false,
     "gameId": "TURKEY_ESPN_401888230",
-    "status": "live",
+    "status": "completed",
     "matchPeriod": "후반 90'+1'",
-    "homeScore": 5,
+    "homeScore": 6,
     "awayScore": 2,
     "scorers": {
       "home": [
@@ -1155849,7 +1155851,9 @@
           "nat": "France"
         }
       ]
-    }
+    },
+    "assistsChecked": true,
+    "assistsAt": 1796568764670
   },
   {
     "date": "2026-12-06",
@@ -1155864,7 +1155868,7 @@
     "status": "live",
     "homeScore": 0,
     "awayScore": 0,
-    "matchPeriod": "후반 90'+4'",
+    "matchPeriod": "후반 90'+5'",
     "cards": {
       "home": [
         {
@@ -1156171,7 +1156175,7 @@
     "timeTbd": false,
     "gameId": "NORWAY_ESPN_401843501",
     "status": "live",
-    "matchPeriod": "후반 58'",
+    "matchPeriod": "후반 60'",
     "homeScore": 3,
     "awayScore": 1,
     "scorers": {
@@ -1156348,7 +1156352,61 @@
     "status": "live",
     "homeScore": 1,
     "awayScore": 2,
-    "matchPeriod": "하프타임"
+    "matchPeriod": "하프타임",
+    "scorers": {
+      "home": [
+        {
+          "n": "Federico Macheda",
+          "m": 12,
+          "pk": true,
+          "nat": "Italy",
+          "pid": "espn:123651"
+        }
+      ],
+      "away": [
+        {
+          "n": "Apóstolos Christópoulos",
+          "m": 26,
+          "nat": "Greece",
+          "pid": "espn:356489"
+        },
+        {
+          "n": "Jorge Pombo",
+          "m": 42,
+          "nat": "Spain",
+          "pid": "espn:217500"
+        }
+      ]
+    },
+    "cards": {
+      "home": [
+        {
+          "n": "Bruno Pérez",
+          "type": "Y",
+          "m": 41,
+          "pid": "espn:330456",
+          "nat": "Argentina"
+        },
+        {
+          "n": "Federico Macheda",
+          "type": "Y",
+          "m": 45,
+          "x": 3,
+          "pid": "espn:123651",
+          "nat": "Italy"
+        }
+      ],
+      "away": [
+        {
+          "n": "Clément Jolibois",
+          "type": "Y",
+          "m": 45,
+          "x": 3,
+          "pid": "espn:406422",
+          "nat": "France"
+        }
+      ]
+    }
   },
   {
     "date": "2026-12-06",
