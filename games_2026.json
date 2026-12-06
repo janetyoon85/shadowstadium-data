@@ -399849,7 +399849,7 @@
     "stadium": "한신 고시엔 구장",
     "timeTbd": false,
     "gameId": "20260608RTHS0",
-    "status": "cancelled"
+    "status": "scheduled"
   },
   {
     "date": "2026-06-09",
@@ -1149353,7 +1149353,7 @@
       ]
     },
     "assistsChecked": true,
-    "assistsAt": 1796570167242
+    "assistsAt": 1796577412327
   },
   {
     "date": "2026-12-06",
@@ -1151211,8 +1151211,8 @@
           "n": "클라우디오 브라가",
           "m": 61,
           "pid": "espn:405624",
-          "nat": "Portugal",
-          "pk": true
+          "pk": true,
+          "nat": "Portugal"
         },
         {
           "n": "르노",
@@ -1157311,22 +1157311,23 @@
     "status": "completed",
     "awayScore": 1,
     "homeScore": 1,
-    "matchPeriod": "후반 49'",
     "scorers": {
       "home": [
         {
-          "n": "Aymeric Laporte",
+          "n": "라포르테",
           "m": 51,
-          "pid": "espn:159317",
           "a": "Alex Berenguer",
-          "apid": "espn:209579",
-          "aNat": "Spain"
+          "nat": "Spain",
+          "pid": "espn:159317",
+          "aNat": "Spain",
+          "apid": "espn:209579"
         }
       ],
       "away": [
         {
-          "n": "Dean Huijsen",
+          "n": "딘 하이센",
           "m": 56,
+          "nat": "Spain",
           "pid": "espn:356000"
         }
       ]
@@ -1157417,7 +1157418,7 @@
     "status": "live",
     "homeScore": 2,
     "awayScore": 0,
-    "matchPeriod": "후반 82'",
+    "matchPeriod": "후반 83'",
     "cards": {
       "home": [
         {
@@ -1157476,7 +1157477,7 @@
     "status": "live",
     "homeScore": 1,
     "awayScore": 0,
-    "matchPeriod": "후반 84'",
+    "matchPeriod": "후반 85'",
     "cards": {
       "home": [
         {
@@ -1157544,7 +1157545,7 @@
     "timeTbd": false,
     "gameId": "PORTUGAL_ESPN_401885378",
     "status": "live",
-    "matchPeriod": "후반 84'",
+    "matchPeriod": "후반 85'",
     "homeScore": 2,
     "awayScore": 2,
     "scorers": {
@@ -1158074,7 +1158075,7 @@
     "status": "live",
     "homeScore": 2,
     "awayScore": 0,
-    "matchPeriod": "후반 58'",
+    "matchPeriod": "후반 59'",
     "cards": {
       "home": [],
       "away": [
@@ -1158117,7 +1158118,7 @@
     "status": "live",
     "awayScore": 1,
     "homeScore": 2,
-    "matchPeriod": "하프타임",
+    "matchPeriod": "전반종료",
     "scorers": {
       "home": [
         {
@@ -1158161,8 +1158162,37 @@
     "gameId": "n0Z00hFjTyDxDCC",
     "status": "live",
     "awayScore": 0,
-    "matchPeriod": "전반 45'+1'",
-    "homeScore": 3
+    "homeScore": 3,
+    "matchPeriod": "전반 45'",
+    "scorers": {
+      "home": [
+        {
+          "n": "오네예카",
+          "m": 13,
+          "nat": "Germany",
+          "pid": "espn:379180"
+        },
+        {
+          "n": "푸트쿠",
+          "m": 19,
+          "a": "Lukas Petkov",
+          "nat": "Germany",
+          "pid": "espn:306991",
+          "aNat": "Bulgaria",
+          "apid": "espn:310692"
+        },
+        {
+          "n": "푸트쿠",
+          "m": 41,
+          "a": "Nicolas Kristof",
+          "nat": "Germany",
+          "pid": "espn:306991",
+          "aNat": "Austria",
+          "apid": "espn:324021"
+        }
+      ],
+      "away": []
+    }
   },
   {
     "date": "2026-12-07",
@@ -1158176,8 +1158206,8 @@
     "gameId": "ra8ApCZeK3Ub66e",
     "status": "live",
     "awayScore": 0,
-    "matchPeriod": "전반 45'+1'",
     "homeScore": 1,
+    "matchPeriod": "전반 45'",
     "scorers": {
       "home": [
         {
@@ -1158231,7 +1158261,7 @@
     "timeTbd": false,
     "gameId": "RUSSIA_ESPN_401879789",
     "status": "live",
-    "matchPeriod": "전반 38'",
+    "matchPeriod": "전반 39'",
     "homeScore": 1,
     "awayScore": 0,
     "scorers": {
@@ -1158258,8 +1158288,8 @@
     "gameId": "04JD9K81V0HV7b7",
     "status": "live",
     "awayScore": 0,
-    "matchPeriod": "전반 14'",
-    "homeScore": 0
+    "homeScore": 0,
+    "matchPeriod": "전반 13'"
   },
   {
     "date": "2026-12-07",
@@ -1158278,7 +1158308,9 @@
     "awayAggregateScore": 1,
     "homeScore": 0,
     "awayScore": 0,
-    "matchPeriod": "전반 15'"
+    "matchPeriod": "전반 13'",
+    "l1H": 1,
+    "l1A": 1
   },
   {
     "date": "2026-12-07",
@@ -1158317,9 +1158349,9 @@
     "gameId": "Xg6248tmqPCppL3",
     "status": "live",
     "awayScore": 0,
-    "matchPeriod": "전반 6'",
-    "phaseCode": "T4",
-    "homeScore": 0
+    "homeScore": 0,
+    "matchPeriod": "전반 5'",
+    "phaseCode": "CSF"
   },
   {
     "date": "2026-12-07",
@@ -1158333,8 +1158365,8 @@
     "gameId": "yDFqOXR1rxJpqsX",
     "status": "live",
     "awayScore": 0,
-    "matchPeriod": "전반 16'",
-    "homeScore": 0
+    "homeScore": 0,
+    "matchPeriod": "전반 14'"
   },
   {
     "date": "2026-12-07",
