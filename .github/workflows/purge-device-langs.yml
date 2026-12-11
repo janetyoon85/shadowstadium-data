@@ -10,7 +10,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
 
 concurrency:
   group: purge-device-langs
@@ -38,11 +38,5 @@ jobs:
         env:
           FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
           FIREBASE_DATABASE_URL: ${{ vars.FIREBASE_DATABASE_URL }}
+          OPS_LEDGER_TOKEN: ${{ secrets.OPS_WRITE_TOKEN }}  # 상태는 비공개 저장소(state/)에 기록
         run: node scripts/purge-stale-device-langs.mjs
-      - name: Commit state
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add purge-device-state.json purge-device-summary.json 2>/dev/null || true
-          git diff --cached --quiet || git commit -m "chore(push): 기기 옛 구독 정리 상태"
-          for i in 1 2 3 4 5; do git push && break || { git pull --rebase --autostash -X theirs origin main; sleep 2; }; done
