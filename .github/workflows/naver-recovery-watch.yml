@@ -1,6 +1,6 @@
 name: naver-recovery-watch
 # 네이버 API 가 GitHub 호스티드 러너를 막은 동안(2026-10-26~) 30분마다 응답하는지 확인한다.
-# 응답이 돌아오면 Discord 로 한 번 알리고 이 워크플로우를 스스로 끈다. 크롤러는 pick-runner.yml 이 매 실행마다 알아서 고른다(NAS 우선)(docs/home-runner.md).
+# 응답이 돌아오면 Discord 로 한 번 알리고 이 워크플로우를 스스로 끈다. 크롤러는 pick-runner.yml 이 매 실행마다 알아서 고른다(NAS 우선)(비공개 저장소 ops/home-runner.md).
 on:
   schedule:
     - cron: '7,37 * * * *'
