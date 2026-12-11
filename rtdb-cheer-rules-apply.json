@@ -1,7 +1,8 @@
 {
- "at": "2026-12-11T01:42:04.947Z",
- "oldSha": "97673588a4",
+ "at": "2026-12-11T01:45:05.312Z",
+ "oldSha": "981db5397a",
  "rollback": false,
- "putStatus": 200,
- "result": "applied"
+ "putStatus": 400,
+ "result": "error",
+ "error": "규칙 쓰기 HTTP 400 {\n  \"error\" : \"109:107: Unexpected end of expression\\n\"\n}\n"
 }
