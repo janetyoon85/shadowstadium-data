@@ -37,14 +37,12 @@ concurrency:
 
 # 네이버 API 호환(Node TLS1.3 핸드셰이크 후 멈춤 회피) — scripts/lib/naver-tls.mjs
 env:
+  OPS_LEDGER_TOKEN: ${{ secrets.OPS_WRITE_TOKEN }}  # 운영 장부는 비공개 저장소에 기록(공개 저장소에 안 올림)
   NAVER_TLS12: '1'
   # 페일오버 신호(2026-10-30) — 이 크롤러가 끝날 때 네이버 요청 통계로 건강 상태를 이 파일에 기록한다(상태 전환·10분 하트비트에만 갱신).
   NAVER_HEALTH_FILE: naver-health.json
   # 분당 한도에 걸려도 요청을 버리지 않고 창이 비기를 기다려 전체 수집을 끝까지 한다(scripts/lib/naver-guard.mjs, 2026-10-28)
   NAVER_WAIT_MINUTE_BUDGET_S: '120'
-
-env:
-  OPS_LEDGER_TOKEN: ${{ secrets.OPS_WRITE_TOKEN }}  # 운영 장부는 비공개 저장소에 기록(공개 저장소에 안 올림)
 
 jobs:
   # 어느 러너에서 돌릴지 정한다(GitHub 서버에서 네이버가 응답하면 GitHub 서버, 아니면 집 PC) — .github/workflows/pick-runner.yml
