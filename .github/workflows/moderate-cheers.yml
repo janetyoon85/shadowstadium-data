@@ -39,6 +39,7 @@ jobs:
           FIREBASE_DATABASE_URL: ${{ vars.FIREBASE_DATABASE_URL }}
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
           DATA_ROOT: ${{ github.workspace }}
+          OPS_LEDGER_TOKEN: ${{ secrets.OPS_WRITE_TOKEN }}  # 상태는 비공개 저장소(state/)에 기록
         run: node scripts/moderate-cheers.mjs
 
       - name: Notify team rooms
@@ -53,7 +54,7 @@ jobs:
       - name: Commit state
         if: ${{ always() }}   # 앞 단계가 시간 초과로 끝나도 상태는 저장한다(저장이 빠지면 같은 응원 글 알림이 20분마다 반복된다)
         run: |
-          FILES="cheer-moderation-state.json sent-team-room.json team-rooms.json"
+          FILES="sent-team-room.json team-rooms.json"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           if [ -z "$(git status --porcelain -- $FILES)" ]; then exit 0; fi
