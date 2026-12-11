@@ -26,6 +26,9 @@ concurrency:
 env:
   NAVER_TLS12: '1'
 
+env:
+  OPS_LEDGER_TOKEN: ${{ secrets.OPS_WRITE_TOKEN }}  # 운영 장부는 비공개 저장소에 기록(공개 저장소에 안 올림)
+
 jobs:
   # 어느 러너에서 돌릴지 정한다(GitHub 서버에서 네이버가 응답하면 GitHub 서버, 아니면 집 PC) — .github/workflows/pick-runner.yml
   pick:
@@ -124,7 +127,7 @@ jobs:
       - name: Check for changes
         id: changes
         run: |
-          if [[ -n "$(git status --porcelain lineups.json lineup-subs.json lineups kleague-player-info.json baseball-player-info.json national-baseball-stats.json away-distance.json basketball/prestart.json fotmob-lineup-tried.json ops-ledger)" ]]; then echo "changed=true" >> $GITHUB_OUTPUT; else echo "changed=false" >> $GITHUB_OUTPUT; fi
+          if [[ -n "$(git status --porcelain lineups.json lineup-subs.json lineups kleague-player-info.json baseball-player-info.json national-baseball-stats.json away-distance.json basketball/prestart.json fotmob-lineup-tried.json)" ]]; then echo "changed=true" >> $GITHUB_OUTPUT; else echo "changed=false" >> $GITHUB_OUTPUT; fi
 
       - name: Commit and push
         if: steps.changes.outputs.changed == 'true'
@@ -139,7 +142,6 @@ jobs:
           [ -f basketball/prestart.json ] && git add basketball/prestart.json || true
           [ -d lineups ] && git add -A lineups || true   # 날짜/리그 파일(삭제 포함)
           [ -f fotmob-lineup-tried.json ] && git add fotmob-lineup-tried.json || true   # FotMob 보완 시도 기록(재시도 간격 유지)
-          [ -d ops-ledger ] && git add -A ops-ledger || true   # 운영 장부(자동 조치 기록 — 디스크 자동 정리 등)
           git commit -m "chore(data): 선발·교체 명단 갱신 ($(date +'%Y-%m-%d %H:%M'))"
           for i in $(seq 1 20); do
             if git push; then
