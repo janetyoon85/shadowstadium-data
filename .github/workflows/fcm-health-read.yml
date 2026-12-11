@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
 
 jobs:
   read:
@@ -31,11 +31,5 @@ jobs:
           FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
           FIREBASE_DATABASE_URL: ${{ vars.FIREBASE_DATABASE_URL }}
           DIRECT_TEST: '0'  # 2026-11-13: 실사용자 기기에 테스트 알림이 나가므로 기본 끔(필요할 때만 1)
+          OPS_LEDGER_TOKEN: ${{ secrets.OPS_WRITE_TOKEN }}  # 상태는 비공개 저장소(state/)에 기록
         run: node scripts/read-fcm-health.mjs
-      - name: Commit diag summary
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add fcm-push-diag.json
-          git diff --cached --quiet || git commit -m "chore(fcm): 푸시 구독 진단 요약"
-          for i in 1 2 3 4 5; do git push && break || { git pull --rebase --autostash -X theirs origin main; sleep 2; }; done
