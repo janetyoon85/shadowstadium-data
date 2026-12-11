@@ -16,6 +16,9 @@ concurrency:
   group: ops-health-check
   cancel-in-progress: false
 
+env:
+  OPS_LEDGER_TOKEN: ${{ secrets.OPS_WRITE_TOKEN }}  # 운영 장부는 비공개 저장소에 기록(공개 저장소에 안 올림)
+
 jobs:
   check:
     runs-on: ubuntu-latest
@@ -59,7 +62,7 @@ jobs:
 
       - name: Commit state
         run: |
-          git add ops-health-state.json ops-ledger team-name-en.json team-name-i18n-auto.json team-logos.json team-logo-aliases.json team-logos-wiki-auto-tried.json
+          git add ops-health-state.json team-name-en.json team-name-i18n-auto.json team-logos.json team-logo-aliases.json team-logos-wiki-auto-tried.json
           git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
