@@ -10,6 +10,9 @@ permissions:
   contents: write   # commit + push
   issues: write     # 실패 시 issue 생성
 
+env:
+  OPS_LEDGER_TOKEN: ${{ secrets.OPS_WRITE_TOKEN }}  # 운영 장부는 비공개 저장소에 기록(공개 저장소에 안 올림)
+
 jobs:
   fetch:
     runs-on: ubuntu-latest
@@ -49,7 +52,6 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add games.json
-          git add -A ops-ledger 2>/dev/null || true   # 운영 장부(스스로 조치한 일) — 폴더가 없으면 무시
           git commit -m "chore(data): MLB 윈터리그(LVBP/LIDOM/LMP/PWL/ABL/AFL) 동기화 ($(date +'%Y-%m-%d %H:%M'))"
           for i in $(seq 1 20); do
             if git push; then
