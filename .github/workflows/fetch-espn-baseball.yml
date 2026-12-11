@@ -12,6 +12,9 @@ permissions:
   contents: write   # commit + push
   issues: write     # 실패 시 issue 생성
 
+env:
+  OPS_LEDGER_TOKEN: ${{ secrets.OPS_WRITE_TOKEN }}  # 운영 장부는 비공개 저장소에 기록(공개 저장소에 안 올림)
+
 jobs:
   fetch:
     runs-on: ubuntu-latest
@@ -53,7 +56,6 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add games.json
           git add espn-health.json 2>/dev/null || true   # ESPN 건강 신호
-          git add -A ops-ledger 2>/dev/null || true   # 운영 장부(스스로 조치한 일) — 폴더가 없으면 무시
           git commit -m "chore(data): ESPN 야구(WBC/카리브해시리즈/올림픽) 동기화 ($(date +'%Y-%m-%d'))"
           # 매시 도는 메인 크롤러(fetch-schedule.yml)와 같은 브랜치에 동시에 push할 수 있어
           # non-fast-forward 거부 시 rebase 후 재시도.
