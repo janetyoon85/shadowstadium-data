@@ -1,0 +1,40 @@
+name: RTDB Rules Hardening
+
+# 보안 보강(수동 실행): mode=dry 는 시험만(규칙 안 바꿈), mode=apply 는 적용+사후 시험+실패 시 자동 되돌림. 규칙 내용은 로그에 출력하지 않는다(백업·결과는 비공개 저장소 state/).
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'dry(시험만) 또는 apply(적용)'
+        required: true
+        default: 'dry'
+
+permissions:
+  contents: read
+
+env:
+  OPS_LEDGER_TOKEN: ${{ secrets.OPS_WRITE_TOKEN }}
+
+jobs:
+  harden:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Fetch crawler code (private)
+        uses: ./.github/actions/fetch-code
+        with:
+          token: ${{ secrets.PRIVATE_DATA_TOKEN }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+      - run: npm ci
+      - name: Harden rules
+        env:
+          FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+          FIREBASE_DATABASE_URL: ${{ vars.FIREBASE_DATABASE_URL }}
+          MODE: ${{ github.event.inputs.mode }}
+        run: |
+          if [ "$MODE" = "apply" ]; then node scripts/apply-rtdb-hardening.mjs; else node scripts/apply-rtdb-hardening.mjs --dry; fi
