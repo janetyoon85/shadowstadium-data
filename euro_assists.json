@@ -30,17 +30,29 @@
   },
   "1ySauncxUcEuT71": {
     "homeAssists": [],
-    "awayAssists": [],
+    "awayAssists": [
+      null
+    ],
     "homeNats": [],
-    "awayNats": [],
+    "awayNats": [
+      "Portugal"
+    ],
     "homeANats": [],
-    "awayANats": [],
+    "awayANats": [
+      null
+    ],
     "homePids": [],
-    "awayPids": [],
+    "awayPids": [
+      "espn:213924"
+    ],
     "homeAPids": [],
     "homePks": [],
-    "awayPks": [],
-    "awayAPids": [],
+    "awayPks": [
+      false
+    ],
+    "awayAPids": [
+      null
+    ],
     "final": false,
     "sv": 5,
     "r": 1
@@ -238,16 +250,28 @@
     "r": 1
   },
   "mF5LGibbMFtFy7b": {
-    "homeAssists": [],
+    "homeAssists": [
+      "Manor Solomon"
+    ],
     "awayAssists": [],
-    "homeNats": [],
+    "homeNats": [
+      "England"
+    ],
     "awayNats": [],
-    "homeANats": [],
+    "homeANats": [
+      "Israel"
+    ],
     "awayANats": [],
-    "homePids": [],
+    "homePids": [
+      "espn:358577"
+    ],
     "awayPids": [],
-    "homeAPids": [],
-    "homePks": [],
+    "homeAPids": [
+      "espn:257256"
+    ],
+    "homePks": [
+      false
+    ],
     "awayPks": [],
     "awayAPids": [],
     "final": false,
@@ -384,29 +408,53 @@
   },
   "ZHm67qYCxeHnxk7": {
     "homeAssists": [
+      "Harrison Burrows",
+      "Oliver Arblaster",
+      "Rhys Norrington-Davies"
+    ],
+    "awayAssists": [
       null
     ],
-    "awayAssists": [],
     "homeNats": [
+      "Ghana",
+      "Chile",
+      "Ghana"
+    ],
+    "awayNats": [
       null
     ],
-    "awayNats": [],
     "homeANats": [
+      "England",
+      "England",
+      "Wales"
+    ],
+    "awayANats": [
       null
     ],
-    "awayANats": [],
     "homePids": [
-      "espn:378638"
+      "espn:123518",
+      "espn:251701",
+      "espn:123518"
     ],
-    "awayPids": [],
-    "homeAPids": [
+    "awayPids": [
       null
+    ],
+    "homeAPids": [
+      "espn:263132",
+      "espn:337083",
+      "espn:269276"
     ],
     "homePks": [
-      true
+      false,
+      false,
+      false
     ],
-    "awayPks": [],
-    "awayAPids": [],
+    "awayPks": [
+      false
+    ],
+    "awayAPids": [
+      null
+    ],
     "final": false,
     "sv": 5,
     "r": 1
@@ -565,7 +613,7 @@
       null,
       "espn:306928"
     ],
-    "final": false,
+    "final": true,
     "sv": 5,
     "r": 1
   },
@@ -612,66 +660,7 @@
     "awayAPids": [
       null
     ],
-    "final": false,
-    "sv": 5,
-    "r": 1
-  },
-  "VfJUVFCLi5KHjPG": {
-    "homeAssists": [
-      "Jano ter Horst"
-    ],
-    "awayAssists": [
-      "Noel Futkeu",
-      "Noel Futkeu",
-      "Lukas Petkov",
-      null
-    ],
-    "homeNats": [
-      "Germany"
-    ],
-    "awayNats": [
-      "Bulgaria",
-      "Germany",
-      "Germany",
-      "Germany"
-    ],
-    "homeANats": [
-      "Germany"
-    ],
-    "awayANats": [
-      "Germany",
-      "Germany",
-      "Bulgaria",
-      null
-    ],
-    "homePids": [
-      "espn:386466"
-    ],
-    "awayPids": [
-      "espn:310692",
-      "espn:379180",
-      "espn:306991",
-      "espn:379180"
-    ],
-    "homeAPids": [
-      "espn:366370"
-    ],
-    "homePks": [
-      false
-    ],
-    "awayPks": [
-      false,
-      false,
-      false,
-      false
-    ],
-    "awayAPids": [
-      "espn:306991",
-      "espn:306991",
-      "espn:310692",
-      null
-    ],
-    "final": false,
+    "final": true,
     "sv": 5,
     "r": 1
   },
@@ -734,35 +723,100 @@
     "sv": 5,
     "r": 1
   },
+  "VfJUVFCLi5KHjPG": {
+    "homeAssists": [
+      "Jano ter Horst"
+    ],
+    "awayAssists": [
+      "Noel Futkeu",
+      "Noel Futkeu",
+      "Lukas Petkov",
+      null
+    ],
+    "homeNats": [
+      "Germany"
+    ],
+    "awayNats": [
+      "Bulgaria",
+      "Germany",
+      "Germany",
+      "Germany"
+    ],
+    "homeANats": [
+      "Germany"
+    ],
+    "awayANats": [
+      "Germany",
+      "Germany",
+      "Bulgaria",
+      null
+    ],
+    "homePids": [
+      "espn:386466"
+    ],
+    "awayPids": [
+      "espn:310692",
+      "espn:379180",
+      "espn:306991",
+      "espn:379180"
+    ],
+    "homeAPids": [
+      "espn:366370"
+    ],
+    "homePks": [
+      false
+    ],
+    "awayPks": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "awayAPids": [
+      "espn:306991",
+      "espn:306991",
+      "espn:310692",
+      null
+    ],
+    "final": true,
+    "sv": 5,
+    "r": 1
+  },
   "IctdnwaXWB5ui7H": {
     "homeAssists": [
+      null,
       null
     ],
     "awayAssists": [
       null
     ],
     "homeNats": [
+      "Kosovo",
       "Kosovo"
     ],
     "awayNats": [
       "Mali"
     ],
     "homeANats": [
+      null,
       null
     ],
     "awayANats": [
       null
     ],
     "homePids": [
+      "espn:215152",
       "espn:215152"
     ],
     "awayPids": [
       "espn:396763"
     ],
     "homeAPids": [
+      null,
       null
     ],
     "homePks": [
+      true,
       true
     ],
     "awayPks": [
@@ -771,7 +825,7 @@
     "awayAPids": [
       null
     ],
-    "final": false,
+    "final": true,
     "sv": 5,
     "r": 1
   },
@@ -6059,7 +6113,7 @@
     "awayAPids": [],
     "final": true,
     "sv": 5,
-    "at": 1797092905400,
+    "at": 1797093218514,
     "r": 1
   },
   "UknD2dzMSyjLOng": {
@@ -12604,7 +12658,7 @@
     "awayAPids": [],
     "final": true,
     "sv": 5,
-    "at": 1797092907384,
+    "at": 1797093220603,
     "r": 1
   },
   "724wMeuMUD4nmXL": {
