@@ -399851,7 +399851,7 @@
     "stadium": "한신 고시엔 구장",
     "timeTbd": false,
     "gameId": "20260608RTHS0",
-    "status": "cancelled"
+    "status": "scheduled"
   },
   {
     "date": "2026-06-09",
@@ -859407,7 +859407,11 @@
     "winPitcher": "버크",
     "losePitcher": "사브로스키",
     "savePitcher": "테일러",
+    "winPitcherNat": "USA",
+    "losePitcherNat": "Canada",
+    "savePitcherNat": "USA",
     "winPitcherPid": "mlb:680732",
+    "losePitcherPid": "mlb:681870",
     "savePitcherPid": "mlb:691799",
     "highlights": {
       "home": [
@@ -859439,8 +859443,7 @@
     "round": "ps_alds",
     "rn": 2,
     "serH": 0,
-    "serA": 2,
-    "losePitcherPid": "mlb:681870"
+    "serA": 2
   },
   {
     "date": "2026-10-06",
@@ -1171479,8 +1171482,8 @@
           "m": 55,
           "a": "Nathan Tella",
           "nat": "Cameroon",
-          "pid": "espn:398709",
           "aNat": "Nigeria",
+          "pid": "espn:398709",
           "apid": "espn:263134"
         },
         {
@@ -1171493,10 +1171496,9 @@
           "n": "콴사",
           "m": 90,
           "a": "Aleix García",
-          "x": 1,
           "nat": "England",
-          "pid": "espn:298524",
           "aNat": "Spain",
+          "pid": "espn:298524",
           "apid": "espn:219294"
         }
       ],
@@ -1171590,8 +1171592,8 @@
           "m": 82,
           "a": "Anísio Cabral",
           "nat": "Belgium",
-          "aNat": "Portugal",
           "pid": "espn:229443",
+          "aNat": "Portugal",
           "apid": "espn:403873"
         }
       ],
@@ -1172049,8 +1172051,8 @@
           "m": 43,
           "a": "Soumaïla Diabaté",
           "nat": "Austria",
-          "aNat": "Mali",
           "pid": "espn:334198",
+          "aNat": "Mali",
           "apid": "espn:357736"
         }
       ],
@@ -1174865,7 +1174867,7 @@
       "away": []
     },
     "assistsChecked": true,
-    "assistsAt": 1797076851191
+    "assistsAt": 1797084052107
   },
   {
     "date": "2026-12-12",
@@ -1175189,7 +1175191,7 @@
     "status": "live",
     "awayScore": 2,
     "homeScore": 1,
-    "matchPeriod": "후반 71'",
+    "matchPeriod": "후반 26'",
     "scorers": {
       "home": [
         {
@@ -1175249,35 +1175251,40 @@
     "status": "live",
     "awayScore": 2,
     "homeScore": 2,
-    "matchPeriod": "후반 72'",
+    "matchPeriod": "후반 27'",
     "scorers": {
       "home": [
         {
           "n": "체어",
           "m": 4,
-          "pid": "espn:261089",
           "a": "Karamoko Dembélé",
-          "apid": "espn:288616",
-          "aNat": "England"
+          "nat": "Morocco",
+          "pid": "espn:261089",
+          "aNat": "England",
+          "apid": "espn:288616"
         },
         {
           "n": "체어",
           "m": 32,
-          "pid": "espn:261089",
           "a": "Kealey Adamson",
-          "apid": "espn:354937",
-          "aNat": "Australia"
+          "nat": "Morocco",
+          "pid": "espn:261089",
+          "aNat": "Australia",
+          "apid": "espn:354937"
         }
       ],
       "away": [
         {
           "n": "셰룸고르",
           "m": 45,
+          "x": 4,
+          "nat": "Denmark",
           "pid": "espn:345364"
         },
         {
           "n": "보베",
           "m": 67,
+          "nat": "Italy",
           "pid": "espn:308737"
         }
       ]
@@ -1175296,7 +1175303,7 @@
     "status": "live",
     "awayScore": 0,
     "homeScore": 1,
-    "matchPeriod": "후반 73'",
+    "matchPeriod": "후반 28'",
     "scorers": {
       "home": [
         {
@@ -1175337,9 +1175344,17 @@
     "status": "live",
     "awayScore": 0,
     "homeScore": 0,
-    "matchPeriod": "후반 64'",
+    "matchPeriod": "후반 19'",
     "cards": {
-      "home": [],
+      "home": [
+        {
+          "n": "Ala Al-Hajji",
+          "type": "Y",
+          "m": 64,
+          "pid": "espn:357660",
+          "nat": "Saudi Arabia"
+        }
+      ],
       "away": [
         {
           "n": "Nasser Al Haleel",
@@ -1175432,19 +1175447,23 @@
     "status": "live",
     "awayScore": 0,
     "homeScore": 2,
-    "matchPeriod": "하프타임",
+    "matchPeriod": "전반종료",
     "scorers": {
       "home": [
         {
           "n": "라트코프",
           "m": 5,
           "a": "Adrián de la Fuente",
-          "apid": "espn:276841",
-          "aNat": "Spain"
+          "nat": "Serbia",
+          "pid": "espn:342136",
+          "aNat": "Spain",
+          "apid": "espn:276841"
         },
         {
           "n": "라트코프",
-          "m": 18
+          "m": 18,
+          "nat": "Serbia",
+          "pid": "espn:342136"
         }
       ],
       "away": []
@@ -1175510,7 +1175529,10 @@
     "stadium": "Shree Shiv Chhatrapati Sports Complex",
     "timeTbd": false,
     "gameId": "INDIA_ESPN_401925391",
-    "status": "scheduled"
+    "status": "live",
+    "matchPeriod": "전반 1'",
+    "homeScore": 0,
+    "awayScore": 0
   },
   {
     "date": "2026-12-12",
@@ -1175523,9 +1175545,9 @@
     "timeTbd": false,
     "gameId": "w5Aw5GR0N1Scwnd",
     "status": "live",
-    "homeScore": 0,
     "awayScore": 0,
-    "matchPeriod": "전반 0'"
+    "homeScore": 0,
+    "matchPeriod": "전반 1'"
   },
   {
     "date": "2026-12-12",
