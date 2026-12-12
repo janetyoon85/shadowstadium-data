@@ -399851,7 +399851,7 @@
     "stadium": "한신 고시엔 구장",
     "timeTbd": false,
     "gameId": "20260608RTHS0",
-    "status": "scheduled"
+    "status": "cancelled"
   },
   {
     "date": "2026-06-09",
@@ -1179504,7 +1179504,7 @@
     "timeTbd": false,
     "gameId": "BELGIUM_ESPN_401878920",
     "status": "live",
-    "matchPeriod": "하프타임",
+    "matchPeriod": "전반 45'+3'",
     "homeScore": 3,
     "awayScore": 1,
     "scorers": {
@@ -1179589,7 +1179589,7 @@
     "status": "live",
     "awayScore": 1,
     "homeScore": 0,
-    "matchPeriod": "전반종료",
+    "matchPeriod": "하프타임",
     "scorers": {
       "home": [],
       "away": [
@@ -1179636,7 +1179636,8 @@
           "nat": "France"
         }
       ]
-    }
+    },
+    "homeScore": 0
   },
   {
     "date": "2026-12-13",
@@ -1179650,7 +1179651,7 @@
     "gameId": "yq7j3KVttRXomjA",
     "status": "live",
     "awayScore": 0,
-    "matchPeriod": "전반 46'",
+    "matchPeriod": "하프타임",
     "homeScore": 1,
     "scorers": {
       "home": [
@@ -1179698,7 +1179699,10 @@
         {
           "n": "엘 우아자니",
           "m": 45,
-          "pid": "espn:301262"
+          "pid": "espn:301262",
+          "a": "Amine Sbaï",
+          "apid": "espn:314388",
+          "aNat": "Morocco"
         }
       ],
       "away": []
@@ -1179706,19 +1179710,43 @@
     "cards": {
       "home": [
         {
-          "n": "Luc Zogbe",
+          "n": "Emmanuel Biumla",
           "type": "Y",
-          "m": 21,
-          "pid": "espn:363150"
+          "m": 9,
+          "pid": "espn:356211",
+          "nat": "France"
+        },
+        {
+          "n": "Jordan Lefort",
+          "type": "Y",
+          "m": 31,
+          "pid": "espn:191712",
+          "nat": "Mauritania"
+        },
+        {
+          "n": "Marius Louãr",
+          "type": "Y",
+          "m": 37,
+          "pid": "espn:394476",
+          "nat": "France"
+        },
+        {
+          "n": "Carlens Arcus",
+          "type": "Y",
+          "m": 45,
+          "x": 4,
+          "pid": "espn:218703",
+          "nat": "Haiti"
         }
       ],
       "away": [
         {
-          "n": "Michel Diaz",
+          "n": "Mateo Del Blanco",
           "type": "Y",
-          "m": 5,
-          "pid": "espn:112988",
-          "nat": "France"
+          "m": 45,
+          "x": 4,
+          "pid": "espn:335877",
+          "nat": "Argentina"
         }
       ]
     }
@@ -1179735,7 +1179763,7 @@
     "gameId": "Zv5ZSvZ94YQwnmb",
     "status": "live",
     "awayScore": 1,
-    "matchPeriod": "전반 44'",
+    "matchPeriod": "하프타임",
     "homeScore": 0,
     "scorers": {
       "home": [],
@@ -1179776,7 +1179804,7 @@
     "gameId": "Zz7b9BYTrHcz1EZ",
     "status": "live",
     "awayScore": 2,
-    "matchPeriod": "전반 28'",
+    "matchPeriod": "전반 32'",
     "homeScore": 0,
     "scorers": {
       "home": [],
@@ -1179826,7 +1179854,7 @@
     "gameId": "6oElMhpPcAIeptI",
     "status": "live",
     "awayScore": 1,
-    "matchPeriod": "전반 27'",
+    "matchPeriod": "전반 31'",
     "homeScore": 0,
     "cards": {
       "home": [],
@@ -1179981,9 +1180009,9 @@
     "timeTbd": false,
     "gameId": "PORTUGAL_ESPN_401885372",
     "status": "live",
-    "matchPeriod": "전반 1'",
     "homeScore": 0,
-    "awayScore": 0
+    "awayScore": 0,
+    "matchPeriod": "전반 1'"
   },
   {
     "date": "2026-12-13",
