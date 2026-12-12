@@ -1176413,7 +1176413,7 @@
     "stadium": "Guldensporenstadion",
     "timeTbd": false,
     "gameId": "BELGIUM_ESPN_401878923",
-    "status": "live",
+    "status": "completed",
     "homeScore": 1,
     "awayScore": 1,
     "matchPeriod": "후반 90'+4'",
@@ -1176453,7 +1176453,9 @@
           "pid": "espn:386841"
         }
       ]
-    }
+    },
+    "assistsChecked": true,
+    "assistsAt": 1797094538038
   },
   {
     "date": "2026-12-13",
@@ -1176969,7 +1176971,7 @@
     "stadium": "크레이븐 코티지",
     "timeTbd": false,
     "gameId": "yZX7EZpfOwfkYPO",
-    "status": "live",
+    "status": "completed",
     "awayScore": 2,
     "homeScore": 0,
     "matchPeriod": "후반 90'+3'",
@@ -1177128,7 +1177130,7 @@
     "stadium": "Dimotiko Gipedo Neapolis Nikaias",
     "timeTbd": false,
     "gameId": "GREECE_ESPN_401896804",
-    "status": "live",
+    "status": "completed",
     "homeScore": 2,
     "awayScore": 1,
     "matchPeriod": "후반 90'+8'",
@@ -1177200,7 +1177202,7 @@
     "stadium": "팔커크 스타디움",
     "timeTbd": false,
     "gameId": "YZPHiQZJVNGJFPE",
-    "status": "live",
+    "status": "completed",
     "awayScore": 0,
     "homeScore": 0,
     "matchPeriod": "후반 90'+4'",
@@ -1177373,7 +1177375,7 @@
     "status": "live",
     "awayScore": 0,
     "homeScore": 1,
-    "matchPeriod": "후반 82'",
+    "matchPeriod": "후반 84'",
     "scorers": {
       "home": [
         {
@@ -1177450,7 +1177452,7 @@
     "status": "live",
     "awayScore": 0,
     "homeScore": 1,
-    "matchPeriod": "후반 62'",
+    "matchPeriod": "후반 64'",
     "scorers": {
       "home": [
         {
@@ -1177499,7 +1177501,7 @@
     "status": "live",
     "homeScore": 1,
     "awayScore": 0,
-    "matchPeriod": "후반 69'",
+    "matchPeriod": "후반 70'",
     "scorers": {
       "home": [
         {
@@ -1177518,6 +1177520,13 @@
           "m": 51,
           "pid": "espn:283932",
           "nat": "Portugal"
+        },
+        {
+          "n": "Georgios Athanasiadis",
+          "type": "Y",
+          "m": 69,
+          "pid": "espn:196736",
+          "nat": "Greece"
         }
       ],
       "away": [
@@ -1177551,7 +1177560,7 @@
     "status": "live",
     "homeScore": 1,
     "awayScore": 1,
-    "matchPeriod": "후반 62'",
+    "matchPeriod": "후반 64'",
     "scorers": {
       "home": [
         {
@@ -1177594,7 +1177603,7 @@
     "status": "live",
     "homeScore": 1,
     "awayScore": 0,
-    "matchPeriod": "후반 65'",
+    "matchPeriod": "후반 67'",
     "cards": {
       "home": [
         {
@@ -1177763,7 +1177772,7 @@
     "gameId": "6kHW8QgvqmY8ezI",
     "status": "live",
     "awayScore": 0,
-    "matchPeriod": "전반 40'",
+    "matchPeriod": "전반 42'",
     "homeScore": 1
   },
   {
@@ -1177779,9 +1177788,17 @@
     "status": "live",
     "homeScore": 0,
     "awayScore": 1,
-    "matchPeriod": "전반 23'",
+    "matchPeriod": "전반 25'",
     "cards": {
-      "home": [],
+      "home": [
+        {
+          "n": "Giorgos Nikas",
+          "type": "Y",
+          "m": 25,
+          "pid": "espn:266319",
+          "nat": "Greece"
+        }
+      ],
       "away": [
         {
           "n": "Konstantinos Chrisopoulos",
@@ -1177789,6 +1177806,17 @@
           "m": 21,
           "pid": "espn:361013",
           "nat": "Greece"
+        }
+      ]
+    },
+    "scorers": {
+      "home": [],
+      "away": [
+        {
+          "n": "Antonis Papakanellos",
+          "m": 5,
+          "nat": "Greece",
+          "pid": "espn:387656"
         }
       ]
     }
@@ -1178264,24 +1178292,24 @@
     "date": "2026-12-13",
     "time": "07:00",
     "league": "LVBP",
-    "venueId": "estadio_nueva_esparta",
-    "home": "브라보스 데 마르가리타",
-    "away": "카리베스 데 안소아테기",
-    "stadium": "Estadio Nueva Esparta",
-    "timeTbd": false,
-    "gameId": "LVBP_MLBSTATS_869906",
-    "status": "scheduled"
-  },
-  {
-    "date": "2026-12-13",
-    "time": "07:00",
-    "league": "LVBP",
     "venueId": "monumental_simon_bolivar",
     "home": "레오네스 델 카라카스",
     "away": "티부로네스 데 라과이라",
     "stadium": "Monumental Simon Bolivar",
     "timeTbd": false,
     "gameId": "LVBP_MLBSTATS_869905",
+    "status": "scheduled"
+  },
+  {
+    "date": "2026-12-13",
+    "time": "08:00",
+    "league": "LVBP",
+    "venueId": "estadio_nueva_esparta",
+    "home": "브라보스 데 마르가리타",
+    "away": "카리베스 데 안소아테기",
+    "stadium": "Estadio Nueva Esparta",
+    "timeTbd": false,
+    "gameId": "LVBP_MLBSTATS_869906",
     "status": "scheduled"
   },
   {
