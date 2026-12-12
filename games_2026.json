@@ -399851,7 +399851,7 @@
     "stadium": "한신 고시엔 구장",
     "timeTbd": false,
     "gameId": "20260608RTHS0",
-    "status": "cancelled"
+    "status": "scheduled"
   },
   {
     "date": "2026-06-09",
@@ -1170557,8 +1170557,8 @@
           "n": "르폴",
           "m": 80,
           "pid": "espn:323850",
-          "nat": "France",
-          "pk": true
+          "pk": true,
+          "nat": "France"
         }
       ],
       "away": [
@@ -1170745,9 +1170745,9 @@
         {
           "n": "이고르 파이샤오",
           "m": 74,
+          "pk": true,
           "nat": "Brazil",
-          "pid": "espn:289114",
-          "pk": true
+          "pid": "espn:289114"
         }
       ],
       "away": [
@@ -1170756,8 +1170756,8 @@
           "m": 70,
           "a": "Pablo Durán",
           "nat": "Spain",
-          "aNat": "Spain",
           "pid": "espn:188391",
+          "aNat": "Spain",
           "apid": "espn:138448"
         }
       ]
@@ -1175291,7 +1175291,6 @@
           "m": 90,
           "pid": "espn:306532",
           "a": "Ilias Chair",
-          "x": 1,
           "nat": "England",
           "aNat": "Morocco",
           "apid": "espn:261089"
@@ -1175302,7 +1175301,6 @@
           "n": "셰룸고르",
           "m": 45,
           "pid": "espn:345364",
-          "x": 4,
           "nat": "Denmark"
         },
         {
@@ -1175547,24 +1175545,24 @@
         {
           "n": "라트코프",
           "m": 5,
+          "pid": "espn:342136",
           "a": "Adrián de la Fuente",
           "nat": "Serbia",
-          "pid": "espn:342136",
           "aNat": "Spain",
           "apid": "espn:276841"
         },
         {
           "n": "라트코프",
           "m": 18,
-          "nat": "Serbia",
-          "pid": "espn:342136"
+          "pid": "espn:342136",
+          "nat": "Serbia"
         },
         {
           "n": "라트코프",
           "m": 51,
+          "pid": "espn:342136",
           "a": "Nacho Pérez",
           "nat": "Serbia",
-          "pid": "espn:342136",
           "aNat": "Spain",
           "apid": "espn:409383"
         }
@@ -1175573,26 +1175571,25 @@
         {
           "n": "토니 마르티네스",
           "m": 56,
+          "pid": "espn:181757",
           "a": "Ángel Pérez",
           "nat": "Spain",
-          "pid": "espn:181757",
           "aNat": "Spain",
           "apid": "espn:374621"
         },
         {
           "n": "토니 마르티네스",
           "m": 64,
-          "pk": true,
+          "pid": "espn:181757",
           "nat": "Spain",
-          "pid": "espn:181757"
+          "pk": true
         },
         {
           "n": "토니 마르티네스",
           "m": 90,
-          "pk": true,
-          "x": 12,
+          "pid": "espn:181757",
           "nat": "Spain",
-          "pid": "espn:181757"
+          "pk": true
         }
       ]
     },
@@ -1175831,7 +1175828,7 @@
     "status": "live",
     "awayScore": 0,
     "homeScore": 0,
-    "matchPeriod": "후반 61'",
+    "matchPeriod": "후반 15'",
     "cards": {
       "home": [
         {
@@ -1175865,8 +1175862,8 @@
     "gameId": "IctdnwaXWB5ui7H",
     "status": "live",
     "awayScore": 0,
-    "matchPeriod": "하프타임",
     "homeScore": 0,
+    "matchPeriod": "전반종료",
     "cards": {
       "home": [
         {
@@ -1175894,7 +1175891,22 @@
     "status": "live",
     "awayScore": 2,
     "homeScore": 0,
-    "matchPeriod": "전반 45'+3'",
+    "matchPeriod": "전반 46'",
+    "scorers": {
+      "home": [],
+      "away": [
+        {
+          "n": "페트코프",
+          "m": 43,
+          "pid": "espn:310692"
+        },
+        {
+          "n": "오네예카",
+          "m": 45,
+          "pid": "espn:379180"
+        }
+      ]
+    },
     "cards": {
       "home": [],
       "away": [
@@ -1175920,8 +1175932,8 @@
     "gameId": "iyuDH2bbosM73jX",
     "status": "live",
     "awayScore": 0,
-    "matchPeriod": "전반 45'+2'",
     "homeScore": 1,
+    "matchPeriod": "전반 45'",
     "scorers": {
       "home": [
         {
@@ -1175973,7 +1175985,32 @@
     "status": "live",
     "awayScore": 1,
     "homeScore": 3,
-    "matchPeriod": "전반 45'+2'",
+    "matchPeriod": "전반 46'",
+    "scorers": {
+      "home": [
+        {
+          "n": "무어",
+          "m": 5,
+          "pid": "espn:365332"
+        },
+        {
+          "n": "무어",
+          "m": 32,
+          "pid": "espn:365332"
+        },
+        {
+          "n": "엘 말라",
+          "m": 36
+        }
+      ],
+      "away": [
+        {
+          "n": "바움가르트너",
+          "m": 45,
+          "pid": "espn:274897"
+        }
+      ]
+    },
     "cards": {
       "home": [],
       "away": [
@@ -1175999,19 +1176036,43 @@
     "gameId": "c2H0thsQhVfi48R",
     "status": "live",
     "awayScore": 0,
-    "matchPeriod": "전반 45'+3'",
     "homeScore": 4,
-    "cards": {
-      "home": [],
-      "away": [
+    "matchPeriod": "전반 46'",
+    "scorers": {
+      "home": [
         {
-          "n": "Rômulo",
-          "type": "Y",
-          "m": 29,
-          "pid": "espn:324766",
-          "nat": "Brazil"
+          "n": "바",
+          "m": 17,
+          "og": true,
+          "nat": "Sierra Leone",
+          "pid": "espn:370703"
+        },
+        {
+          "n": "파비우 실바",
+          "m": 27,
+          "nat": "Portugal",
+          "pid": "espn:291629"
+        },
+        {
+          "n": "은메차",
+          "m": 36,
+          "a": "Joey Veerman",
+          "nat": "Germany",
+          "pid": "espn:281122",
+          "aNat": "Netherlands",
+          "apid": "espn:240912"
+        },
+        {
+          "n": "기라시",
+          "m": 41,
+          "a": "Joey Veerman",
+          "nat": "Guinea",
+          "pid": "espn:186381",
+          "aNat": "Netherlands",
+          "apid": "espn:240912"
         }
-      ]
+      ],
+      "away": []
     }
   },
   {
@@ -1176084,8 +1176145,8 @@
     "gameId": "XNlvA9SbhKE0uxS",
     "status": "live",
     "awayScore": 0,
-    "matchPeriod": "전반 17'",
-    "homeScore": 0
+    "homeScore": 0,
+    "matchPeriod": "전반 15'"
   },
   {
     "date": "2026-12-13",
@@ -1176099,8 +1176160,8 @@
     "gameId": "ZHm67qYCxeHnxk7",
     "status": "live",
     "awayScore": 0,
-    "matchPeriod": "전반 17'",
-    "homeScore": 0
+    "homeScore": 0,
+    "matchPeriod": "전반 15'"
   },
   {
     "date": "2026-12-13",
@@ -1176114,8 +1176175,8 @@
     "gameId": "4dikJshhbOWvLxK",
     "status": "live",
     "awayScore": 0,
-    "matchPeriod": "전반 17'",
-    "homeScore": 0
+    "homeScore": 0,
+    "matchPeriod": "전반 15'"
   },
   {
     "date": "2026-12-13",
@@ -1176129,8 +1176190,8 @@
     "gameId": "RpWBFzGLTobfcfh",
     "status": "live",
     "awayScore": 0,
-    "matchPeriod": "전반 18'",
-    "homeScore": 0
+    "homeScore": 0,
+    "matchPeriod": "전반 16'"
   },
   {
     "date": "2026-12-13",
@@ -1176144,8 +1176205,8 @@
     "gameId": "ni5f2VtTuCOsMeI",
     "status": "live",
     "awayScore": 0,
-    "matchPeriod": "전반 17'",
-    "homeScore": 0
+    "homeScore": 0,
+    "matchPeriod": "전반 15'"
   },
   {
     "date": "2026-12-13",
@@ -1176159,8 +1176220,8 @@
     "gameId": "mF5LGibbMFtFy7b",
     "status": "live",
     "awayScore": 0,
-    "matchPeriod": "전반 17'",
-    "homeScore": 0
+    "homeScore": 0,
+    "matchPeriod": "전반 16'"
   },
   {
     "date": "2026-12-13",
@@ -1176174,8 +1176235,8 @@
     "gameId": "riy7bzTXN3xT3IK",
     "status": "live",
     "awayScore": 0,
-    "matchPeriod": "전반 17'",
-    "homeScore": 0
+    "homeScore": 0,
+    "matchPeriod": "전반 16'"
   },
   {
     "date": "2026-12-13",
@@ -1176189,8 +1176250,8 @@
     "gameId": "peX6fCcTJCeCL0j",
     "status": "live",
     "awayScore": 0,
-    "matchPeriod": "전반 17'",
-    "homeScore": 0
+    "homeScore": 0,
+    "matchPeriod": "전반 15'"
   },
   {
     "date": "2026-12-13",
@@ -1176204,8 +1176265,8 @@
     "gameId": "yZX7EZpfOwfkYPO",
     "status": "live",
     "awayScore": 2,
-    "matchPeriod": "전반 16'",
     "homeScore": 0,
+    "matchPeriod": "전반 15'",
     "scorers": {
       "home": [],
       "away": [
@@ -1176214,6 +1176275,12 @@
           "m": 5,
           "nat": "England",
           "pid": "espn:307657"
+        },
+        {
+          "n": "루이스-포터",
+          "m": 12,
+          "nat": "England",
+          "pid": "espn:284490"
         }
       ]
     },
@@ -1176249,8 +1176316,38 @@
     "gameId": "cKbVVH6nLKPztG2",
     "status": "live",
     "awayScore": 3,
-    "matchPeriod": "전반 17'",
-    "homeScore": 0
+    "homeScore": 0,
+    "matchPeriod": "전반 15'",
+    "scorers": {
+      "home": [],
+      "away": [
+        {
+          "n": "페르난데스 파르도",
+          "m": 1,
+          "a": "Jacob Murphy",
+          "nat": "Belgium",
+          "pid": "espn:359651",
+          "aNat": "England",
+          "apid": "espn:172836"
+        },
+        {
+          "n": "페르난데스 파르도",
+          "m": 7,
+          "a": "Jacob Murphy",
+          "nat": "Belgium",
+          "pid": "espn:359651",
+          "aNat": "England",
+          "apid": "espn:172836"
+        },
+        {
+          "n": "오셰",
+          "m": 9,
+          "og": true,
+          "nat": "Republic of Ireland",
+          "pid": "espn:243440"
+        }
+      ]
+    }
   },
   {
     "date": "2026-12-13",
@@ -1176290,8 +1176387,8 @@
     "gameId": "YZPHiQZJVNGJFPE",
     "status": "live",
     "awayScore": 0,
-    "matchPeriod": "전반 16'",
-    "homeScore": 0
+    "homeScore": 0,
+    "matchPeriod": "전반 14'"
   },
   {
     "date": "2026-12-13",
@@ -1176305,8 +1176402,8 @@
     "gameId": "Xbm6tiioW9gNmlS",
     "status": "live",
     "awayScore": 0,
-    "matchPeriod": "전반 17'",
-    "homeScore": 0
+    "homeScore": 0,
+    "matchPeriod": "전반 15'"
   },
   {
     "date": "2026-12-13",
@@ -1176320,8 +1176417,8 @@
     "gameId": "Snb013VopqBEIOM",
     "status": "live",
     "awayScore": 0,
-    "matchPeriod": "전반 17'",
-    "homeScore": 0
+    "homeScore": 0,
+    "matchPeriod": "전반 15'"
   },
   {
     "date": "2026-12-13",
@@ -1176334,9 +1176431,9 @@
     "timeTbd": false,
     "gameId": "sDEFGN4Z650GGfc",
     "status": "live",
-    "homeScore": 0,
     "awayScore": 0,
-    "matchPeriod": "전반 2'"
+    "homeScore": 0,
+    "matchPeriod": "전반 1'"
   },
   {
     "date": "2026-12-13",
