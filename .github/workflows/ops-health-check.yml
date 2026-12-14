@@ -51,6 +51,17 @@ jobs:
         run: node scripts/autofix-team-logos-wiki.mjs
         continue-on-error: true
 
+      # 새로 들어온 로고(위키 자동 채움·신규 클럽 이름 자동 채움)를 바로 검증한다(2026-12-14) — ESPN 팀 번호로 모양·색 비교, 다른 구단 배지면 ESPN 로고로 교체하고 디스코드로 알림.
+      - name: Install image libraries (logo verification)
+        run: pip install --quiet pillow numpy
+
+      - name: Verify new team logos against ESPN
+        env:
+          DISCORD_WEBHOOK_URL_AUTO: ${{ secrets.DISCORD_WEBHOOK_URL_AUTO }}
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+        run: node scripts/verify-team-logos.mjs --fix
+        continue-on-error: true
+
       - name: Run health check
         env:
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
@@ -62,7 +73,7 @@ jobs:
 
       - name: Commit state
         run: |
-          git add ops-health-state.json team-name-en.json team-name-i18n-auto.json team-logos.json team-logo-aliases.json team-logos-wiki-auto-tried.json
+          git add ops-health-state.json team-name-en.json team-name-i18n-auto.json team-logos.json team-logo-aliases.json team-logos-wiki-auto-tried.json team-logo-verify.json team-logo-verify-state.json team-logo-verify-id-state.json
           git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
