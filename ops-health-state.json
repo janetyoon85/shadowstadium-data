@@ -103,15 +103,15 @@
   "HONDURAS": 74,
   "CAFCC": 104,
   "CAFCL": 114,
-  "WSL": 84,
-  "PREMIERELIGUE": 66,
+  "WSL": 91,
+  "PREMIERELIGUE": 71,
   "USLSUPER": 48,
-  "GUATEMALA": 105,
+  "GUATEMALA": 106,
   "LIGAF": 104,
   "U20WOMENWORLDCUP": 52,
   "NSL": 26,
   "TACAPORTUGAL": 90,
-  "EREDIVISIEW": 45,
+  "EREDIVISIEW": 50,
   "U18ASIANBASEBALL": 22,
   "LIBERTADORES": 13,
   "SUDAMERICANA": 13,
@@ -127,7 +127,7 @@
   "CHINA": 32,
   "INDIA": 73,
   "AUSTRALIA": 64,
-  "ALEAGUEW": 34,
+  "ALEAGUEW": 39,
   "U17WOMENWORLDCUP": 52,
   "U23BASEBALLWORLDCUP": 50,
   "APBC": 8,
@@ -141,7 +141,7 @@
  },
  "dataCounts": {
   "koNames": 2590,
-  "photos": 32295
+  "photos": 32298
  },
  "krRatio": {
   "NPB": 0.7848101265822784,
@@ -184,7 +184,7 @@
   "ELSALVADOR": 0,
   "INDIA": 0,
   "LIDOM": 0,
-  "LIGAMX": 0.52,
+  "LIGAMX": 0.5263157894736842,
   "LMP": 0,
   "LVBP": 0.07643312101910828,
   "NORWAY": 0,
@@ -218,7 +218,7 @@
   "ACL": 76,
   "EFL": 301,
   "UNL": 67,
-  "SCOTLAND": 147,
+  "SCOTLAND": 146,
   "SERIEA": 138,
   "EPL": 102,
   "MLS": 216,
@@ -228,7 +228,7 @@
   "EFLCUP": 23,
   "ACL2": 92,
   "SAUDI": 80,
-  "LALIGA": 91,
+  "LALIGA": 92,
   "UEL": 128,
   "BUNDESLIGA": 126,
   "K리그1": 227,
@@ -238,13 +238,13 @@
   "MLB": 40,
   "EREDIVISIE": 107,
   "AMATCHFRIENDLY": 44,
-  "UECL": 59,
+  "UECL": 60,
   "UCL": 92,
   "DFBPOKAL": 24,
   "ARGENTINA": 166,
   "ASIANGAMESFOOTBALL": 15,
   "AUSTRALIA": 37,
-  "AUSTRIA": 22,
+  "AUSTRIA": 23,
   "BELGIUM": 96,
   "BOLIVIA": 138,
   "BRASILEIRAO": 99,
@@ -255,9 +255,9 @@
   "ELSALVADOR": 96,
   "INDIA": 47,
   "LIDOM": 184,
-  "LIGAMX": 75,
-  "LMP": 248,
-  "LVBP": 230,
+  "LIGAMX": 76,
+  "LMP": 253,
+  "LVBP": 231,
   "NORWAY": 105,
   "PARAGUAY": 104,
   "PERU": 95,
@@ -289,7 +289,9 @@
  "alertedText": {
   "축구·야구 선수 상세 정보 없음(카드가 비어 보임):축구 네이버 코드(K리그 외) 정보 출처 없음": "축구 네이버 코드(K리그 외) 정보 출처 없음 2명 [INTERCONTINENTALCUP 2] — 로페스, 소사"
  },
- "firstSeen": {},
+ "firstSeen": {
+  "방향각 없는 구장(14일 내 경기):dyn_1wd56x2": 1797238865454
+ },
  "bkNoInfoSeen": {},
  "bearingSuggest": {
   "dyn_12n7a7z": {
@@ -435,6 +437,11 @@
    "found": false,
    "why": "OSM 에서 같은 이름을 못 찾음",
    "at": 1796544738716
+  },
+  "dyn_1wd56x2": {
+   "found": false,
+   "why": "Unexpected token '<', \"<?xml vers\"... is not valid JSON",
+   "at": 1797238865454
   }
  }
 }
