@@ -1188176,7 +1188176,7 @@
       "first": "away"
     },
     "assistsChecked": true,
-    "assistsAt": 1797294934977,
+    "assistsAt": 1797302137332,
     "l1H": 1,
     "l1A": 0
   },
@@ -1189195,16 +1189195,19 @@
     "status": "live",
     "homeScore": 6,
     "awayScore": 6,
-    "inningInfo": "7회초",
+    "inningInfo": "7회말",
     "liveState": {
-      "pitcher": "José Ruiz",
-      "batter": "Luis Lara",
-      "pitcherPid": "mlb:614179",
-      "batterPid": "mlb:800325",
-      "ball": 2,
+      "pitcher": "Daison Acosta",
+      "batter": "Gabriel Arias",
+      "pitcherPid": "mlb:670897",
+      "batterPid": "mlb:672356",
+      "ball": 0,
       "strike": 0,
-      "out": 3,
-      "bases": []
+      "out": 0,
+      "bases": [
+        1,
+        2
+      ]
     }
   },
   {
@@ -1189234,10 +1189237,10 @@
     "status": "live",
     "phaseCode": "T4",
     "leg": 2,
-    "homeAggregateScore": 2,
+    "homeAggregateScore": 3,
     "awayAggregateScore": 2,
-    "matchPeriod": "후반 64'",
-    "homeScore": 0,
+    "matchPeriod": "후반 69'",
+    "homeScore": 1,
     "awayScore": 0,
     "cards": {
       "home": [
@@ -1189245,7 +1189248,15 @@
           "n": "Xcaret Pineda",
           "type": "Y",
           "m": 54,
-          "pid": "espn:351089"
+          "pid": "espn:351089",
+          "nat": "Mexico"
+        },
+        {
+          "n": "Gaby García",
+          "type": "Y",
+          "m": 69,
+          "pid": "espn:331162",
+          "nat": "Venezuela"
         }
       ],
       "away": [
@@ -1189254,8 +1189265,25 @@
           "type": "Y",
           "m": 53,
           "pid": "espn:5323859"
+        },
+        {
+          "n": "Alexa Huerta",
+          "type": "Y",
+          "m": 66,
+          "pid": "espn:3142994",
+          "nat": "Mexico"
         }
       ]
+    },
+    "scorers": {
+      "home": [
+        {
+          "n": "Nancy Antonio",
+          "m": 67,
+          "pid": "espn:259182"
+        }
+      ],
+      "away": []
     },
     "l1H": 2,
     "l1A": 2
