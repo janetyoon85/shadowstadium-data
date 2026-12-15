@@ -399851,7 +399851,7 @@
     "stadium": "한신 고시엔 구장",
     "timeTbd": false,
     "gameId": "20260608RTHS0",
-    "status": "scheduled"
+    "status": "cancelled"
   },
   {
     "date": "2026-06-09",
@@ -1190194,7 +1190194,7 @@
     "stadium": "에스타디오 뮈니시팔 카르타고노바",
     "timeTbd": false,
     "gameId": "fZtajy0nCn2A6CX",
-    "status": "live",
+    "status": "completed",
     "awayScore": 1,
     "homeScore": 1,
     "matchPeriod": "승부차기",
@@ -1190284,7 +1190284,64 @@
         }
       ]
     },
-    "phaseCode": "T32"
+    "phaseCode": "T32",
+    "homePkScore": 0,
+    "awayPkScore": 2,
+    "shootout": {
+      "home": [
+        {
+          "n": "Pablo de Blasis",
+          "made": false,
+          "order": 1,
+          "pid": "espn:119493",
+          "nat": "Argentina"
+        },
+        {
+          "n": "Adrian Corral",
+          "made": false,
+          "order": 2,
+          "pid": "espn:312384",
+          "nat": "Spain"
+        },
+        {
+          "n": "Marcos Moreno",
+          "made": false,
+          "order": 3,
+          "pid": "espn:368435",
+          "nat": "Spain"
+        },
+        {
+          "n": "Ibán",
+          "made": false,
+          "order": 4,
+          "pid": "espn:395605",
+          "nat": "Spain"
+        }
+      ],
+      "away": [
+        {
+          "n": "Giorgi Kochorashvili",
+          "made": true,
+          "order": 1,
+          "pid": "espn:258923",
+          "nat": "Georgia"
+        },
+        {
+          "n": "Juan Iglesias",
+          "made": false,
+          "order": 2,
+          "pid": "espn:279738",
+          "nat": "Spain"
+        },
+        {
+          "n": "Lucas Stassin",
+          "made": true,
+          "order": 3,
+          "pid": "espn:323033",
+          "nat": "Belgium"
+        }
+      ]
+    }
   },
   {
     "date": "2026-12-16",
