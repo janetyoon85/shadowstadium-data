@@ -1190286,7 +1190286,62 @@
     },
     "phaseCode": "T32",
     "homePkScore": 0,
-    "awayPkScore": 2
+    "awayPkScore": 2,
+    "shootout": {
+      "home": [
+        {
+          "n": "Pablo de Blasis",
+          "made": false,
+          "order": 1,
+          "pid": "espn:119493",
+          "nat": "Argentina"
+        },
+        {
+          "n": "Adrian Corral",
+          "made": false,
+          "order": 2,
+          "pid": "espn:312384",
+          "nat": "Spain"
+        },
+        {
+          "n": "Marcos Moreno",
+          "made": false,
+          "order": 3,
+          "pid": "espn:368435",
+          "nat": "Spain"
+        },
+        {
+          "n": "Ibán",
+          "made": false,
+          "order": 4,
+          "pid": "espn:395605",
+          "nat": "Spain"
+        }
+      ],
+      "away": [
+        {
+          "n": "Giorgi Kochorashvili",
+          "made": true,
+          "order": 1,
+          "pid": "espn:258923",
+          "nat": "Georgia"
+        },
+        {
+          "n": "Juan Iglesias",
+          "made": false,
+          "order": 2,
+          "pid": "espn:279738",
+          "nat": "Spain"
+        },
+        {
+          "n": "Lucas Stassin",
+          "made": true,
+          "order": 3,
+          "pid": "espn:323033",
+          "nat": "Belgium"
+        }
+      ]
+    }
   },
   {
     "date": "2026-12-16",
@@ -1190619,13 +1190674,13 @@
     "awayScore": 2,
     "inningInfo": "2회초",
     "liveState": {
-      "pitcher": "Jose Alvarez",
-      "batter": "Danry Vasquez",
-      "pitcherPid": "mlb:501625",
-      "batterPid": "mlb:606281",
-      "ball": 0,
-      "strike": 1,
-      "out": 0,
+      "pitcher": "Anderson Espinoza",
+      "batter": "Leonel Valera",
+      "pitcherPid": "mlb:659262",
+      "batterPid": "mlb:665987",
+      "ball": 1,
+      "strike": 2,
+      "out": 3,
       "bases": []
     }
   },
@@ -1190642,19 +1190697,16 @@
     "status": "live",
     "homeScore": 1,
     "awayScore": 2,
-    "inningInfo": "1회말",
+    "inningInfo": "2회초",
     "liveState": {
-      "pitcher": "Ronnie Williams",
-      "batter": "Elias Díaz",
-      "pitcherPid": "mlb:657122",
-      "batterPid": "mlb:553869",
-      "ball": 0,
-      "strike": 2,
-      "out": 2,
-      "bases": [
-        1,
-        3
-      ]
+      "pitcher": "Giussepe Velasquez",
+      "batter": "René Pinto",
+      "pitcherPid": "mlb:691908",
+      "batterPid": "mlb:650907",
+      "ball": 1,
+      "strike": 0,
+      "out": 1,
+      "bases": []
     }
   },
   {
@@ -1190669,19 +1190721,17 @@
     "gameId": "LVBP_MLBSTATS_869912",
     "status": "live",
     "homeScore": 2,
-    "awayScore": 2,
+    "awayScore": 4,
     "inningInfo": "2회초",
     "liveState": {
       "pitcher": "Wilmer Font",
-      "batter": "Orlando Arcia",
+      "batter": "Thairo Estrada",
       "pitcherPid": "mlb:521655",
-      "batterPid": "mlb:606115",
+      "batterPid": "mlb:642731",
       "ball": 1,
-      "strike": 0,
-      "out": 0,
-      "bases": [
-        1
-      ]
+      "strike": 2,
+      "out": 1,
+      "bases": []
     }
   },
   {
@@ -1190700,15 +1190750,16 @@
     "inningInfo": "1회말",
     "liveState": {
       "pitcher": "Daniel Mengden",
-      "batter": "Marco Hernández",
+      "batter": "Gregory Polanco",
       "pitcherPid": "mlb:596043",
-      "batterPid": "mlb:593523",
+      "batterPid": "mlb:570256",
       "ball": 0,
-      "strike": 0,
-      "out": 0,
+      "strike": 2,
+      "out": 1,
       "bases": [
         1,
-        2
+        2,
+        3
       ]
     }
   },
@@ -1190722,7 +1190773,22 @@
     "stadium": "Estadio Roberto Clemente Walker",
     "timeTbd": false,
     "gameId": "PWL_MLBSTATS_872009",
-    "status": "scheduled"
+    "status": "live",
+    "homeScore": 0,
+    "awayScore": 0,
+    "inningInfo": "1회초",
+    "liveState": {
+      "pitcher": "Chris Kachmar",
+      "batter": "Emmanuel Rivera",
+      "pitcherPid": "mlb:690148",
+      "batterPid": "mlb:656896",
+      "ball": 0,
+      "strike": 0,
+      "out": 1,
+      "bases": [
+        2
+      ]
+    }
   },
   {
     "date": "2026-12-16",
@@ -1190771,8 +1190837,8 @@
       "batter": "Rodolfo Castro",
       "pitcherPid": "mlb:656970",
       "batterPid": "mlb:666801",
-      "ball": 0,
-      "strike": 0,
+      "ball": 2,
+      "strike": 2,
       "out": 0,
       "bases": []
     }
@@ -1190793,12 +1190859,12 @@
     "inningInfo": "1회초",
     "liveState": {
       "pitcher": "Evan Grills",
-      "batter": "Gustavo Nunez",
+      "batter": "Cristhian Adames",
       "pitcherPid": "mlb:592361",
-      "batterPid": "mlb:516631",
+      "batterPid": "mlb:542436",
       "ball": 0,
       "strike": 0,
-      "out": 0,
+      "out": 1,
       "bases": []
     }
   },
