@@ -1,0 +1,52 @@
+name: Channel Subscribers Audit
+
+# 저장된 영상 채널의 구독자 수 조사(2026-12-15, 수동 1회) — 100명 미만 채널을 channel-subs.json 에 기록한다. 이후 수집·갱신이 그 채널 영상을 거른다.
+# 쿼터: videos.list 50개당 1유닛 + channels.list 50개당 1유닛(채널 1천 개 안팎이면 40유닛 안팎). 로그에 100명 미만 채널과 신뢰 채널 중 해당 목록을 출력한다.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fetch-highlight-videos
+  cancel-in-progress: false
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Fetch crawler code (private)
+        uses: ./.github/actions/fetch-code
+        with:
+          token: ${{ secrets.PRIVATE_DATA_TOKEN }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Audit channel subscribers
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+        run: node scripts/channel-subs-audit.mjs
+
+      - name: Commit and push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [[ -z "$(git status --porcelain channel-subs.json)" ]]; then echo "변경 없음"; exit 0; fi
+          git add channel-subs.json
+          git commit -m "chore(data): 채널 구독자 수 조사 ($(date +'%Y-%m-%d %H:%M'))"
+          for i in $(seq 1 20); do
+            if git push; then
+              exit 0
+            fi
+            echo "push rejected, rebasing onto origin/main and retrying ($i/20)"
+            git pull --rebase --autostash -X theirs origin main || { git rebase --abort 2>/dev/null || true; echo "rebase failed, retrying"; }
+            sleep $((RANDOM % 8 + 1))
+          done
+          echo "push failed after 20 retries"
+          exit 1
