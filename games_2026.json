@@ -399851,7 +399851,7 @@
     "stadium": "한신 고시엔 구장",
     "timeTbd": false,
     "gameId": "20260608RTHS0",
-    "status": "scheduled"
+    "status": "cancelled"
   },
   {
     "date": "2026-06-09",
@@ -1191512,7 +1191512,7 @@
       ]
     },
     "assistsChecked": true,
-    "assistsAt": 1797450759519
+    "assistsAt": 1797457967499
   },
   {
     "date": "2026-12-17",
@@ -1192042,7 +1192042,7 @@
     "status": "live",
     "awayScore": 2,
     "homeScore": 1,
-    "matchPeriod": "후반 47'",
+    "matchPeriod": "후반 90'+5'",
     "scorers": {
       "home": [
         {
@@ -1192053,12 +1192053,18 @@
       "away": [
         {
           "n": "아다마 트라오레",
-          "m": 73
+          "m": 73,
+          "a": "Adrià Altimira",
+          "apid": "espn:308006",
+          "aNat": "Spain"
         },
         {
           "n": "은송고",
           "m": 90,
-          "pid": "espn:414299"
+          "pid": "espn:414299",
+          "a": "Luismi Cruz",
+          "apid": "espn:324166",
+          "aNat": "Spain"
         }
       ]
     },
@@ -1192069,6 +1192075,13 @@
           "type": "Y",
           "m": 51,
           "pid": "espn:374629",
+          "nat": "Spain"
+        },
+        {
+          "n": "Iker Unzueta",
+          "type": "Y",
+          "m": 87,
+          "pid": "espn:279571",
           "nat": "Spain"
         }
       ],
@@ -1192115,28 +1192128,25 @@
     "scorers": {
       "home": [
         {
-          "n": "호르헤 헤란도",
+          "n": "Jorge Herrando",
           "m": 52,
           "og": true,
-          "nat": "Spain",
           "pid": "espn:307019"
         },
         {
-          "n": "루벤 킨타니야",
+          "n": "Rubén Quintanilla",
           "m": 58,
-          "nat": "Spain",
           "pid": "espn:362904"
         }
       ],
       "away": [
         {
-          "n": "라울 가르시아",
+          "n": "Raúl García",
           "m": 67,
-          "a": "Kike Barja",
-          "nat": "Spain",
           "pid": "espn:296163",
-          "aNat": "Spain",
-          "apid": "espn:209580"
+          "a": "Kike Barja",
+          "apid": "espn:209580",
+          "aNat": "Spain"
         }
       ]
     },
@@ -1192189,32 +1192199,7 @@
         }
       ]
     },
-    "phaseCode": "T32",
-    "scorers": {
-      "home": [
-        {
-          "n": "Jorge Herrando",
-          "m": 52,
-          "og": true,
-          "pid": "espn:307019"
-        },
-        {
-          "n": "Rubén Quintanilla",
-          "m": 58,
-          "pid": "espn:362904"
-        }
-      ],
-      "away": [
-        {
-          "n": "Raúl García",
-          "m": 67,
-          "pid": "espn:296163",
-          "a": "Kike Barja",
-          "apid": "espn:209580",
-          "aNat": "Spain"
-        }
-      ]
-    }
+    "phaseCode": "T32"
   },
   {
     "date": "2026-12-17",
@@ -1192229,12 +1192214,15 @@
     "status": "live",
     "awayScore": 2,
     "homeScore": 1,
-    "matchPeriod": "후반 46'",
+    "matchPeriod": "후반 90'+4'",
     "scorers": {
       "home": [
         {
           "n": "알렉시스 가르시아",
-          "m": 31
+          "m": 31,
+          "a": "Iñaki Álvarez",
+          "apid": "espn:299954",
+          "aNat": "Spain"
         }
       ],
       "away": [
@@ -1192265,7 +1192253,7 @@
     "status": "live",
     "awayScore": 1,
     "homeScore": 1,
-    "matchPeriod": "후반 45'",
+    "matchPeriod": "후반 90'+4'",
     "scorers": {
       "home": [
         {
@@ -1192419,7 +1192407,7 @@
     "stadium": "U-Power Stadium",
     "timeTbd": false,
     "gameId": "WUCL_ESPN_401916971",
-    "status": "live",
+    "status": "completed",
     "homeScore": 1,
     "awayScore": 6,
     "matchPeriod": "후반 90'+4'",
@@ -1192428,28 +1192416,19 @@
         {
           "n": "Haley Bugeja",
           "m": 64,
-          "pid": "espn:339556",
-          "a": "Benedetta Glionna",
-          "apid": "espn:270050",
-          "aNat": "Italy"
+          "pid": "espn:339556"
         }
       ],
       "away": [
         {
           "n": "Frida Maanum",
           "m": 2,
-          "pid": "espn:259331",
-          "a": "Taylor Hinds",
-          "apid": "espn:323520",
-          "aNat": "England"
+          "pid": "espn:259331"
         },
         {
           "n": "Georgia Stanway",
           "m": 13,
-          "pid": "espn:271567",
-          "a": "Frida Maanum",
-          "apid": "espn:259331",
-          "aNat": "Norway"
+          "pid": "espn:271567"
         },
         {
           "n": "Alessia Russo",
@@ -1192466,6 +1192445,12 @@
           "m": 69,
           "pk": true,
           "pid": "espn:263683"
+        },
+        {
+          "n": "Stina Blackstenius",
+          "m": 90,
+          "x": 3,
+          "pid": "espn:240274"
         }
       ]
     },
@@ -1192564,7 +1192549,7 @@
     "status": "live",
     "homeScore": 4,
     "awayScore": 1,
-    "matchPeriod": "후반 90'+2'",
+    "matchPeriod": "후반 90'+4'",
     "scorers": {
       "home": [
         {
@@ -1192622,7 +1192607,7 @@
     "status": "live",
     "homeScore": 3,
     "awayScore": 2,
-    "matchPeriod": "후반 90'+5'",
+    "matchPeriod": "후반 90'+6'",
     "scorers": {
       "home": [
         {
@@ -1192955,7 +1192940,7 @@
     "status": "live",
     "homeScore": 1,
     "awayScore": 0,
-    "matchPeriod": "후반 90'+4'",
+    "matchPeriod": "후반 90'+5'",
     "scorers": {
       "home": [
         {
