@@ -46,10 +46,14 @@ jobs:
       - name: Run player nationality fallback
         run: node scripts/backfill-player-nat-wikidata.mjs || echo "국적 보완 실패(무시)"
 
+      # 추가 언어 선수 이름(2026-12-18) — 위키데이터 라벨로 폴란드어·우크라이나어 등 33개 언어 이름을 player-name-i18n-extra.json 에 채운다(회당 120명, 요청 제한이면 스스로 멈춘다)
+      - name: Run player extra-language names backfill
+        run: node scripts/backfill-player-names-extra.mjs || echo "추가 언어 이름 백필 실패(무시)"
+
       - name: Check for changes
         id: changes
         run: |
-          if [[ -n "$(git status --porcelain player-name-ko.json player-ko-tried.json player-name-i18n.json player-name-latin.json player-latin-tried.json player-nat-fallback.json player-nat-tried.json)" ]]; then
+          if [[ -n "$(git status --porcelain player-name-ko.json player-ko-tried.json player-name-i18n.json player-name-latin.json player-latin-tried.json player-nat-fallback.json player-nat-tried.json player-name-i18n-extra.json player-extra-tried.json)" ]]; then
             echo "changed=true" >> $GITHUB_OUTPUT
           else
             echo "changed=false" >> $GITHUB_OUTPUT
@@ -62,7 +66,8 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add player-name-ko.json player-ko-tried.json player-name-i18n.json
           git add player-nat-fallback.json player-nat-tried.json 2>/dev/null || true
-          git add player-name-latin.json player-latin-tried.json 2>/dev/null || true # 새 파일은 첫 실행 전엔 없을 수 있다 — 따로 add 해야 기존 파일 add 가 깨지지 않는다
+          git add player-name-latin.json player-latin-tried.json 2>/dev/null || true
+          git add player-name-i18n-extra.json player-extra-tried.json 2>/dev/null || true # 새 파일은 첫 실행 전엔 없을 수 있다 — 따로 add 해야 기존 파일 add 가 깨지지 않는다
           git commit -m "chore(data): 선수 한글명 백필 ($(date +'%Y-%m-%d %H:%M'))"
           for i in $(seq 1 20); do
             if git push; then
