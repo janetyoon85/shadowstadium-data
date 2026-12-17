@@ -59,7 +59,7 @@ jobs:
         env:
           DISCORD_WEBHOOK_URL_AUTO: ${{ secrets.DISCORD_WEBHOOK_URL_AUTO }}
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
-        run: node scripts/verify-team-logos.mjs --fix
+        run: node scripts/verify-team-logos.mjs
         continue-on-error: true
 
       - name: Run health check

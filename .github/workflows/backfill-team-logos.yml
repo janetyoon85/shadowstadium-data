@@ -38,7 +38,7 @@ jobs:
         env:
           DISCORD_WEBHOOK_URL_AUTO: ${{ secrets.DISCORD_WEBHOOK_URL_AUTO }}
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
-        run: node scripts/verify-team-logos.mjs --fix || echo "verify-team-logos failed (non-fatal)"
+        run: node scripts/verify-team-logos.mjs || echo "verify-team-logos failed (non-fatal)"
 
       - name: Check for changes
         id: changes
