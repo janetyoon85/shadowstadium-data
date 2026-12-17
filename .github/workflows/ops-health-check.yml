@@ -62,6 +62,14 @@ jobs:
         run: node scripts/verify-team-logos.mjs
         continue-on-error: true
 
+      # 로고 3중 점검(2026-12-18): 곧 경기하는 클럽의 로고를 플래시스코어 로고와도 비교해 다르면 디스코드로 알린다(자동 교체 없음). 한 번에 40곳씩.
+      - name: Verify upcoming clubs' logos against Flashscore
+        env:
+          DISCORD_WEBHOOK_URL_AUTO: ${{ secrets.DISCORD_WEBHOOK_URL_AUTO }}
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+        run: node scripts/verify-logos-flashscore.mjs
+        continue-on-error: true
+
       - name: Run health check
         env:
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
@@ -73,7 +81,7 @@ jobs:
 
       - name: Commit state
         run: |
-          git add ops-health-state.json team-name-en.json team-name-i18n-auto.json team-logos.json team-logo-aliases.json team-logos-wiki-auto-tried.json team-logo-verify.json team-logo-verify-state.json team-logo-verify-id-state.json
+          git add ops-health-state.json team-name-en.json team-name-i18n-auto.json team-logos.json team-logo-aliases.json team-logos-wiki-auto-tried.json team-logo-verify.json team-logo-verify-state.json team-logo-verify-id-state.json team-logo-fs-state.json
           git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
