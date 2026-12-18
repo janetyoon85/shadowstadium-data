@@ -7,6 +7,9 @@ on:
     - cron: '0 12 * * *'  # 2026-12-18 하루 한 번, 한국 밤 9시(UTC 12시) — 사용자: "밤 9시에 한번 딱"
   workflow_dispatch:
     inputs:
+      force:
+        description: '1 = 밤 9시·하루 한 번 제한 없이 지금 보고(수동 확인용)'
+        default: '0'
       selftest:
         description: '1 = 보고하지 않고 번역(Gemini) 점검만 실행'
         default: '0'
@@ -48,6 +51,7 @@ jobs:
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
           # 번역: 키가 있으면 Gemini(구글 AI 스튜디오 무료 키), 없거나 실패하면 키 없는 무료 번역. 비밀값 GEMINI_API_KEY 는 저장소 설정에서 등록.
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          REPORT_FORCE: ${{ github.event.inputs.force || '0' }} # 1 = 시간·하루 한 번 제한 없이 지금 보냄(수동 확인용)
         run: node scripts/report-new-videos.mjs
 
       - name: Commit state
