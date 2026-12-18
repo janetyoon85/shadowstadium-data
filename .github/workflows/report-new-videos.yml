@@ -5,6 +5,9 @@ name: Report New Videos
 on:
   schedule:
     - cron: '0 12 * * *'  # 2026-12-18 하루 한 번, 한국 밤 9시(UTC 12시) — 사용자: "밤 9시에 한번 딱"
+    - cron: '20 12 * * *'  # 같은 일을 하는 예비 시각(GitHub 스케줄이 가끔 통째로 건너뛰어 2026-12-18 밤 9시 정시 실행이 빠졌다) — 하루 한 번 제한이 있어 중복 발송 없음
+    - cron: '45 12 * * *'
+    - cron: '15 13 * * *'
   workflow_dispatch:
     inputs:
       force:
