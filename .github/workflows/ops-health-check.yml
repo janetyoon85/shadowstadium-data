@@ -86,7 +86,7 @@ jobs:
 
       - name: Commit state
         run: |
-          git add ops-health-state.json team-name-en.json team-name-i18n-auto.json team-logos.json team-logo-aliases.json team-logos-wiki-auto-tried.json team-logo-verify.json team-logo-verify-state.json team-logo-verify-id-state.json team-logo-fs-state.json team-name-fs-state.json
+          git add ops-health-state.json team-name-en.json team-name-i18n-auto.json team-logos.json team-logo-aliases.json team-logos-wiki-auto-tried.json team-logo-verify.json team-logo-verify-state.json team-logo-verify-id-state.json team-logo-keep.json team-logo-fs-state.json team-name-fs-state.json
           git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
