@@ -70,6 +70,11 @@ jobs:
         run: node scripts/verify-logos-flashscore.mjs
         continue-on-error: true
 
+      # 클럽 이름 현지어 채우기(2026-12-18): 곧 경기하는 클럽의 그리스·히브리·우크라이나·조지아·폴란드·헝가리어 이름을 플래시스코어에서 받아 team-name-i18n-auto.json 에 더한다(회당 12곳).
+      - name: Fill club names from Flashscore
+        run: node scripts/fill-club-names-flashscore.mjs
+        continue-on-error: true
+
       - name: Run health check
         env:
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
@@ -81,7 +86,7 @@ jobs:
 
       - name: Commit state
         run: |
-          git add ops-health-state.json team-name-en.json team-name-i18n-auto.json team-logos.json team-logo-aliases.json team-logos-wiki-auto-tried.json team-logo-verify.json team-logo-verify-state.json team-logo-verify-id-state.json team-logo-fs-state.json
+          git add ops-health-state.json team-name-en.json team-name-i18n-auto.json team-logos.json team-logo-aliases.json team-logos-wiki-auto-tried.json team-logo-verify.json team-logo-verify-state.json team-logo-verify-id-state.json team-logo-fs-state.json team-name-fs-state.json
           git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
