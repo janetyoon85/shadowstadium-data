@@ -75,6 +75,11 @@ jobs:
         run: node scripts/fill-club-names-flashscore.mjs
         continue-on-error: true
 
+      # 선수 사진 위키미디어 주소 자동 복구(2026-12-19, "espn:300103 (404)") — 커먼즈에서 파일 이름이 바뀐 사진은 이동 기록으로 새 이름을 찾아 바꾼다. 점검보다 먼저(같은 순환 구간).
+      - name: Auto-fix renamed player photo URLs
+        run: node scripts/autofix-player-photo-urls.mjs
+        continue-on-error: true
+
       - name: Run health check
         env:
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
@@ -87,6 +92,7 @@ jobs:
       - name: Commit state
         run: |
           git add ops-health-state.json team-name-en.json team-name-i18n-auto.json team-logos.json team-logo-aliases.json team-logos-wiki-auto-tried.json team-logo-verify.json team-logo-verify-state.json team-logo-verify-id-state.json team-logo-keep.json team-logo-fs-state.json team-name-fs-state.json
+          git add player-photos.json roster-photos.json roster-photo-faces.json team-rosters 2>/dev/null || true
           git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
