@@ -1,6 +1,6 @@
 {
   "KBO": {
-    "updatedAt": "2026-12-19T19:08:10.553Z",
+    "updatedAt": "2026-12-19T20:00:51.671Z",
     "seasonCode": "2026",
     "rows": [
       {
@@ -768,7 +768,7 @@
     ]
   },
   "K리그1": {
-    "updatedAt": "2026-12-19T19:08:14.157Z",
+    "updatedAt": "2026-12-19T20:00:55.730Z",
     "seasonCode": "2026",
     "rows": [
       {
@@ -1384,7 +1384,7 @@
     ]
   },
   "K리그2": {
-    "updatedAt": "2026-12-19T19:08:17.471Z",
+    "updatedAt": "2026-12-19T20:00:58.645Z",
     "seasonCode": "2026",
     "rows": [
       {
@@ -2098,7 +2098,7 @@
     ]
   },
   "MLB": {
-    "updatedAt": "2026-12-19T19:08:20.432Z",
+    "updatedAt": "2026-12-19T20:01:01.883Z",
     "seasonCode": "2026",
     "rows": [
       {
@@ -3456,7 +3456,7 @@
     ]
   },
   "NPB": {
-    "updatedAt": "2026-12-19T19:08:24.446Z",
+    "updatedAt": "2026-12-19T20:01:06.063Z",
     "seasonCode": "2026",
     "rows": [
       {
@@ -4073,7 +4073,7 @@
     ]
   },
   "EPL": {
-    "updatedAt": "2026-12-19T19:08:28.147Z",
+    "updatedAt": "2026-12-19T20:01:09.856Z",
     "seasonCode": "gMoc",
     "rows": [
       {
@@ -4097,8 +4097,18 @@
         "gd": 11
       },
       {
-        "team": "브라이턴 앤 호브",
+        "team": "리버풀",
         "rank": 3,
+        "played": 16,
+        "win": 8,
+        "loss": 3,
+        "draw": 5,
+        "pts": 29,
+        "gd": 7
+      },
+      {
+        "team": "브라이턴 앤 호브",
+        "rank": 4,
         "played": 15,
         "win": 8,
         "loss": 4,
@@ -4108,23 +4118,13 @@
       },
       {
         "team": "리즈 유나이티드",
-        "rank": 4,
+        "rank": 5,
         "played": 16,
         "win": 7,
         "loss": 3,
         "draw": 6,
         "pts": 27,
         "gd": 10
-      },
-      {
-        "team": "리버풀",
-        "rank": 5,
-        "played": 15,
-        "win": 7,
-        "loss": 3,
-        "draw": 6,
-        "pts": 27,
-        "gd": 6
       },
       {
         "team": "브렌트퍼드",
@@ -4189,12 +4189,12 @@
       {
         "team": "토트넘 홋스퍼",
         "rank": 12,
-        "played": 15,
+        "played": 16,
         "win": 5,
-        "loss": 5,
-        "draw": 6,
-        "pts": 21,
-        "gd": 1
+        "loss": 6,
+        "draw": 5,
+        "pts": 20,
+        "gd": 0
       },
       {
         "team": "에버턴",
@@ -4303,6 +4303,18 @@
         "redCards": 1
       },
       {
+        "team": "리버풀",
+        "goals": 23,
+        "goalsConceded": 16,
+        "shots": 186,
+        "shotsOnTarget": 84,
+        "possession": 54.2,
+        "passesAccuracy": 83.45,
+        "fouls": 218,
+        "yellowCards": 37,
+        "redCards": 2
+      },
+      {
         "team": "브라이턴 앤 호브",
         "goals": 28,
         "goalsConceded": 11,
@@ -4325,18 +4337,6 @@
         "fouls": 200,
         "yellowCards": 29,
         "redCards": 0
-      },
-      {
-        "team": "리버풀",
-        "goals": 21,
-        "goalsConceded": 15,
-        "shots": 171,
-        "shotsOnTarget": 77,
-        "possession": 54.6,
-        "passesAccuracy": 83.46,
-        "fouls": 205,
-        "yellowCards": 33,
-        "redCards": 2
       },
       {
         "team": "브렌트퍼드",
@@ -4412,14 +4412,14 @@
       },
       {
         "team": "토트넘 홋스퍼",
-        "goals": 16,
-        "goalsConceded": 15,
-        "shots": 155,
-        "shotsOnTarget": 67,
-        "possession": 62.7,
-        "passesAccuracy": 88.35,
-        "fouls": 205,
-        "yellowCards": 28,
+        "goals": 17,
+        "goalsConceded": 17,
+        "shots": 167,
+        "shotsOnTarget": 73,
+        "possession": 62.1,
+        "passesAccuracy": 88.31,
+        "fouls": 218,
+        "yellowCards": 31,
         "redCards": 1
       },
       {
@@ -4568,7 +4568,7 @@
         "name": "알렉산더 이삭",
         "team": "리버풀",
         "pos": "FW",
-        "played": 14,
+        "played": 15,
         "goals": 7,
         "assists": 0,
         "yellowCards": 1,
@@ -4796,6 +4796,17 @@
         "country": "네덜란드"
       },
       {
+        "name": "제임스 매디슨",
+        "team": "토트넘",
+        "pos": "MF",
+        "played": 11,
+        "goals": 4,
+        "assists": 0,
+        "yellowCards": 2,
+        "redCards": 0,
+        "country": "잉글랜드"
+      },
+      {
         "name": "케빈 샤데",
         "team": "브렌트퍼드",
         "pos": "MF",
@@ -4838,22 +4849,11 @@
         "yellowCards": 0,
         "redCards": 0,
         "country": "부르키나파소"
-      },
-      {
-        "name": "이고르 치아구",
-        "team": "브렌트퍼드",
-        "pos": "FW",
-        "played": 13,
-        "goals": 3,
-        "assists": 3,
-        "yellowCards": 4,
-        "redCards": 1,
-        "country": "브라질"
       }
     ]
   },
   "EFL": {
-    "updatedAt": "2026-12-19T19:08:31.597Z",
+    "updatedAt": "2026-12-19T20:01:12.908Z",
     "seasonCode": "Gpa6",
     "rows": [
       {
@@ -5721,7 +5721,7 @@
     ]
   },
   "LALIGA": {
-    "updatedAt": "2026-12-19T19:08:34.286Z",
+    "updatedAt": "2026-12-19T20:01:15.755Z",
     "seasonCode": "AKz3",
     "rows": [
       {
@@ -5777,12 +5777,12 @@
       {
         "team": "비야레알",
         "rank": 6,
-        "played": 16,
+        "played": 17,
         "win": 8,
         "loss": 6,
         "draw": 3,
         "pts": 27,
-        "gd": 6
+        "gd": 8
       },
       {
         "team": "레알 소시에다드",
@@ -5847,12 +5847,12 @@
       {
         "team": "오사수나",
         "rank": 13,
-        "played": 16,
+        "played": 17,
         "win": 5,
         "loss": 8,
         "draw": 4,
         "pts": 19,
-        "gd": -13
+        "gd": -15
       },
       {
         "team": "바예카노",
@@ -5988,14 +5988,14 @@
       },
       {
         "team": "비야레알",
-        "goals": 26,
-        "goalsConceded": 20,
-        "shots": 177,
-        "shotsOnTarget": 88,
-        "possession": 57.6,
-        "passesAccuracy": 87.89,
-        "fouls": 183,
-        "yellowCards": 37,
+        "goals": 29,
+        "goalsConceded": 21,
+        "shots": 192,
+        "shotsOnTarget": 94,
+        "possession": 58,
+        "passesAccuracy": 88.12,
+        "fouls": 200,
+        "yellowCards": 41,
         "redCards": 2
       },
       {
@@ -6072,15 +6072,15 @@
       },
       {
         "team": "오사수나",
-        "goals": 16,
-        "goalsConceded": 29,
-        "shots": 129,
-        "shotsOnTarget": 59,
-        "possession": 43.9,
-        "passesAccuracy": 80.65,
-        "fouls": 235,
-        "yellowCards": 40,
-        "redCards": 1
+        "goals": 17,
+        "goalsConceded": 32,
+        "shots": 142,
+        "shotsOnTarget": 65,
+        "possession": 43.4,
+        "passesAccuracy": 80.6,
+        "fouls": 246,
+        "yellowCards": 44,
+        "redCards": 2
       },
       {
         "team": "바예카노",
@@ -6194,10 +6194,10 @@
         "name": "안테 부디미르",
         "team": "오사수나",
         "pos": "FW",
-        "played": 16,
+        "played": 17,
         "goals": 10,
         "assists": 0,
-        "yellowCards": 2,
+        "yellowCards": 3,
         "redCards": 0,
         "country": "크로아티아"
       },
@@ -6222,6 +6222,17 @@
         "yellowCards": 1,
         "redCards": 0,
         "country": "스페인"
+      },
+      {
+        "name": "조르지 미카우타제",
+        "team": "비야레알",
+        "pos": "FW",
+        "played": 17,
+        "goals": 8,
+        "assists": 1,
+        "yellowCards": 1,
+        "redCards": 0,
+        "country": "조지아"
       },
       {
         "name": "알렉스 바에나",
@@ -6277,17 +6288,6 @@
         "yellowCards": 1,
         "redCards": 0,
         "country": "스페인"
-      },
-      {
-        "name": "조르지 미카우타제",
-        "team": "비야레알",
-        "pos": "FW",
-        "played": 16,
-        "goals": 6,
-        "assists": 1,
-        "yellowCards": 1,
-        "redCards": 0,
-        "country": "조지아"
       },
       {
         "name": "루카 수치치",
@@ -6501,7 +6501,7 @@
     ]
   },
   "BUNDESLIGA": {
-    "updatedAt": "2026-12-19T19:08:37.431Z",
+    "updatedAt": "2026-12-19T20:01:18.737Z",
     "seasonCode": "QAF5",
     "rows": [
       {
@@ -6517,12 +6517,12 @@
       {
         "team": "보루시아 도르트문트",
         "rank": 2,
-        "played": 13,
+        "played": 14,
         "win": 9,
         "loss": 2,
         "draw": 3,
         "pts": 30,
-        "gd": 12
+        "gd": 10
       },
       {
         "team": "바이에른 뮌헨",
@@ -6547,12 +6547,12 @@
       {
         "team": "RB 라이프치히",
         "rank": 5,
-        "played": 13,
+        "played": 14,
         "win": 8,
         "loss": 5,
         "draw": 1,
         "pts": 25,
-        "gd": 13
+        "gd": 15
       },
       {
         "team": "아우크스부르크",
@@ -6701,14 +6701,14 @@
       {
         "team": "보루시아 도르트문트",
         "goals": 23,
-        "goalsConceded": 11,
-        "shots": 141,
+        "goalsConceded": 13,
+        "shots": 146,
         "shotsOnTarget": 68,
-        "possession": 54.3,
-        "passesAccuracy": 84.25,
-        "fouls": 135,
+        "possession": 52.8,
+        "passesAccuracy": 83.79,
+        "fouls": 148,
         "yellowCards": 25,
-        "redCards": 1
+        "redCards": 3
       },
       {
         "team": "바이에른 뮌헨",
@@ -6736,14 +6736,14 @@
       },
       {
         "team": "RB 라이프치히",
-        "goals": 36,
+        "goals": 38,
         "goalsConceded": 23,
-        "shots": 181,
-        "shotsOnTarget": 92,
-        "possession": 57.1,
-        "passesAccuracy": 86.12,
-        "fouls": 138,
-        "yellowCards": 14,
+        "shots": 200,
+        "shotsOnTarget": 100,
+        "possession": 57.7,
+        "passesAccuracy": 86.37,
+        "fouls": 148,
+        "yellowCards": 16,
         "redCards": 0
       },
       {
@@ -6938,6 +6938,17 @@
         "country": "독일"
       },
       {
+        "name": "크리스토퍼 은쿤쿠",
+        "team": "라이프치히",
+        "pos": "FW",
+        "played": 12,
+        "goals": 8,
+        "assists": 3,
+        "yellowCards": 0,
+        "redCards": 0,
+        "country": "프랑스"
+      },
+      {
         "name": "유네스 에브누탈리브",
         "team": "프랑크푸르트",
         "pos": "FW",
@@ -7004,17 +7015,6 @@
         "country": "독일"
       },
       {
-        "name": "크리스토퍼 은쿤쿠",
-        "team": "라이프치히",
-        "pos": "FW",
-        "played": 11,
-        "goals": 6,
-        "assists": 3,
-        "yellowCards": 0,
-        "redCards": 0,
-        "country": "프랑스"
-      },
-      {
         "name": "조나단 버카르트",
         "team": "프랑크푸르트",
         "pos": "FW",
@@ -7040,7 +7040,7 @@
         "name": "카르도주",
         "team": "라이프치히",
         "pos": "FW",
-        "played": 11,
+        "played": 12,
         "goals": 6,
         "assists": 0,
         "yellowCards": 1,
@@ -7051,9 +7051,9 @@
         "name": "안토니오 누사",
         "team": "라이프치히",
         "pos": "MF",
-        "played": 13,
+        "played": 14,
         "goals": 5,
-        "assists": 7,
+        "assists": 8,
         "yellowCards": 2,
         "redCards": 0,
         "country": "노르웨이"
@@ -7073,7 +7073,7 @@
         "name": "세르후 기라시",
         "team": "도르트문트",
         "pos": "FW",
-        "played": 11,
+        "played": 12,
         "goals": 5,
         "assists": 2,
         "yellowCards": 1,
@@ -7194,7 +7194,7 @@
         "name": "파비우 실바",
         "team": "도르트문트",
         "pos": "FW",
-        "played": 12,
+        "played": 13,
         "goals": 4,
         "assists": 2,
         "yellowCards": 1,
@@ -7224,20 +7224,20 @@
         "country": "튀르키예"
       },
       {
-        "name": "다요 우파메카노",
-        "team": "바이에른 뮌헨",
-        "pos": "DF",
-        "played": 12,
+        "name": "크리스토프 바움가르트너",
+        "team": "라이프치히",
+        "pos": "MF",
+        "played": 8,
         "goals": 4,
-        "assists": 0,
-        "yellowCards": 3,
+        "assists": 1,
+        "yellowCards": 0,
         "redCards": 0,
-        "country": "프랑스"
+        "country": "오스트리아"
       }
     ]
   },
   "SERIEA": {
-    "updatedAt": "2026-12-19T19:08:40.203Z",
+    "updatedAt": "2026-12-19T20:01:21.834Z",
     "seasonCode": "YUEy",
     "rows": [
       {
@@ -7276,8 +7276,8 @@
         "played": 15,
         "win": 10,
         "loss": 2,
-        "draw": 3,
-        "pts": 33,
+        "draw": 4,
+        "pts": 34,
         "gd": 27
       },
       {
@@ -7306,8 +7306,8 @@
         "played": 15,
         "win": 7,
         "loss": 5,
-        "draw": 3,
-        "pts": 24,
+        "draw": 4,
+        "pts": 25,
         "gd": 7
       },
       {
@@ -8017,7 +8017,7 @@
     ]
   },
   "LIGUE1": {
-    "updatedAt": "2026-12-19T19:08:43.535Z",
+    "updatedAt": "2026-12-19T20:01:24.914Z",
     "seasonCode": "yEGP",
     "rows": [
       {
@@ -8753,7 +8753,7 @@
     ]
   },
   "EREDIVISIE": {
-    "updatedAt": "2026-12-19T19:08:46.238Z",
+    "updatedAt": "2026-12-19T20:01:27.720Z",
     "seasonCode": "rY5l",
     "rows": [
       {
@@ -8807,24 +8807,24 @@
         "gd": 12
       },
       {
-        "team": "포르투나 시타르트",
-        "rank": 6,
-        "played": 16,
-        "win": 7,
-        "loss": 4,
-        "draw": 6,
-        "pts": 27,
-        "gd": -1
-      },
-      {
         "team": "페예노르트",
-        "rank": 7,
+        "rank": 6,
         "played": 16,
         "win": 7,
         "loss": 4,
         "draw": 5,
         "pts": 26,
         "gd": 16
+      },
+      {
+        "team": "포르투나 시타르트",
+        "rank": 7,
+        "played": 16,
+        "win": 6,
+        "loss": 5,
+        "draw": 6,
+        "pts": 24,
+        "gd": -1
       },
       {
         "team": "흐로닝언",
@@ -8897,24 +8897,24 @@
         "gd": -11
       },
       {
-        "team": "텔스타",
+        "team": "스파르타 로테르담",
         "rank": 15,
+        "played": 15,
+        "win": 4,
+        "loss": 8,
+        "draw": 4,
+        "pts": 16,
+        "gd": -15
+      },
+      {
+        "team": "텔스타",
+        "rank": 16,
         "played": 17,
         "win": 3,
         "loss": 9,
         "draw": 5,
         "pts": 14,
         "gd": -11
-      },
-      {
-        "team": "스파르타 로테르담",
-        "rank": 16,
-        "played": 15,
-        "win": 3,
-        "loss": 9,
-        "draw": 4,
-        "pts": 13,
-        "gd": -15
       },
       {
         "team": "ADO 덴 하그",
@@ -8999,18 +8999,6 @@
         "redCards": 0
       },
       {
-        "team": "포르투나 시타르트",
-        "goals": 22,
-        "goalsConceded": 23,
-        "shots": 125,
-        "shotsOnTarget": 60,
-        "possession": 37.4,
-        "passesAccuracy": 76.2,
-        "fouls": 182,
-        "yellowCards": 28,
-        "redCards": 1
-      },
-      {
         "team": "페예노르트",
         "goals": 44,
         "goalsConceded": 28,
@@ -9021,6 +9009,18 @@
         "fouls": 141,
         "yellowCards": 19,
         "redCards": 0
+      },
+      {
+        "team": "포르투나 시타르트",
+        "goals": 22,
+        "goalsConceded": 23,
+        "shots": 125,
+        "shotsOnTarget": 60,
+        "possession": 37.4,
+        "passesAccuracy": 76.2,
+        "fouls": 182,
+        "yellowCards": 28,
+        "redCards": 1
       },
       {
         "team": "흐로닝언",
@@ -9107,18 +9107,6 @@
         "redCards": 1
       },
       {
-        "team": "텔스타",
-        "goals": 23,
-        "goalsConceded": 34,
-        "shots": 148,
-        "shotsOnTarget": 61,
-        "possession": 45.1,
-        "passesAccuracy": 80.53,
-        "fouls": 180,
-        "yellowCards": 22,
-        "redCards": 1
-      },
-      {
         "team": "스파르타 로테르담",
         "goals": 24,
         "goalsConceded": 39,
@@ -9128,6 +9116,18 @@
         "passesAccuracy": 80.01,
         "fouls": 174,
         "yellowCards": 24,
+        "redCards": 1
+      },
+      {
+        "team": "텔스타",
+        "goals": 23,
+        "goalsConceded": 34,
+        "shots": 148,
+        "shotsOnTarget": 61,
+        "possession": 45.1,
+        "passesAccuracy": 80.53,
+        "fouls": 180,
+        "yellowCards": 22,
         "redCards": 1
       },
       {
@@ -9489,7 +9489,7 @@
     ]
   },
   "MLS": {
-    "updatedAt": "2026-12-19T19:08:49.286Z",
+    "updatedAt": "2026-12-19T20:01:30.838Z",
     "seasonCode": "kFAV",
     "rows": [
       {
@@ -10519,7 +10519,7 @@
     ]
   },
   "SCOTLAND": {
-    "updatedAt": "2026-12-19T19:08:52.221Z",
+    "updatedAt": "2026-12-19T20:01:33.855Z",
     "seasonCode": "tcRg",
     "rows": [
       {
@@ -11123,7 +11123,7 @@
     ]
   },
   "DENMARK": {
-    "updatedAt": "2026-12-19T19:08:55.310Z",
+    "updatedAt": "2026-12-19T20:01:36.701Z",
     "seasonCode": "ut8A",
     "rows": [
       {
@@ -11727,7 +11727,7 @@
     ]
   },
   "SAUDI": {
-    "updatedAt": "2026-12-19T19:08:58.551Z",
+    "updatedAt": "2026-12-19T20:01:39.566Z",
     "seasonCode": "mNWf",
     "rows": [
       {
@@ -12463,7 +12463,7 @@
     ]
   },
   "J1": {
-    "updatedAt": "2026-12-19T19:09:01.468Z",
+    "updatedAt": "2026-12-19T20:01:42.789Z",
     "seasonCode": "sxaF",
     "rows": [
       {
@@ -13243,7 +13243,7 @@
     ]
   },
   "UCL": {
-    "updatedAt": "2026-12-19T19:09:04.600Z",
+    "updatedAt": "2026-12-19T20:01:45.857Z",
     "seasonCode": "SwZB",
     "rows": [
       {
@@ -14375,7 +14375,7 @@
     ]
   },
   "UEL": {
-    "updatedAt": "2026-12-19T19:09:07.393Z",
+    "updatedAt": "2026-12-19T20:01:48.951Z",
     "seasonCode": "zKAT",
     "rows": [
       {
@@ -15507,7 +15507,7 @@
     ]
   },
   "UECL": {
-    "updatedAt": "2026-12-19T19:09:10.565Z",
+    "updatedAt": "2026-12-19T20:01:51.979Z",
     "seasonCode": "cKUe",
     "rows": [
       {
@@ -16639,7 +16639,7 @@
     ]
   },
   "ACL": {
-    "updatedAt": "2026-12-19T19:09:13.444Z",
+    "updatedAt": "2026-12-19T20:01:54.919Z",
     "seasonCode": "oNJx",
     "rows": [
       {
@@ -17715,7 +17715,7 @@
     ]
   },
   "ACL2": {
-    "updatedAt": "2026-12-19T19:09:16.233Z",
+    "updatedAt": "2026-12-19T20:01:57.692Z",
     "seasonCode": "PtcK",
     "rows": [
       {
@@ -18791,7 +18791,7 @@
     ]
   },
   "WORLDCUP": {
-    "updatedAt": "2026-12-19T19:09:19.189Z",
+    "updatedAt": "2026-12-19T20:02:00.602Z",
     "seasonCode": "3F9X",
     "rows": [
       {
@@ -20235,7 +20235,7 @@
     ]
   },
   "AFRICACUP": {
-    "updatedAt": "2026-12-19T19:09:22.584Z",
+    "updatedAt": "2026-12-19T20:02:03.839Z",
     "seasonCode": "GZMA",
     "rows": [
       {
@@ -21127,7 +21127,7 @@
     ]
   },
   "U17WORLDCUP": {
-    "updatedAt": "2026-12-19T19:09:25.253Z",
+    "updatedAt": "2026-12-19T20:02:07.028Z",
     "seasonCode": "LjKn",
     "rows": [
       {
@@ -22571,7 +22571,7 @@
     ]
   },
   "CONCACAFCUP": {
-    "updatedAt": "2026-12-19T19:09:28.300Z",
+    "updatedAt": "2026-12-19T20:02:09.914Z",
     "seasonCode": "G9oo",
     "rows": [
       {
@@ -23505,7 +23505,7 @@
     ]
   },
   "UNL": {
-    "updatedAt": "2026-12-19T19:09:31.478Z",
+    "updatedAt": "2026-12-19T20:02:12.764Z",
     "seasonCode": "0Eel",
     "rows": [
       {
@@ -25087,7 +25087,7 @@
     ]
   },
   "WCQUEFA": {
-    "updatedAt": "2026-12-19T19:09:34.289Z",
+    "updatedAt": "2026-12-19T20:02:15.920Z",
     "seasonCode": "lbrT",
     "rows": [
       {
@@ -26669,7 +26669,7 @@
     ]
   },
   "WCQAFC": {
-    "updatedAt": "2026-12-19T19:09:37.328Z",
+    "updatedAt": "2026-12-19T20:02:18.877Z",
     "seasonCode": "ECsm",
     "rows": [
       {
@@ -27837,7 +27837,7 @@
     ]
   },
   "ASIANCUP": {
-    "updatedAt": "2026-12-19T19:09:40.157Z",
+    "updatedAt": "2026-12-19T20:02:21.774Z",
     "seasonCode": "h5za",
     "rows": [
       {
@@ -28639,7 +28639,7 @@
     ]
   },
   "U17ASIANCUP": {
-    "updatedAt": "2026-12-19T19:09:43.463Z",
+    "updatedAt": "2026-12-19T20:02:24.667Z",
     "seasonCode": "W0Pm",
     "rows": [
       {
@@ -29324,7 +29324,7 @@
     ]
   },
   "U20ASIANCUP": {
-    "updatedAt": "2026-12-19T19:09:46.383Z",
+    "updatedAt": "2026-12-19T20:02:27.893Z",
     "seasonCode": "fVyG",
     "rows": [
       {
@@ -29669,7 +29669,7 @@
     "players": []
   },
   "U23ASIANCUP": {
-    "updatedAt": "2026-12-19T19:09:49.563Z",
+    "updatedAt": "2026-12-19T20:02:30.847Z",
     "seasonCode": "Ui6E",
     "rows": [
       {
@@ -30377,7 +30377,7 @@
     ]
   },
   "WOMENASIANCUP": {
-    "updatedAt": "2026-12-19T19:09:52.579Z",
+    "updatedAt": "2026-12-19T20:02:33.869Z",
     "seasonCode": "HlL4",
     "rows": [
       {
@@ -30993,7 +30993,7 @@
     ]
   },
   "U20WOMENASIANCUP": {
-    "updatedAt": "2026-12-19T19:09:55.452Z",
+    "updatedAt": "2026-12-19T20:02:36.828Z",
     "seasonCode": "BMHu",
     "rows": [
       {
@@ -31609,7 +31609,7 @@
     ]
   },
   "AFFCUP": {
-    "updatedAt": "2026-12-19T19:09:58.394Z",
+    "updatedAt": "2026-12-19T20:02:39.943Z",
     "seasonCode": "lOl0",
     "rows": [
       {
@@ -32179,7 +32179,7 @@
     ]
   },
   "E1MEN": {
-    "updatedAt": "2026-12-19T19:10:01.328Z",
+    "updatedAt": "2026-12-19T20:02:42.752Z",
     "seasonCode": "uqX4",
     "rows": [
       {
@@ -32607,7 +32607,7 @@
     ]
   },
   "E1WOMEN": {
-    "updatedAt": "2026-12-19T19:10:04.138Z",
+    "updatedAt": "2026-12-19T20:02:45.912Z",
     "seasonCode": "fIhY",
     "rows": [
       {
@@ -32919,7 +32919,7 @@
     ]
   },
   "COPAAMERICA": {
-    "updatedAt": "2026-12-19T19:10:07.152Z",
+    "updatedAt": "2026-12-19T20:02:48.986Z",
     "seasonCode": "2bjq",
     "rows": [
       {
@@ -33627,7 +33627,7 @@
     ]
   },
   "CLUBWORLDCUP": {
-    "updatedAt": "2026-12-19T19:10:10.345Z",
+    "updatedAt": "2026-12-19T20:02:51.576Z",
     "seasonCode": "o2Rl",
     "rows": [
       {
@@ -34703,7 +34703,7 @@
     ]
   },
   "UEFAEURO": {
-    "updatedAt": "2026-12-19T19:10:13.541Z",
+    "updatedAt": "2026-12-19T20:02:55.028Z",
     "seasonCode": "bNU9",
     "rows": [
       {
@@ -35595,7 +35595,7 @@
     ]
   },
   "U20WORLDCUP": {
-    "updatedAt": "2026-12-19T19:10:16.542Z",
+    "updatedAt": "2026-12-19T20:02:57.943Z",
     "seasonCode": "o26O",
     "rows": [
       {
@@ -36487,7 +36487,7 @@
     ]
   },
   "U20WOMENWORLDCUP": {
-    "updatedAt": "2026-12-19T19:10:19.215Z",
+    "updatedAt": "2026-12-19T20:03:00.581Z",
     "seasonCode": "0Lw5",
     "rows": [
       {
@@ -37379,7 +37379,7 @@
     ]
   },
   "U17WOMENASIANCUP": {
-    "updatedAt": "2026-12-19T19:10:22.288Z",
+    "updatedAt": "2026-12-19T20:03:03.902Z",
     "seasonCode": "DbeE",
     "rows": [
       {
