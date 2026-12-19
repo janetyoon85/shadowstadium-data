@@ -1,10 +1,10 @@
 {
  "baseline": {
-  "축구·야구 선수 상세 정보 없음(카드가 비어 보임):축구 선수 코드 없음": true
+  "선수 사진 URL 깨짐:espn:300103": true
  },
  "alerted": {
-  "축구·야구 선수 상세 정보 없음(카드가 비어 보임):축구 선수 코드 없음": 1797659105240,
-  "워크플로 연속 실패:fetch-wbsc-baseball": 1797659105240
+  "워크플로 연속 실패:fetch-wbsc-baseball": 1797659105240,
+  "선수 사진 URL 깨짐:espn:300103": 1797670944727
  },
  "leagueCounts": {
   "OLYMPICBASEBALL": 15,
@@ -143,7 +143,7 @@
  },
  "dataCounts": {
   "koNames": 2601,
-  "photos": 32820
+  "photos": 32828
  },
  "krRatio": {
   "NPB": 0.7848101265822784,
@@ -225,7 +225,7 @@
   "SERIEA": 141,
   "EPL": 103,
   "MLS": 217,
-  "J1": 188,
+  "J1": 195,
   "U20WOMENWORLDCUP": 36,
   "LIGUE1": 129,
   "EFLCUP": 27,
@@ -240,13 +240,13 @@
   "KBO": 90,
   "MLB": 40,
   "EREDIVISIE": 105,
-  "AMATCHFRIENDLY": 44,
+  "AMATCHFRIENDLY": 43,
   "UECL": 69,
   "UCL": 92,
   "DFBPOKAL": 24,
   "ARGENTINA": 166,
   "ASIANGAMESFOOTBALL": 15,
-  "AUSTRALIA": 39,
+  "AUSTRALIA": 41,
   "AUSTRIA": 23,
   "BELGIUM": 103,
   "BOLIVIA": 138,
@@ -291,11 +291,14 @@
   "bearing": true
  },
  "alertedText": {
-  "축구·야구 선수 상세 정보 없음(카드가 비어 보임):축구 선수 코드 없음": "축구 선수 코드 없음 1명 [J1 1] — 사토",
-  "워크플로 연속 실패:fetch-wbsc-baseball": "fetch-wbsc-baseball: 최근 3회 연속 실패"
+  "워크플로 연속 실패:fetch-wbsc-baseball": "fetch-wbsc-baseball: 최근 3회 연속 실패",
+  "선수 사진 URL 깨짐:espn:300103": "espn:300103 (404)"
  },
  "firstSeen": {},
- "bkNoInfoSeen": {},
+ "bkNoInfoSeen": {
+  "blbk:8736": 1797670944727,
+  "espnbk:nbl:5090601": 1797670944727
+ },
  "bearingSuggest": {
   "dyn_12n7a7z": {
    "found": false,
