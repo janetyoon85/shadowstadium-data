@@ -1,0 +1,38 @@
+name: Usage Guard
+
+# 사용량 이상 징후 감시(2026-12-23) — RTDB 다운로드·저장·연결과 저장소 크기를 3시간마다 점검해 한도에 다가가거나 급증하면 Discord 로 알린다. 읽기 전용(상태는 비공개 저장소 state/usage-guard.json).
+on:
+  schedule:
+    - cron: '17 */3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: usage-guard
+  cancel-in-progress: false
+
+jobs:
+  guard:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Fetch crawler code (private)
+        uses: ./.github/actions/fetch-code
+        with:
+          token: ${{ secrets.PRIVATE_DATA_TOKEN }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+      - run: npm ci
+      - name: Check usage
+        env:
+          FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          OPS_LEDGER_TOKEN: ${{ secrets.OPS_WRITE_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.OPS_WRITE_TOKEN }}
+        run: node scripts/usage-guard.mjs
