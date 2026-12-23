@@ -1,0 +1,34 @@
+name: RTDB Nick Release
+
+# 별명 선점 한 칸 해제(2026-12-23, 수동 실행 전용): 앱을 지우고 다시 깔아 익명 계정이 바뀐 사용자가 예전 계정이 잡은 별명을 다시 쓰게 한다. nicknames/<키> 하나만 지운다(값은 로그에 남기지 않음).
+on:
+  workflow_dispatch:
+    inputs:
+      nick:
+        description: '풀어 줄 별명'
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch crawler code (private)
+        uses: ./.github/actions/fetch-code
+        with:
+          token: ${{ secrets.PRIVATE_DATA_TOKEN }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+      - run: npm ci
+      - name: Release nickname
+        env:
+          FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+          FIREBASE_DATABASE_URL: ${{ vars.FIREBASE_DATABASE_URL }}
+          NICK: ${{ inputs.nick }}
+        run: node scripts/rtdb-nick-release.mjs
