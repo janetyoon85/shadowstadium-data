@@ -117,12 +117,14 @@ jobs:
           git add naver-health.json 2>/dev/null || true   # 네이버 건강 신호
           git commit -m "chore(data): 농구 데이터 갱신 ($(date +'%Y-%m-%d %H:%M'))"
           for i in $(seq 1 20); do
+            # 2026-12-23: 먼저 최신 main 에 맞춘 뒤 푸시한다 — 크롤링하는 사이 다른 크롤러가 먼저 올려서 맨 처음 푸시는 거의 항상 거부됐다(실행 로그: 한 번에 재시도 1~4회, 푸시 단계 약 30초).
+            # 재시도 사이 무작위 대기는 1~6초 → 0~2초(한 번 시도가 1~2초라 길게 쉴 이유가 약하다). 충돌 시 이번 실행 쪽 우선(-X theirs)·20회 상한은 그대로.
+            git pull --rebase --autostash -X theirs origin main || { git rebase --abort 2>/dev/null || true; echo "rebase failed, retrying ($i/20)"; sleep $((RANDOM % 3)); continue; }
             if git push; then
               exit 0
             fi
-            echo "push rejected, rebasing onto origin/main and retrying ($i/20)"
-            git pull --rebase --autostash -X theirs origin main || git rebase --abort
-            sleep $((RANDOM % 6 + 1))
+            echo "push rejected, retrying ($i/20)"
+            sleep $((RANDOM % 3))
           done
           echo "push failed after 20 retries"
           exit 1
