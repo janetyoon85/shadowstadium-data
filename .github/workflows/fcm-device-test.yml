@@ -43,5 +43,6 @@ jobs:
           rm -f "$f"
       - name: Send direct test
         env:
+          FIREBASE_DATABASE_URL: ${{ vars.FIREBASE_DATABASE_URL }}
           FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
         run: node scripts/send-test-device.mjs
