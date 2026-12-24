@@ -24,9 +24,9 @@
 
 <div class="meta">
   <strong>Ingangsdatum:</strong> 1 juni 2026<br>
-  <strong>Laatst gewijzigd:</strong> 2026-11-21
+  <strong>Laatst gewijzigd:</strong> 2026-12-24
   <br>
-  <strong>Versie:</strong> 1.1
+  <strong>Versie:</strong> 1.2
 </div>
 
 <p>
@@ -40,7 +40,7 @@
 <ul>
   <li>Geen registratie- of accountaanmaakfunctie</li>
   <li>Er wordt geen identificerende informatie zoals naam, telefoonnummer of e-mail gevraagd</li>
-  <li>Er wordt geen toegang tot de locatie (GPS) van uw apparaat gevraagd</li>
+  <li>Locatietoestemming is optioneel en wordt alleen gebruikt om te controleren of u binnen 500 m van het stadion bent wanneer u op de aanwezigheidsknop tikt. De App slaat uw locatie niet op en stuurt deze niet naar servers van de ontwikkelaar</li>
   <li>Er worden geen gevoelige rechten gevraagd, zoals camera, microfoon of contacten</li>
   <li>Toegang tot de fotobibliotheek wordt alleen gevraagd wanneer u ervoor kiest een wedstrijdafbeelding op te slaan of te delen, en alleen om die afbeelding op te slaan</li>
 </ul>
@@ -76,6 +76,7 @@
   <li>Advertentie-ID (Android Advertising ID / iOS IDFA)</li>
   <li>Apparaatinformatie (model, besturingssysteemversie, schermgrootte, taalinstellingen)</li>
   <li>IP-adres en geschatte locatie (op land-/regioniveau)</li>
+  <li>Precieze locatie, als u locatietoestemming geeft (tonen en meten van advertenties, analyse, fraudepreventie)</li>
   <li>Registraties van advertentievertoningen en -interacties</li>
 </ul>
 <p>Op iOS vraagt de app uitsluitend niet-gepersonaliseerde advertenties aan en toont geen App Tracking Transparency-melding (ATT); de advertentie-ID (IDFA) wordt niet gebruikt voor tracking.</p>
@@ -112,6 +113,7 @@
   <tr><td>Exacte alarmen (USE_EXACT_ALARM)</td><td>Nauwkeurigheid van herinneringstijd garanderen</td></tr>
   <tr><td>Internet (INTERNET, ACCESS_NETWORK_STATE)</td><td>Schema's/weer ophalen, advertenties weergeven</td></tr>
   <tr><td>Advertentie-ID (AD_ID)</td><td>Gepersonaliseerde advertenties (gebruiker kan zich afmelden)</td></tr>
+  <tr><td>Locatie (optioneel)</td><td>Aanwezigheidscontrole. Indien toegestaan kan de advertentie-SDK (AdMob) uw locatie gebruiken</td></tr>
   <tr><td>Fotobibliotheek (alleen opslaan)</td><td>Een wedstrijdafbeelding opslaan die u wilt delen</td></tr>
 </table>
 

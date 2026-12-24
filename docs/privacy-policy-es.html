@@ -24,9 +24,9 @@
 
 <div class="meta">
   <strong>Fecha de vigencia:</strong> 1 de junio de 2026<br>
-  <strong>Última modificación:</strong> 2026-11-21
+  <strong>Última modificación:</strong> 2026-12-24
   <br>
-  <strong>Versión:</strong> 1.1
+  <strong>Versión:</strong> 1.2
 </div>
 
 <p>
@@ -40,7 +40,7 @@
 <ul>
   <li>No existe función de registro ni creación de cuenta</li>
   <li>No se solicita información identificativa como nombre, teléfono o correo electrónico</li>
-  <li>No se solicita acceso a la ubicación (GPS) del dispositivo</li>
+  <li>El permiso de ubicación es opcional y solo se usa para comprobar que estás a menos de 500 m del estadio al pulsar el botón de asistencia. La App no guarda tu ubicación ni la envía a los servidores del desarrollador</li>
   <li>No se solicitan permisos sensibles como cámara, micrófono o contactos</li>
   <li>El acceso a la fototeca solo se solicita cuando eliges guardar o compartir una imagen de un partido, y únicamente para guardar esa imagen</li>
 </ul>
@@ -76,6 +76,7 @@
   <li>Identificador de publicidad (Android Advertising ID / iOS IDFA)</li>
   <li>Información del dispositivo (modelo, versión del sistema operativo, tamaño de pantalla, configuración de idioma)</li>
   <li>Dirección IP y ubicación aproximada (a nivel de país/región)</li>
+  <li>Ubicación precisa, si permites el acceso a la ubicación (publicación y medición de anuncios, análisis, prevención de fraude)</li>
   <li>Registros de impresiones e interacciones con anuncios</li>
 </ul>
 <p>En iOS, esta aplicación solo solicita anuncios no personalizados y no muestra la ventana de Transparencia de seguimiento de apps (ATT); tampoco utiliza el identificador de publicidad (IDFA) para el seguimiento.</p>
@@ -112,6 +113,7 @@
   <tr><td>Alarmas exactas (USE_EXACT_ALARM)</td><td>Garantizar la precisión del horario de las alertas</td></tr>
   <tr><td>Internet (INTERNET, ACCESS_NETWORK_STATE)</td><td>Obtener calendarios/clima, mostrar anuncios</td></tr>
   <tr><td>ID de publicidad (AD_ID)</td><td>Anuncios personalizados (el usuario puede desactivarlos)</td></tr>
+  <tr><td>Ubicación (opcional)</td><td>Comprobar la asistencia. Si lo permites, el SDK de anuncios (AdMob) puede usar tu ubicación</td></tr>
   <tr><td>Fototeca (solo guardar)</td><td>Guardar una imagen de partido que eliges compartir</td></tr>
 </table>
 

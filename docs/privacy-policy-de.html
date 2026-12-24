@@ -24,9 +24,9 @@
 
 <div class="meta">
   <strong>Datum des Inkrafttretens:</strong> 1. Juni 2026<br>
-  <strong>Letzte Änderung:</strong> 2026-11-21
+  <strong>Letzte Änderung:</strong> 2026-12-24
   <br>
-  <strong>Version:</strong> 1.1
+  <strong>Version:</strong> 1.2
 </div>
 
 <p>
@@ -40,7 +40,7 @@
 <ul>
   <li>Keine Registrierungs- oder Kontoerstellungsfunktion</li>
   <li>Keine Abfrage identifizierender Informationen wie Name, Telefonnummer oder E-Mail</li>
-  <li>Kein Zugriff auf den Standort (GPS) Ihres Geräts wird angefordert</li>
+  <li>Die Standortberechtigung ist freiwillig und wird nur verwendet, um beim Antippen der Stadionbesuch-Schaltfläche zu prüfen, ob Sie höchstens 500 m vom Stadion entfernt sind. Die App speichert Ihren Standort nicht und sendet ihn nicht an Server des Entwicklers</li>
   <li>Es werden keine sensiblen Berechtigungen wie Kamera, Mikrofon oder Kontakte angefordert</li>
   <li>Der Zugriff auf die Fotomediathek wird nur angefordert, wenn Sie ein Spielbild speichern oder teilen möchten, und nur zum Speichern dieses Bildes</li>
 </ul>
@@ -76,6 +76,7 @@
   <li>Werbekennung (Android Advertising ID / iOS IDFA)</li>
   <li>Geräteinformationen (Modell, Betriebssystemversion, Bildschirmgröße, Spracheinstellungen)</li>
   <li>IP-Adresse und ungefährer Standort (auf Länder-/Regionsebene)</li>
+  <li>Genauer Standort, sofern Sie den Standortzugriff erlauben (Ausspielung und Messung von Werbung, Analyse, Betrugsprävention)</li>
   <li>Aufzeichnungen zu Werbeanzeigen und Interaktionen</li>
 </ul>
 <p>Unter iOS fordert die App ausschließlich nicht personalisierte Werbung an und zeigt keine Abfrage zur App-Tracking-Transparenz (ATT) an; die Werbe-ID (IDFA) wird nicht zum Tracking verwendet.</p>
@@ -112,6 +113,7 @@
   <tr><td>Exakte Alarme (USE_EXACT_ALARM)</td><td>Gewährleistung der genauen Erinnerungszeit</td></tr>
   <tr><td>Internet (INTERNET, ACCESS_NETWORK_STATE)</td><td>Abrufen von Spielplänen/Wetter, Anzeige von Werbung</td></tr>
   <tr><td>Werbe-ID (AD_ID)</td><td>Personalisierte Werbung (Nutzer kann widersprechen)</td></tr>
+  <tr><td>Standort (optional)</td><td>Prüfung des Stadionbesuchs. Bei Erlaubnis kann das Werbe-SDK (AdMob) Ihren Standort verwenden</td></tr>
   <tr><td>Fotomediathek (nur Speichern)</td><td>Speichern eines Spielbildes, das Sie teilen möchten</td></tr>
 </table>
 

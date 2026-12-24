@@ -24,9 +24,9 @@
 
 <div class="meta">
   <strong>Data de vigência:</strong> 1 de junho de 2026<br>
-  <strong>Última modificação:</strong> 2026-11-21
+  <strong>Última modificação:</strong> 2026-12-24
   <br>
-  <strong>Versão:</strong> 1.1
+  <strong>Versão:</strong> 1.2
 </div>
 
 <p>
@@ -40,7 +40,7 @@
 <ul>
   <li>Não há função de cadastro ou criação de conta</li>
   <li>Não são solicitadas informações de identificação como nome, telefone ou e-mail</li>
-  <li>Não é solicitado acesso à localização (GPS) do dispositivo</li>
+  <li>A permissão de localização é opcional e só é usada para verificar se você está a até 500 m do estádio ao tocar no botão de presença. O App não armazena sua localização nem a envia aos servidores do desenvolvedor</li>
   <li>Não solicitamos permissões sensíveis, como câmera, microfone ou contatos</li>
   <li>O acesso à biblioteca de fotos só é solicitado quando você escolhe salvar ou compartilhar uma imagem de jogo, e apenas para salvar essa imagem</li>
 </ul>
@@ -76,6 +76,7 @@
   <li>Identificador de publicidade (Android Advertising ID / iOS IDFA)</li>
   <li>Informações do dispositivo (modelo, versão do sistema operacional, tamanho da tela, configurações de idioma)</li>
   <li>Endereço IP e localização aproximada (nível de país/região)</li>
+  <li>Localização precisa, se você permitir o acesso à localização (exibição e medição de anúncios, análise, prevenção de fraudes)</li>
   <li>Registros de impressões e interações com anúncios</li>
 </ul>
 <p>No iOS, o aplicativo solicita apenas anúncios não personalizados e não exibe o aviso de Transparência de Rastreamento de Apps (ATT); também não usa o identificador de publicidade (IDFA) para rastreamento.</p>
@@ -112,6 +113,7 @@
   <tr><td>Alarmes exatos (USE_EXACT_ALARM)</td><td>Garantir a precisão do horário dos alertas</td></tr>
   <tr><td>Internet (INTERNET, ACCESS_NETWORK_STATE)</td><td>Obter calendários/clima, exibir anúncios</td></tr>
   <tr><td>ID de publicidade (AD_ID)</td><td>Anúncios personalizados (o usuário pode desativar)</td></tr>
+  <tr><td>Localização (opcional)</td><td>Verificar presença. Se permitido, o SDK de anúncios (AdMob) pode usar sua localização</td></tr>
   <tr><td>Biblioteca de fotos (somente salvar)</td><td>Salvar uma imagem de jogo que você escolhe compartilhar</td></tr>
 </table>
 

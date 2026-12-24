@@ -24,9 +24,9 @@
 
 <div class="meta">
   <strong>Date d'entrée en vigueur :</strong> 1er juin 2026<br>
-  <strong>Dernière modification :</strong> 2026-11-21
+  <strong>Dernière modification :</strong> 2026-12-24
   <br>
-  <strong>Version :</strong> 1.1
+  <strong>Version :</strong> 1.2
 </div>
 
 <p>
@@ -40,7 +40,7 @@
 <ul>
   <li>Aucune fonction d'inscription ou de création de compte</li>
   <li>Aucune demande d'informations identifiantes telles que nom, téléphone ou e-mail</li>
-  <li>Aucune demande d'accès à la localisation (GPS) de l'appareil</li>
+  <li>L’autorisation de localisation est facultative et sert uniquement à vérifier que vous êtes à moins de 500 m du stade lorsque vous touchez le bouton de présence. L’Application ne conserve pas votre position et ne l’envoie pas aux serveurs du développeur</li>
   <li>Aucune autorisation sensible n'est demandée (appareil photo, microphone, contacts, etc.)</li>
   <li>L'accès à la photothèque n'est demandé que lorsque vous choisissez d'enregistrer ou de partager une image de match, et uniquement pour enregistrer cette image</li>
 </ul>
@@ -76,6 +76,7 @@
   <li>Identifiant publicitaire (Android Advertising ID / iOS IDFA)</li>
   <li>Informations sur l'appareil (modèle, version du système d'exploitation, taille de l'écran, paramètres de langue)</li>
   <li>Adresse IP et localisation approximative (au niveau du pays/de la région)</li>
+  <li>Localisation précise, si vous autorisez la localisation (diffusion et mesure des publicités, analyse, prévention de la fraude)</li>
   <li>Historique des impressions et interactions publicitaires</li>
 </ul>
 <p>Sur iOS, l'application ne demande que des publicités non personnalisées et n'affiche pas la fenêtre de transparence du suivi des applications (ATT) ; elle n'utilise pas non plus l'identifiant publicitaire (IDFA) à des fins de suivi.</p>
@@ -112,6 +113,7 @@
   <tr><td>Alarmes exactes (USE_EXACT_ALARM)</td><td>Garantir la précision de l'horaire des alertes</td></tr>
   <tr><td>Internet (INTERNET, ACCESS_NETWORK_STATE)</td><td>Récupérer les calendriers/la météo, afficher des publicités</td></tr>
   <tr><td>ID publicitaire (AD_ID)</td><td>Publicité personnalisée (l'utilisateur peut refuser)</td></tr>
+  <tr><td>Localisation (facultative)</td><td>Vérification de la présence. Si elle est autorisée, le SDK publicitaire (AdMob) peut utiliser votre position</td></tr>
   <tr><td>Photothèque (enregistrement uniquement)</td><td>Enregistrer une image de match que vous choisissez de partager</td></tr>
 </table>
 

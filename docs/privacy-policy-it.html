@@ -24,9 +24,9 @@
 
 <div class="meta">
   <strong>Data di entrata in vigore:</strong> 1 giugno 2026<br>
-  <strong>Ultima modifica:</strong> 2026-11-21
+  <strong>Ultima modifica:</strong> 2026-12-24
   <br>
-  <strong>Versione:</strong> 1.1
+  <strong>Versione:</strong> 1.2
 </div>
 
 <p>
@@ -40,7 +40,7 @@
 <ul>
   <li>Nessuna funzione di registrazione o creazione account</li>
   <li>Nessuna richiesta di informazioni identificative come nome, telefono o e-mail</li>
-  <li>Nessuna richiesta di accesso alla posizione (GPS) del dispositivo</li>
+  <li>L’autorizzazione alla posizione è facoltativa ed è usata solo per verificare che ti trovi entro 500 m dallo stadio quando tocchi il pulsante di presenza. L’App non memorizza la tua posizione né la invia ai server dello sviluppatore</li>
   <li>Non vengono richiesti permessi sensibili come fotocamera, microfono o contatti</li>
   <li>L'accesso alla libreria foto viene richiesto solo quando scegli di salvare o condividere un'immagine di una partita, e solo per salvare quell'immagine</li>
 </ul>
@@ -76,6 +76,7 @@
   <li>Identificatore pubblicitario (Android Advertising ID / iOS IDFA)</li>
   <li>Informazioni sul dispositivo (modello, versione del sistema operativo, dimensione dello schermo, impostazioni lingua)</li>
   <li>Indirizzo IP e posizione approssimativa (a livello di paese/regione)</li>
+  <li>Posizione precisa, se consenti l’accesso alla posizione (erogazione e misurazione degli annunci, analisi, prevenzione delle frodi)</li>
   <li>Registri di visualizzazione e interazione con gli annunci</li>
 </ul>
 <p>Su iOS l'app richiede solo annunci non personalizzati e non mostra la finestra di App Tracking Transparency (ATT); non utilizza inoltre l'identificatore pubblicitario (IDFA) per il tracciamento.</p>
@@ -112,6 +113,7 @@
   <tr><td>Allarmi esatti (USE_EXACT_ALARM)</td><td>Garantire la precisione dell'orario degli avvisi</td></tr>
   <tr><td>Internet (INTERNET, ACCESS_NETWORK_STATE)</td><td>Recupero calendari/meteo, visualizzazione annunci</td></tr>
   <tr><td>ID pubblicitario (AD_ID)</td><td>Annunci personalizzati (l'utente può disattivarli)</td></tr>
+  <tr><td>Posizione (facoltativa)</td><td>Verifica della presenza. Se consentita, l’SDK pubblicitario (AdMob) può usare la tua posizione</td></tr>
   <tr><td>Libreria foto (solo salvataggio)</td><td>Salvare un'immagine di una partita che scegli di condividere</td></tr>
 </table>
 

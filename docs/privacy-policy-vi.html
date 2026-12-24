@@ -24,9 +24,9 @@
 
 <div class="meta">
   <strong>Ngày có hiệu lực:</strong> 1 tháng 6 năm 2026<br>
-  <strong>Sửa đổi lần cuối:</strong> 2026-11-21
+  <strong>Sửa đổi lần cuối:</strong> 2026-12-24
   <br>
-  <strong>Phiên bản:</strong> 1.1
+  <strong>Phiên bản:</strong> 1.2
 </div>
 
 <p>
@@ -40,7 +40,7 @@
 <ul>
   <li>Không có chức năng đăng ký hoặc tạo tài khoản</li>
   <li>Không yêu cầu thông tin nhận dạng như tên, số điện thoại hoặc email</li>
-  <li>Không yêu cầu quyền truy cập vị trí (GPS) của thiết bị</li>
+  <li>Quyền vị trí là tùy chọn và chỉ được dùng để kiểm tra bạn đang ở trong phạm vi 500 m quanh sân vận động khi bấm nút điểm danh. Ứng dụng không lưu vị trí của bạn và không gửi đến máy chủ của nhà phát triển</li>
   <li>Không yêu cầu các quyền nhạy cảm như máy ảnh, micrô hoặc danh bạ</li>
   <li>Quyền truy cập thư viện ảnh chỉ được yêu cầu khi bạn chọn lưu hoặc chia sẻ hình ảnh trận đấu, và chỉ để lưu hình ảnh đó</li>
 </ul>
@@ -76,6 +76,7 @@
   <li>Mã định danh quảng cáo (Android Advertising ID / iOS IDFA)</li>
   <li>Thông tin thiết bị (kiểu máy, phiên bản hệ điều hành, kích thước màn hình, cài đặt ngôn ngữ)</li>
   <li>Địa chỉ IP và vị trí gần đúng (ở cấp quốc gia/khu vực)</li>
+  <li>Vị trí chính xác, nếu bạn cho phép quyền vị trí (phân phối và đo lường quảng cáo, phân tích, ngăn chặn gian lận)</li>
   <li>Bản ghi lượt hiển thị và tương tác quảng cáo</li>
 </ul>
 <p>Trên iOS, ứng dụng chỉ yêu cầu quảng cáo không cá nhân hóa và không hiển thị cửa sổ Minh bạch theo dõi ứng dụng (ATT); ứng dụng cũng không dùng mã định danh quảng cáo (IDFA) để theo dõi.</p>
@@ -112,6 +113,7 @@
   <tr><td>Báo thức chính xác (USE_EXACT_ALARM)</td><td>Đảm bảo độ chính xác về thời gian nhắc nhở</td></tr>
   <tr><td>Internet (INTERNET, ACCESS_NETWORK_STATE)</td><td>Lấy lịch thi đấu/thời tiết, hiển thị quảng cáo</td></tr>
   <tr><td>ID quảng cáo (AD_ID)</td><td>Quảng cáo cá nhân hóa (người dùng có thể từ chối)</td></tr>
+  <tr><td>Vị trí (tùy chọn)</td><td>Xác nhận có mặt. Nếu được cho phép, SDK quảng cáo (AdMob) có thể dùng vị trí của bạn</td></tr>
   <tr><td>Thư viện ảnh (chỉ lưu)</td><td>Lưu hình ảnh trận đấu mà bạn chọn chia sẻ</td></tr>
 </table>
 

@@ -67,8 +67,8 @@
 
 <div class="meta">
   <strong>Effective Date:</strong> June 1, 2026<br>
-  <strong>Last Modified:</strong> November 21, 2026<br>
-  <strong>Version:</strong> 1.2
+  <strong>Last Modified:</strong> December 24, 2026<br>
+  <strong>Version:</strong> 1.3
 </div>
 
 <p>
@@ -84,7 +84,7 @@
 <ul>
   <li>No sign-up or account creation feature</li>
   <li>No requests for identifying information such as name, phone number, or email</li>
-  <li>No request for access to your device's location (GPS)</li>
+  <li>Location permission is optional and is used only to check that you are within 500 m of the stadium when you tap the attendance button. The App does not store your location or send it to the developer’s servers</li>
   <li>No requests for sensitive permissions such as camera, microphone, or contacts</li>
   <li>Photo library access is requested only when you choose to save or share a game image, and only to save that image</li>
 </ul>
@@ -122,6 +122,7 @@
   <li>Advertising identifier (Android Advertising ID / iOS IDFA)</li>
   <li>Device information (model, OS version, screen size, language settings)</li>
   <li>IP address and approximate location (country/region level)</li>
+  <li>Precise location, if you allow the location permission (ad delivery and measurement, analytics, fraud prevention)</li>
   <li>Ad impression and interaction records</li>
 </ul>
 <p>
@@ -169,6 +170,7 @@
   <tr><td>Exact alarms (USE_EXACT_ALARM)</td><td>Guarantee accurate alert timing</td></tr>
   <tr><td>Internet (INTERNET, ACCESS_NETWORK_STATE)</td><td>Retrieve game schedules/weather, display ads</td></tr>
   <tr><td>Advertising ID (AD_ID)</td><td>Ad delivery and measurement (user can opt out of personalized ads)</td></tr>
+  <tr><td>Location (optional)</td><td>Attendance check. If allowed, the ad SDK (AdMob) may use your location</td></tr>
   <tr><td>Photo library (save only)</td><td>Saving a game image you choose to share</td></tr>
 </table>
 

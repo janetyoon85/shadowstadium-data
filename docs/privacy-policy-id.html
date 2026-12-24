@@ -24,9 +24,9 @@
 
 <div class="meta">
   <strong>Tanggal berlaku:</strong> 1 Juni 2026<br>
-  <strong>Terakhir diperbarui:</strong> 2026-11-21
+  <strong>Terakhir diperbarui:</strong> 2026-12-24
   <br>
-  <strong>Versi:</strong> 1.1
+  <strong>Versi:</strong> 1.2
 </div>
 
 <p>
@@ -40,7 +40,7 @@
 <ul>
   <li>Tidak ada fitur pendaftaran atau pembuatan akun</li>
   <li>Tidak meminta informasi identitas seperti nama, telepon, atau email</li>
-  <li>Tidak meminta akses ke lokasi (GPS) perangkat Anda</li>
+  <li>Izin lokasi bersifat opsional dan hanya digunakan untuk memeriksa apakah Anda berada dalam jarak 500 m dari stadion saat mengetuk tombol kehadiran. Aplikasi tidak menyimpan lokasi Anda atau mengirimkannya ke server pengembang</li>
   <li>Tidak meminta izin sensitif seperti kamera, mikrofon, atau kontak</li>
   <li>Akses ke pustaka foto hanya diminta saat Anda memilih untuk menyimpan atau membagikan gambar pertandingan, dan hanya untuk menyimpan gambar tersebut</li>
 </ul>
@@ -76,6 +76,7 @@
   <li>Pengenal iklan (Android Advertising ID / iOS IDFA)</li>
   <li>Informasi perangkat (model, versi OS, ukuran layar, pengaturan bahasa)</li>
   <li>Alamat IP dan perkiraan lokasi (tingkat negara/wilayah)</li>
+  <li>Lokasi akurat, jika Anda mengizinkan akses lokasi (penayangan dan pengukuran iklan, analitik, pencegahan penipuan)</li>
   <li>Catatan tayangan dan interaksi iklan</li>
 </ul>
 <p>Di iOS, aplikasi ini hanya meminta iklan non-personalisasi dan tidak menampilkan jendela App Tracking Transparency (ATT); aplikasi juga tidak menggunakan ID iklan (IDFA) untuk pelacakan.</p>
@@ -112,6 +113,7 @@
   <tr><td>Alarm tepat (USE_EXACT_ALARM)</td><td>Menjamin ketepatan waktu pengingat</td></tr>
   <tr><td>Internet (INTERNET, ACCESS_NETWORK_STATE)</td><td>Mengambil jadwal/cuaca, menampilkan iklan</td></tr>
   <tr><td>ID Iklan (AD_ID)</td><td>Iklan yang dipersonalisasi (pengguna dapat menonaktifkan)</td></tr>
+  <tr><td>Lokasi (opsional)</td><td>Memeriksa kehadiran. Jika diizinkan, SDK iklan (AdMob) dapat menggunakan lokasi Anda</td></tr>
   <tr><td>Pustaka foto (hanya menyimpan)</td><td>Menyimpan gambar pertandingan yang Anda pilih untuk dibagikan</td></tr>
 </table>
 

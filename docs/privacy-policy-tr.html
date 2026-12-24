@@ -24,9 +24,9 @@
 
 <div class="meta">
   <strong>Yürürlük tarihi:</strong> 1 Haziran 2026<br>
-  <strong>Son değişiklik:</strong> 2026-11-21
+  <strong>Son değişiklik:</strong> 2026-12-24
   <br>
-  <strong>Sürüm:</strong> 1.1
+  <strong>Sürüm:</strong> 1.2
 </div>
 
 <p>
@@ -40,7 +40,7 @@
 <ul>
   <li>Kayıt olma veya hesap oluşturma özelliği yoktur</li>
   <li>Ad, telefon veya e-posta gibi kimlik bilgileri istenmez</li>
-  <li>Cihazınızın konumuna (GPS) erişim talep edilmez</li>
+  <li>Konum izni isteğe bağlıdır ve yalnızca katılım düğmesine dokunduğunuzda stadyuma 500 m içinde olup olmadığınızı kontrol etmek için kullanılır. Uygulama konumunuzu saklamaz ve geliştiricinin sunucularına göndermez</li>
   <li>Kamera, mikrofon veya kişiler gibi hassas izinler istenmez</li>
   <li>Fotoğraf kitaplığına erişim yalnızca bir maç görselini kaydetmeyi veya paylaşmayı seçtiğinizde ve yalnızca o görseli kaydetmek için istenir</li>
 </ul>
@@ -76,6 +76,7 @@
   <li>Reklam kimliği (Android Advertising ID / iOS IDFA)</li>
   <li>Cihaz bilgileri (model, işletim sistemi sürümü, ekran boyutu, dil ayarları)</li>
   <li>IP adresi ve yaklaşık konum (ülke/bölge düzeyinde)</li>
+  <li>Konum iznini verirseniz kesin konum (reklam sunumu ve ölçümü, analiz, dolandırıcılığın önlenmesi)</li>
   <li>Reklam gösterim ve etkileşim kayıtları</li>
 </ul>
 <p>iOS'ta uygulama yalnızca kişiselleştirilmemiş reklamlar ister ve Uygulama İzleme Şeffaflığı (ATT) penceresini göstermez; reklam kimliğini (IDFA) izleme amacıyla kullanmaz.</p>
@@ -112,6 +113,7 @@
   <tr><td>Kesin alarmlar (USE_EXACT_ALARM)</td><td>Hatırlatma zamanının doğruluğunu garanti etme</td></tr>
   <tr><td>İnternet (INTERNET, ACCESS_NETWORK_STATE)</td><td>Program/hava durumu alma, reklam gösterme</td></tr>
   <tr><td>Reklam kimliği (AD_ID)</td><td>Kişiselleştirilmiş reklamlar (kullanıcı çıkabilir)</td></tr>
+  <tr><td>Konum (isteğe bağlı)</td><td>Katılım kontrolü. İzin verilirse reklam SDK’sı (AdMob) konumunuzu kullanabilir</td></tr>
   <tr><td>Fotoğraf kitaplığı (yalnızca kaydetme)</td><td>Paylaşmayı seçtiğiniz bir maç görselini kaydetme</td></tr>
 </table>
 
