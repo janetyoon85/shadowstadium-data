@@ -1,0 +1,60 @@
+name: Fetch Extra Sports (prep)
+
+# 크리켓·NFL·NHL 수집 준비(2026-12-25) — 앱 미연결, RTDB 사용 없음.
+# 켜기: Settings > Secrets and variables > Actions > Variables 에 EXTRA_SPORTS = all (또는 cricket,nfl,nhl 중 원하는 것). 끄기: 변수 삭제.
+# 손으로 실행(Run workflow)하면 꺼져 있어도 입력한 종목을 한 번 돈다.
+on:
+  schedule:
+    - cron: '23 */6 * * *'
+  workflow_dispatch:
+    inputs:
+      sports:
+        description: '종목: all 또는 cricket,nfl,nhl'
+        default: 'all'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fetch-extra-sports
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    if: github.event_name == 'workflow_dispatch' || vars.EXTRA_SPORTS != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Fetch crawler code (private)
+        uses: ./.github/actions/fetch-code
+        with:
+          token: ${{ secrets.PRIVATE_DATA_TOKEN }}
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Fetch extra sports
+        env:
+          EXTRA_SPORTS: ${{ github.event.inputs.sports || vars.EXTRA_SPORTS }}
+        run: node scripts/fetch-extra-sports.mjs
+
+      - name: Commit and push
+        run: |
+          for p in cricket nfl nhl extra-sports-state.json; do [ -e "$p" ] && git add "$p"; done
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore(data): 추가 종목 동기화 ($(date +'%Y-%m-%d %H:%M'))"
+          for i in $(seq 1 20); do
+            git push && exit 0
+            sleep $((RANDOM % 5 + 1))
+            git pull --rebase --autostash origin main || git rebase --abort 2>/dev/null || true
+          done
+          exit 1
