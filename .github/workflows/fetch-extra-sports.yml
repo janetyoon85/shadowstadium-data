@@ -64,10 +64,11 @@ jobs:
           # 예약 실행은 6시간에 한 번만 전체, 나머지는 빠른 갱신
           if [ "$GITHUB_EVENT_NAME" = "schedule" ] && ! { [ $((10#$(date -u +%H) % 6)) -eq 0 ] && [ $((10#$(date -u +%M))) -lt 45 ]; }; then export QUICK=1; fi
           node scripts/fetch-extra-sports.mjs
+          node scripts/build-extra-sports-venues.mjs || echo "구장 좌표 채우기 실패(무시)"
 
       - name: Commit and push
         run: |
-          for p in cricket nfl nhl extra-sports-state.json; do [ -e "$p" ] && git add "$p"; done
+          for p in cricket nfl nhl extra-sports-state.json extra-sports-venues.json; do [ -e "$p" ] && git add "$p"; done
           git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
