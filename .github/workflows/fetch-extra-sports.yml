@@ -1,11 +1,14 @@
-name: Fetch Extra Sports (prep)
+name: Fetch Extra Sports
 
-# 크리켓·NFL·NHL 수집 준비(2026-12-25) — 앱 미연결, RTDB 사용 없음.
-# 켜기: Settings > Secrets and variables > Actions > Variables 에 EXTRA_SPORTS = all (또는 cricket,nfl,nhl 중 원하는 것). 끄기: 변수 삭제.
-# 손으로 실행(Run workflow)하면 꺼져 있어도 입력한 종목을 한 번 돈다.
+# 크리켓·NFL·NHL 수집(2026-12-25). RTDB 사용 없음.
+# 켜고 끄기: 저장소 루트의 extra-sports-config.json 하나. {"enabled": ["cricket","nfl","nhl"]} 이면 켜짐(앱에도 탭이 생김), {"enabled": []} 이면 꺼짐.
+# 손으로 실행(Run workflow)하면 꺼져 있어도 입력한 종목을 한 번 수집한다.
 on:
   schedule:
-    - cron: '23 */6 * * *'
+    - cron: '23,53 * * * *'
+  push:
+    branches: [main]
+    paths: [extra-sports-config.json]
   workflow_dispatch:
     inputs:
       sports:
@@ -20,8 +23,22 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    outputs:
+      on: ${{ steps.c.outputs.on }}
+    steps:
+      - id: c
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          n=$(curl -fsS -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github.raw" "https://api.github.com/repos/$GITHUB_REPOSITORY/contents/extra-sports-config.json?ref=main" | jq '.enabled | length')
+          if [ "${n:-0}" != "0" ]; then echo "on=true" >> $GITHUB_OUTPUT; else echo "on=false" >> $GITHUB_OUTPUT; fi
+
   fetch:
-    if: github.event_name == 'workflow_dispatch' || vars.EXTRA_SPORTS != ''
+    needs: check
+    if: github.event_name == 'workflow_dispatch' || needs.check.outputs.on == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
@@ -42,8 +59,11 @@ jobs:
 
       - name: Fetch extra sports
         env:
-          EXTRA_SPORTS: ${{ github.event.inputs.sports || vars.EXTRA_SPORTS }}
-        run: node scripts/fetch-extra-sports.mjs
+          EXTRA_SPORTS: ${{ github.event.inputs.sports }}
+        run: |
+          # 예약 실행은 6시간에 한 번만 전체, 나머지는 빠른 갱신
+          if [ "$GITHUB_EVENT_NAME" = "schedule" ] && ! { [ $((10#$(date -u +%H) % 6)) -eq 0 ] && [ $((10#$(date -u +%M))) -lt 45 ]; }; then export QUICK=1; fi
+          node scripts/fetch-extra-sports.mjs
 
       - name: Commit and push
         run: |
