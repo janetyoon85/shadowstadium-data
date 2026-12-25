@@ -45,7 +45,7 @@ jobs:
       - name: Check for changes
         id: changes
         run: |
-          if [[ -n "$(git status --porcelain games.json espn-health.json)" ]]; then
+          if [[ -n "$(git status --porcelain games.json espn-health.json espn-auto-teams.json)" ]]; then
             echo "changed=true" >> $GITHUB_OUTPUT
           else
             echo "changed=false" >> $GITHUB_OUTPUT
@@ -58,6 +58,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add games.json
           git add espn-health.json 2>/dev/null || true   # ESPN 건강 신호
+          git add espn-auto-teams.json 2>/dev/null || true
           git commit -m "chore(data): 아시아축구 3개리그(ESPN) 동기화 ($(date +'%Y-%m-%d %H:%M'))"
           for i in $(seq 1 20); do
             if git push; then
