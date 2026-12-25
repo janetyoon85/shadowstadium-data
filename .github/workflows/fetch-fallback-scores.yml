@@ -50,8 +50,6 @@ jobs:
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}   # 네이버 불통 전환 알림(1회)
           # 야후 스포츠(스포츠나비) NPB 승·패·세이브 투수 보조 — 기본 OFF. 야후 이용약관의 자동 접근 허용을 확인한 뒤 저장소 변수 YAHOO_NPB_ENABLED=1 로 켠다(네이버 불통 중에만 동작).
           YAHOO_NPB_ENABLED: ${{ vars.YAHOO_NPB_ENABLED }}
-          # ESPN 불통 페일오버 — API-Sports(무료 하루 100건) 로 ESPN 출처 리그 점수·상태 보조. 키는 시크릿, 로그에 남기지 않는다.
-          API_SPORTS_KEY: ${{ secrets.API_SPORTS_KEY }}
           FOOTBALL_DATA_KEY: ${{ secrets.FOOTBALL_DATA_KEY }}
           ESPN_FORCE_DOWN: ${{ github.event.inputs.simulate_espn_down == 'true' && '1' || '' }}
         run: node scripts/fetch-fallback-scores.mjs
