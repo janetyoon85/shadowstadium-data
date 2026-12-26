@@ -8,7 +8,7 @@ on:
     - cron: '23,53 * * * *'
   push:
     branches: [main]
-    paths: [extra-sports-config.json]
+    paths: [extra-sports-config.json, extra-sports-run.txt]  # run 파일을 고쳐 push 하면 꺼져 있어도 한 번 수집(점검용)
   workflow_dispatch:
     inputs:
       sports:
@@ -34,13 +34,13 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           n=$(curl -fsS -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github.raw" "https://api.github.com/repos/$GITHUB_REPOSITORY/contents/extra-sports-config.json?ref=main" | jq '.enabled | length')
-          if [ "${n:-0}" != "0" ]; then echo "on=true" >> $GITHUB_OUTPUT; else echo "on=false" >> $GITHUB_OUTPUT; fi
+          if [ "${n:-0}" != "0" ] || [ "$GITHUB_EVENT_NAME" = "push" ]; then echo "on=true" >> $GITHUB_OUTPUT; else echo "on=false" >> $GITHUB_OUTPUT; fi
 
   fetch:
     needs: check
     if: github.event_name == 'workflow_dispatch' || needs.check.outputs.on == 'true'
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 20
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -59,7 +59,7 @@ jobs:
 
       - name: Fetch extra sports
         env:
-          EXTRA_SPORTS: ${{ github.event.inputs.sports }}
+          EXTRA_SPORTS: ${{ github.event.inputs.sports || (github.event_name == 'push' && 'all') || '' }}
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
         run: |
           # 예약 실행은 6시간에 한 번만 전체, 나머지는 빠른 갱신
