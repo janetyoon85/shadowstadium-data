@@ -60,6 +60,7 @@ jobs:
       - name: Fetch extra sports
         env:
           EXTRA_SPORTS: ${{ github.event.inputs.sports }}
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
         run: |
           # 예약 실행은 6시간에 한 번만 전체, 나머지는 빠른 갱신
           if [ "$GITHUB_EVENT_NAME" = "schedule" ] && ! { [ $((10#$(date -u +%H) % 6)) -eq 0 ] && [ $((10#$(date -u +%M))) -lt 45 ]; }; then export QUICK=1; fi
