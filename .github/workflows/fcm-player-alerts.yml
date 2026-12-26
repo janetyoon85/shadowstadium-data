@@ -59,6 +59,22 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: gh workflow run fetch-highlight-videos.yml -f clips_only=1 -R "$GITHUB_REPOSITORY"
 
+      # 추가 종목 수집(2026-12-26): GitHub 예약 실행은 4~6시간씩 밀려서, 자주 도는 이 작업이 30분마다 요청한다. 모두 꺼져 있으면 아무것도 안 한다.
+      - name: Trigger extra sports fetch every 30 minutes
+        if: ${{ !cancelled() }}
+        continue-on-error: true
+        timeout-minutes: 2
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          sports=$(jq -r '.enabled // [] | join(",")' extra-sports-config.json)
+          [ -n "$sports" ] || exit 0
+          last=$(gh run list -w fetch-extra-sports.yml -L 1 --json createdAt -q '.[0].createdAt' -R "$GITHUB_REPOSITORY")
+          [ $(( $(date +%s) - $(date -d "${last:-1970-01-01}" +%s) )) -ge 1740 ] || exit 0
+          quick=true
+          [ $((10#$(date -u +%H) % 6)) -eq 0 ] && [ $((10#$(date -u +%M))) -lt 30 ] && quick=false
+          gh workflow run fetch-extra-sports.yml -f sports="$sports" -f quick="$quick" -R "$GITHUB_REPOSITORY"
+
       - name: Commit sent state
         if: ${{ !cancelled() }}  # 2026-11-14: 발송 단계가 실패해도 보낸 기록은 반드시 저장 — 건너뛰면 다음 실행이 같은 알림(경기 시작 등)을 다시 보낸다
         timeout-minutes: 4  # 2026-10-26: git 이 응답 없이 멈추면(서버 쪽 지연) 이 단계가 10분까지 흐름을 막았다 — 짧게 끊고 다음 실행이 이어가게 한다

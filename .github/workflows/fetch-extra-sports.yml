@@ -14,6 +14,9 @@ on:
       sports:
         description: '종목: all 또는 cricket,nfl,nhl'
         default: 'all'
+      quick:
+        description: '빠른 갱신(어제~내일·이번 달)'
+        default: 'false'
 
 permissions:
   contents: write
@@ -61,13 +64,16 @@ jobs:
         env:
           EXTRA_SPORTS: ${{ github.event.inputs.sports || (github.event_name == 'push' && 'all') || '' }}
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          INPUT_QUICK: ${{ github.event.inputs.quick }}
         run: |
+          [ "${INPUT_QUICK:-}" = "true" ] && export QUICK=1
           # 예약 실행은 6시간에 한 번만 전체, 나머지는 빠른 갱신
           if [ "$GITHUB_EVENT_NAME" = "schedule" ] && ! { [ $((10#$(date -u +%H) % 6)) -eq 0 ] && [ $((10#$(date -u +%M))) -lt 45 ]; }; then export QUICK=1; fi
           node scripts/fetch-extra-sports.mjs
           node scripts/build-extra-sports-venues.mjs || echo "구장 좌표 채우기 실패(무시)"
+          [ "${QUICK:-}" = "1" ] || timeout 300 node scripts/build-extra-sports-i18n.mjs --venues || echo "구장 번역 실패(무시)"
           node scripts/build-extra-sports-media.mjs || echo "하이라이트·뉴스 실패(무시)"
-          [ "${QUICK:-}" = "1" ] || { [ "$GITHUB_EVENT_NAME" = "schedule" ] && [ $((10#$(date -u +%H))) -ge 6 ]; } || timeout 300 node scripts/build-extra-sports-profiles.mjs || echo "구장·팀·선수 정보 실패(무시)"
+          [ "${QUICK:-}" = "1" ] || { [ "$GITHUB_EVENT_NAME" != "push" ] && [ $((10#$(date -u +%H))) -ge 6 ]; } || timeout 300 node scripts/build-extra-sports-profiles.mjs || echo "구장·팀·선수 정보 실패(무시)"
 
       - name: Send team alerts
         continue-on-error: true
@@ -81,7 +87,7 @@ jobs:
 
       - name: Commit and push
         run: |
-          for p in cricket nfl nhl extra-sports-state.json extra-sports-venues.json extra-sports-venue-info.json sent-extra-alerts.json; do [ -e "$p" ] && git add "$p"; done
+          for p in cricket nfl nhl extra-sports-i18n.json extra-sports-state.json extra-sports-venues.json extra-sports-venue-info.json sent-extra-alerts.json; do [ -e "$p" ] && git add "$p"; done
           git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
