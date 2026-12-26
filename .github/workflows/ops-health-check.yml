@@ -46,6 +46,11 @@ jobs:
       - name: Auto-fill new club names
         run: node scripts/autofix-club-names.mjs
 
+      # 영문명 없는 컵 대회 하부 클럽은 위키데이터(도시)→위키백과(그 도시 클럽)로 채운다(2026-12-26, "앙글레·안시"). 확실하지 않으면 쓰지 않는다.
+      - name: Auto-fill club English names from Wikipedia
+        run: node scripts/autofix-team-en-wiki.mjs
+        continue-on-error: true
+
       # 로고가 없는 하부·컵 클럽은 영문·포르투갈어 위키 정보상자의 로고로 스스로 채운다(2026-11-21, "펠게이라스 1932·스파르탄스·페트루 지 루안다"). 못 찾으면 쓰지 않아 아래 점검이 그대로 알린다.
       - name: Auto-fill team logos from Wikipedia
         run: node scripts/autofix-team-logos-wiki.mjs
@@ -91,7 +96,7 @@ jobs:
 
       - name: Commit state
         run: |
-          git add ops-health-state.json team-name-en.json team-name-i18n-auto.json team-logos.json team-logo-aliases.json team-logos-wiki-auto-tried.json team-logo-verify.json team-logo-verify-state.json team-logo-verify-id-state.json team-logo-keep.json team-logo-fs-state.json team-name-fs-state.json
+          git add ops-health-state.json team-name-en.json team-name-i18n-auto.json team-logos.json team-logo-aliases.json team-logos-wiki-auto-tried.json team-name-en-wiki-tried.json team-logo-verify.json team-logo-verify-state.json team-logo-verify-id-state.json team-logo-keep.json team-logo-fs-state.json team-name-fs-state.json
           git add player-photos.json roster-photos.json roster-photo-faces.json team-rosters 2>/dev/null || true
           git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
