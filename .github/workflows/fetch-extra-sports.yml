@@ -73,6 +73,7 @@ jobs:
         continue-on-error: true
         env:
           FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+          FIREBASE_DATABASE_URL: ${{ vars.FIREBASE_DATABASE_URL }}
         run: |
           [ "$(jq -r '.alerts // false' extra-sports-config.json)" = "true" ] || exit 0
           npm ci --no-audit --no-fund
