@@ -2,6 +2,7 @@ name: Fetch Extra Sports
 
 # 크리켓·NFL·NHL 수집(2026-12-25). RTDB 사용 없음.
 # 켜고 끄기: 저장소 루트의 extra-sports-config.json 하나. {"enabled": ["cricket","nfl","nhl"]} 이면 켜짐(앱에도 탭이 생김), {"enabled": []} 이면 꺼짐.
+# 2026-12-28: 예약 실행은 꺼져 있어도 수집한다(점수·방향이 늦지 않게). 앱 노출은 enabled, 알림은 alerts 가 계속 정한다.
 # 손으로 실행(Run workflow)하면 꺼져 있어도 입력한 종목을 한 번 수집한다.
 on:
   schedule:
@@ -37,7 +38,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           n=$(curl -fsS -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github.raw" "https://api.github.com/repos/$GITHUB_REPOSITORY/contents/extra-sports-config.json?ref=main" | jq '.enabled | length')
-          if [ "${n:-0}" != "0" ] || [ "$GITHUB_EVENT_NAME" = "push" ]; then echo "on=true" >> $GITHUB_OUTPUT; else echo "on=false" >> $GITHUB_OUTPUT; fi
+          if [ "${n:-0}" != "0" ] || [ "$GITHUB_EVENT_NAME" = "push" ] || [ "$GITHUB_EVENT_NAME" = "schedule" ]; then echo "on=true" >> $GITHUB_OUTPUT; else echo "on=false" >> $GITHUB_OUTPUT; fi
 
   fetch:
     needs: check
@@ -62,7 +63,7 @@ jobs:
 
       - name: Fetch extra sports
         env:
-          EXTRA_SPORTS: ${{ github.event.inputs.sports || (github.event_name == 'push' && 'all') || '' }}
+          EXTRA_SPORTS: ${{ github.event.inputs.sports || 'all' }}
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
           INPUT_QUICK: ${{ github.event.inputs.quick }}
         run: |
@@ -71,8 +72,9 @@ jobs:
           if [ "$GITHUB_EVENT_NAME" = "schedule" ] && ! { [ $((10#$(date -u +%H) % 6)) -eq 0 ] && [ $((10#$(date -u +%M))) -lt 45 ]; }; then export QUICK=1; fi
           node scripts/fetch-extra-sports.mjs
           node scripts/build-extra-sports-venues.mjs || echo "구장 좌표 채우기 실패(무시)"
+          timeout 200 node scripts/build-extra-sports-bearings.mjs || echo "경기장 방향 실패(무시)"
           [ "${QUICK:-}" = "1" ] || timeout 300 node scripts/build-extra-sports-i18n.mjs --venues || echo "구장 번역 실패(무시)"
-          node scripts/build-extra-sports-media.mjs || echo "하이라이트·뉴스 실패(무시)"
+          node scripts/build-extra-sports-media.mjs --sports=all || echo "하이라이트·뉴스 실패(무시)"
           [ "${QUICK:-}" = "1" ] || { [ "$GITHUB_EVENT_NAME" != "push" ] && [ $((10#$(date -u +%H))) -ge 6 ]; } || timeout 300 node scripts/build-extra-sports-profiles.mjs || echo "구장·팀·선수 정보 실패(무시)"
 
       - name: Send team alerts
