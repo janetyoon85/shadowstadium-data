@@ -37,6 +37,7 @@ jobs:
         env:
           EXTRA_SPORTS: all
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          OPS_LEDGER_TOKEN: ${{ secrets.OPS_WRITE_TOKEN }}  # 운영 장부는 비공개 저장소에 기록(공개 저장소에 안 올림)
         run: |
           # 선수 이름 번역은 첫 파일이 올라온 뒤부터 조금씩(429 가 오면 바로 멈춘다)
           if [ -d nfl/names ]; then export NAME_I18N_BUDGET=30; else export NAME_I18N_BUDGET=0; fi
