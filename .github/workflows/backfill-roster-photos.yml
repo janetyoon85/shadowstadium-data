@@ -21,7 +21,7 @@ concurrency:
 jobs:
   fetch:
     runs-on: ubuntu-latest
-    timeout-minutes: 75
+    timeout-minutes: 100
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -45,13 +45,19 @@ jobs:
           DISCORD_WEBHOOK_URL_AUTO: ${{ secrets.DISCORD_WEBHOOK_URL_AUTO }}
         run: node scripts/backfill-roster-photos.mjs
 
+      - name: Wikidata name+birthdate photos
+        env:
+          WD_PHOTO_BUDGET: '400'
+        continue-on-error: true  # 여기서 실패해도 위에서 모은 사진은 커밋한다
+        run: node scripts/backfill-wd-dob-photos.mjs
+
       - name: Apply face veto
         run: node scripts/apply-photo-face-veto.mjs
 
       - name: Check for changes
         id: changes
         run: |
-          if [[ -n "$(git status --porcelain team-rosters roster-photos-tried.json roster-photos.json roster-photos-tsdb-cooldown.json)" ]]; then
+          if [[ -n "$(git status --porcelain team-rosters roster-photos-tried.json roster-photos.json roster-photos-tsdb-cooldown.json roster-photos-wd.json)" ]]; then
             echo "changed=true" >> $GITHUB_OUTPUT
           else
             echo "changed=false" >> $GITHUB_OUTPUT
@@ -64,6 +70,8 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add team-rosters roster-photos-tried.json roster-photos.json roster-photos-tsdb-cooldown.json photo-blocklist.json photo-audit.json 2>/dev/null || git add team-rosters roster-photos-tried.json roster-photos.json photo-blocklist.json photo-audit.json
           mkdir -p /tmp/ours && cp roster-photos.json roster-photos-tried.json /tmp/ours/
+          cp roster-photos-wd.json /tmp/ours/ 2>/dev/null || true
+          git add roster-photos-wd.json 2>/dev/null || true
           git commit -m "chore(data): 선수 사진 보충 ($(date +'%Y-%m-%d %H:%M'))"
           for i in $(seq 1 20); do
             if git push; then
@@ -76,6 +84,7 @@ jobs:
               git reset --hard origin/main
               ROSTER_PHOTO_MERGE_DIR=/tmp/ours node scripts/backfill-roster-photos.mjs
               node scripts/apply-photo-face-veto.mjs
+              cp /tmp/ours/roster-photos-wd.json . 2>/dev/null && git add roster-photos-wd.json || true
               git add team-rosters roster-photos-tried.json roster-photos.json roster-photos-tsdb-cooldown.json photo-blocklist.json photo-audit.json 2>/dev/null || git add team-rosters roster-photos-tried.json roster-photos.json photo-blocklist.json photo-audit.json
               git commit -m "chore(data): 선수 사진 보충 — 충돌 후 병합 ($(date +'%Y-%m-%d %H:%M'))" || exit 0
             fi
