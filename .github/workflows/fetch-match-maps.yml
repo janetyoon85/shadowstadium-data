@@ -41,6 +41,8 @@ jobs:
           rm -rf match-maps && cp -r /tmp/priv/match-maps match-maps
 
       - name: Build
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}   # 앞 장면이 거의 없는 골 하루 한 번 알림
         run: node scripts/fetch-match-maps.mjs
 
       - name: Save match-maps to private repo
