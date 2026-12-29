@@ -50,7 +50,7 @@ jobs:
       - name: Check for changes
         id: changes
         run: |
-          if [[ -n "$(git status --porcelain team-logos.json team-logos-wiki-tried.json team-logos-titles-tried.json team-logos-tsdb-cooldown.json team-logo-verify.json team-logo-verify-state.json team-logo-verify-id-state.json team-logo-wiki-check.json)" ]]; then
+          if [[ -n "$(git status --porcelain team-logos.json team-logos-wiki-tried.json team-logos-titles-tried.json team-logos-tsdb-cooldown.json team-logo-verify.json team-logo-verify-state.json team-logo-verify-id-state.json team-logo-wiki-check.json team-logo-keep.json)" ]]; then
             echo "changed=true" >> $GITHUB_OUTPUT
           else
             echo "changed=false" >> $GITHUB_OUTPUT
@@ -63,6 +63,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add team-logos.json team-logos-wiki-tried.json team-logos-titles-tried.json team-logos-tsdb-cooldown.json team-logo-verify.json team-logo-verify-state.json team-logo-verify-id-state.json 2>/dev/null || git add team-logos.json team-logos-wiki-tried.json team-logos-titles-tried.json
           git add team-logo-wiki-check.json 2>/dev/null || true
+          git add team-logo-keep.json 2>/dev/null || true
           git commit -m "chore(data): 팀 로고 백필 ($(date +'%Y-%m-%d %H:%M'))"
           for i in $(seq 1 20); do
             if git push; then
