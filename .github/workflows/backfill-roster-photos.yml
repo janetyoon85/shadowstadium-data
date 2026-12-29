@@ -57,7 +57,7 @@ jobs:
       - name: Check for changes
         id: changes
         run: |
-          if [[ -n "$(git status --porcelain team-rosters roster-photos-tried.json roster-photos.json roster-photos-tsdb-cooldown.json roster-photos-wd.json)" ]]; then
+          if [[ -n "$(git status --porcelain team-rosters roster-photos-tried.json roster-photos.json roster-photos-tsdb-cooldown.json roster-photos-wd.json photo-audit.json photo-verified.json)" ]]; then
             echo "changed=true" >> $GITHUB_OUTPUT
           else
             echo "changed=false" >> $GITHUB_OUTPUT
@@ -69,6 +69,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add team-rosters roster-photos-tried.json roster-photos.json roster-photos-tsdb-cooldown.json photo-blocklist.json photo-audit.json 2>/dev/null || git add team-rosters roster-photos-tried.json roster-photos.json photo-blocklist.json photo-audit.json
+          git add photo-verified.json 2>/dev/null || true
           mkdir -p /tmp/ours && cp roster-photos.json roster-photos-tried.json /tmp/ours/
           cp roster-photos-wd.json /tmp/ours/ 2>/dev/null || true
           git add roster-photos-wd.json 2>/dev/null || true
@@ -86,6 +87,7 @@ jobs:
               node scripts/apply-photo-face-veto.mjs
               cp /tmp/ours/roster-photos-wd.json . 2>/dev/null && git add roster-photos-wd.json || true
               git add team-rosters roster-photos-tried.json roster-photos.json roster-photos-tsdb-cooldown.json photo-blocklist.json photo-audit.json 2>/dev/null || git add team-rosters roster-photos-tried.json roster-photos.json photo-blocklist.json photo-audit.json
+              git add photo-verified.json 2>/dev/null || true
               git commit -m "chore(data): 선수 사진 보충 — 충돌 후 병합 ($(date +'%Y-%m-%d %H:%M'))" || exit 0
             fi
             sleep $((RANDOM % 8 + 1))
