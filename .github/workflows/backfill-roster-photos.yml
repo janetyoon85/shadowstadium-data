@@ -47,7 +47,7 @@ jobs:
 
       - name: Wikidata name+birthdate photos
         env:
-          WD_PHOTO_BUDGET: '400'
+          WD_PHOTO_BUDGET: '600'
         continue-on-error: true  # 여기서 실패해도 위에서 모은 사진은 커밋한다
         run: node scripts/backfill-wd-dob-photos.mjs
 
