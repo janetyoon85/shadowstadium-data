@@ -42044,17 +42044,19 @@
   "stadium": "Bell Centre",
   "city": "Montreal",
   "indoor": true,
-  "status": "live",
+  "status": "completed",
   "timeTbd": false,
-  "homeScore": 1,
-  "awayScore": 3,
+  "homeScore": 3,
+  "awayScore": 4,
   "lines": {
    "home": [
     0,
-    1
+    1,
+    2
    ],
    "away": [
     2,
+    1,
     1
    ]
   },
@@ -42067,13 +42069,13 @@
     },
     {
      "k": "A",
-     "name": "Nick Suzuki",
+     "name": "Cole Caufield",
      "value": "1"
     },
     {
      "k": "PTS",
      "name": "Cole Caufield",
-     "value": "1"
+     "value": "2"
     }
    ],
    "away": [
@@ -42110,18 +42112,20 @@
   "stadium": "Canadian Tire Centre",
   "city": "Ottawa",
   "indoor": true,
-  "status": "live",
+  "status": "completed",
   "timeTbd": false,
-  "homeScore": 4,
-  "awayScore": 1,
+  "homeScore": 5,
+  "awayScore": 2,
   "lines": {
    "home": [
     4,
-    0
+    0,
+    1
    ],
    "away": [
     1,
-    0
+    0,
+    1
    ]
   },
   "leaders": {
@@ -42133,8 +42137,8 @@
     },
     {
      "k": "A",
-     "name": "Shane Pinto",
-     "value": "1"
+     "name": "Stephen Halliday",
+     "value": "2"
     },
     {
      "k": "PTS",
@@ -42146,17 +42150,17 @@
     {
      "k": "G",
      "name": "Wyatt Johnston",
-     "value": "1"
+     "value": "2"
     },
     {
      "k": "A",
-     "name": "Colin Blackwell",
+     "name": "Justin Hryckowian",
      "value": "1"
     },
     {
      "k": "PTS",
      "name": "Wyatt Johnston",
-     "value": "1"
+     "value": "2"
     }
    ]
   },
@@ -42176,17 +42180,23 @@
   "stadium": "Benchmark International Arena",
   "city": "Tampa",
   "indoor": true,
-  "status": "live",
+  "status": "completed",
   "timeTbd": false,
   "homeScore": 4,
-  "awayScore": 2,
+  "awayScore": 5,
   "lines": {
    "home": [
     2,
-    2
+    2,
+    0,
+    0,
+    0
    ],
    "away": [
     1,
+    1,
+    2,
+    0,
     1
    ]
   },
@@ -42211,7 +42221,7 @@
    "away": [
     {
      "k": "G",
-     "name": "Alexander Kerfoot",
+     "name": "Filip Forsberg",
      "value": "1"
     },
     {
@@ -42221,8 +42231,8 @@
     },
     {
      "k": "PTS",
-     "name": "Alexander Kerfoot",
-     "value": "1"
+     "name": "Filip Forsberg",
+     "value": "2"
     }
    ]
   },
@@ -42242,18 +42252,20 @@
   "stadium": "Madison Square Garden",
   "city": "New York",
   "indoor": true,
-  "status": "live",
+  "status": "completed",
   "timeTbd": false,
   "homeScore": 5,
-  "awayScore": 3,
+  "awayScore": 4,
   "lines": {
    "home": [
     3,
-    2
+    2,
+    0
    ],
    "away": [
     1,
-    2
+    2,
+    1
    ]
   },
   "leaders": {
@@ -42282,7 +42294,7 @@
     },
     {
      "k": "A",
-     "name": "Emmitt Finnie",
+     "name": "Moritz Seider",
      "value": "1"
     },
     {
@@ -42308,18 +42320,20 @@
   "stadium": "PPG Paints Arena",
   "city": "Pittsburgh",
   "indoor": true,
-  "status": "live",
+  "status": "completed",
   "timeTbd": false,
   "homeScore": 4,
-  "awayScore": 4,
+  "awayScore": 7,
   "lines": {
    "home": [
     2,
-    2
+    2,
+    0
    ],
    "away": [
     4,
-    0
+    0,
+    3
    ]
   },
   "leaders": {
@@ -42343,18 +42357,18 @@
    "away": [
     {
      "k": "G",
-     "name": "K'Andre Miller",
-     "value": "1"
+     "name": "Seth Jarvis",
+     "value": "2"
     },
     {
      "k": "A",
-     "name": "Nikolaj Ehlers",
-     "value": "1"
+     "name": "Sean Walker",
+     "value": "2"
     },
     {
      "k": "PTS",
-     "name": "William Carrier",
-     "value": "1"
+     "name": "Seth Jarvis",
+     "value": "2"
     }
    ]
   },
@@ -42376,14 +42390,18 @@
   "indoor": true,
   "status": "live",
   "timeTbd": false,
-  "homeScore": 1,
-  "awayScore": 0,
+  "homeScore": 2,
+  "awayScore": 5,
   "lines": {
    "home": [
+    1,
+    0,
     1
    ],
    "away": [
-    0
+    0,
+    2,
+    3
    ]
   },
   "leaders": {
@@ -42395,16 +42413,32 @@
     },
     {
      "k": "A",
-     "name": "Frank Nazar",
+     "name": "Ryan Donato",
      "value": "1"
     },
     {
      "k": "PTS",
      "name": "Ryan Donato",
-     "value": "1"
+     "value": "2"
     }
    ],
-   "away": []
+   "away": [
+    {
+     "k": "G",
+     "name": "Jonas Rondbjerg",
+     "value": "2"
+    },
+    {
+     "k": "A",
+     "name": "Jack Eichel",
+     "value": "1"
+    },
+    {
+     "k": "PTS",
+     "name": "Jonas Rondbjerg",
+     "value": "2"
+    }
+   ]
   },
   "tv": [
    "ESPN+"
@@ -42424,13 +42458,17 @@
   "indoor": true,
   "status": "live",
   "timeTbd": false,
-  "homeScore": 2,
-  "awayScore": 0,
+  "homeScore": 5,
+  "awayScore": 1,
   "lines": {
    "home": [
-    2
+    2,
+    3,
+    0
    ],
    "away": [
+    0,
+    1,
     0
    ]
   },
@@ -42438,21 +42476,37 @@
    "home": [
     {
      "k": "G",
-     "name": "Simon Nemec",
+     "name": "Matt Coronato",
+     "value": "2"
+    },
+    {
+     "k": "A",
+     "name": "Matvei Gridin",
+     "value": "2"
+    },
+    {
+     "k": "PTS",
+     "name": "Matvei Gridin",
+     "value": "3"
+    }
+   ],
+   "away": [
+    {
+     "k": "G",
+     "name": "Will Smith",
      "value": "1"
     },
     {
      "k": "A",
-     "name": "Jonathan Huberdeau",
+     "name": "Macklin Celebrini",
      "value": "1"
     },
     {
      "k": "PTS",
-     "name": "Simon Nemec",
+     "name": "Will Smith",
      "value": "1"
     }
-   ],
-   "away": []
+   ]
   },
   "tv": [
    "ESPN+"
@@ -42470,8 +42524,56 @@
   "stadium": "Ball Arena",
   "city": "Denver",
   "indoor": true,
-  "status": "scheduled",
+  "status": "live",
   "timeTbd": false,
+  "homeScore": 2,
+  "awayScore": 2,
+  "lines": {
+   "home": [
+    2,
+    0
+   ],
+   "away": [
+    1,
+    1
+   ]
+  },
+  "leaders": {
+   "home": [
+    {
+     "k": "G",
+     "name": "Nicolas Roy",
+     "value": "1"
+    },
+    {
+     "k": "A",
+     "name": "Nathan MacKinnon",
+     "value": "1"
+    },
+    {
+     "k": "PTS",
+     "name": "Nazem Kadri",
+     "value": "1"
+    }
+   ],
+   "away": [
+    {
+     "k": "G",
+     "name": "Alexey Toropchenko",
+     "value": "1"
+    },
+    {
+     "k": "A",
+     "name": "Pius Suter",
+     "value": "1"
+    },
+    {
+     "k": "PTS",
+     "name": "Alexey Toropchenko",
+     "value": "1"
+    }
+   ]
+  },
   "tv": [
    "ESPN+"
   ],
@@ -42488,8 +42590,56 @@
   "stadium": "Delta Center",
   "city": "Salt Lake City",
   "indoor": true,
-  "status": "scheduled",
+  "status": "live",
   "timeTbd": false,
+  "homeScore": 1,
+  "awayScore": 2,
+  "lines": {
+   "home": [
+    1,
+    0
+   ],
+   "away": [
+    1,
+    1
+   ]
+  },
+  "leaders": {
+   "home": [
+    {
+     "k": "G",
+     "name": "Logan Cooley",
+     "value": "1"
+    },
+    {
+     "k": "A",
+     "name": "Vincent Trocheck",
+     "value": "1"
+    },
+    {
+     "k": "PTS",
+     "name": "Logan Cooley",
+     "value": "1"
+    }
+   ],
+   "away": [
+    {
+     "k": "G",
+     "name": "Luke Evangelista",
+     "value": "1"
+    },
+    {
+     "k": "A",
+     "name": "Luke Evangelista",
+     "value": "1"
+    },
+    {
+     "k": "PTS",
+     "name": "Luke Evangelista",
+     "value": "2"
+    }
+   ]
+  },
   "tv": [
    "ESPN+"
   ],
@@ -42506,8 +42656,18 @@
   "stadium": "Climate Pledge Arena",
   "city": "Seattle",
   "indoor": true,
-  "status": "scheduled",
+  "status": "live",
   "timeTbd": false,
+  "homeScore": 0,
+  "awayScore": 0,
+  "lines": {
+   "home": [
+    0
+   ],
+   "away": [
+    0
+   ]
+  },
   "tv": [
    "ESPN+"
   ],
@@ -42524,8 +42684,54 @@
   "stadium": "Honda Center",
   "city": "Anaheim",
   "indoor": true,
-  "status": "scheduled",
+  "status": "live",
   "timeTbd": false,
+  "homeScore": 1,
+  "awayScore": 2,
+  "lines": {
+   "home": [
+    1
+   ],
+   "away": [
+    2
+   ]
+  },
+  "leaders": {
+   "home": [
+    {
+     "k": "G",
+     "name": "Jackson LaCombe",
+     "value": "1"
+    },
+    {
+     "k": "A",
+     "name": "Ian Moore",
+     "value": "1"
+    },
+    {
+     "k": "PTS",
+     "name": "Jackson LaCombe",
+     "value": "1"
+    }
+   ],
+   "away": [
+    {
+     "k": "G",
+     "name": "Easton Cowan",
+     "value": "2"
+    },
+    {
+     "k": "A",
+     "name": "Colton Sissons",
+     "value": "1"
+    },
+    {
+     "k": "PTS",
+     "name": "Easton Cowan",
+     "value": "2"
+    }
+   ]
+  },
   "tv": [
    "ESPN+"
   ],
