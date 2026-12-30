@@ -94,10 +94,18 @@ jobs:
           PRIVATE_DATA_TOKEN: ${{ secrets.PRIVATE_DATA_TOKEN }}  # 방향각 점검이 비공개 저장소(venue-geo)를 읽는다
         run: node scripts/ops-health-check.mjs
 
+      # 앱 축구 리그 필터(앞뒤 3개월에 경기가 있어야 보임)가 생기거나 숨으면 알림(2026-12-31)
+      - name: League filter alerts
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+        run: node scripts/notify-league-filters.mjs
+        continue-on-error: true
+
       - name: Commit state
         run: |
           git add ops-health-state.json team-name-en.json team-name-i18n-auto.json team-logos.json team-logo-aliases.json team-logos-wiki-auto-tried.json team-name-en-wiki-tried.json team-logo-verify.json team-logo-verify-state.json team-logo-verify-id-state.json team-logo-keep.json team-logo-fs-state.json team-name-fs-state.json
           git add player-photos.json roster-photos.json roster-photo-faces.json team-rosters 2>/dev/null || true
+          git add league-filter-state.json 2>/dev/null || true
           git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
