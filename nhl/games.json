@@ -42864,19 +42864,21 @@
   "stadium": "Amerant Bank Arena",
   "city": "Sunrise",
   "indoor": true,
-  "status": "live",
+  "status": "completed",
   "timeTbd": false,
-  "homeScore": 3,
+  "homeScore": 4,
   "awayScore": 3,
   "lines": {
    "home": [
     1,
     2,
     0,
-    0
+    0,
+    1
    ],
    "away": [
     3,
+    0,
     0,
     0,
     0
@@ -42934,10 +42936,10 @@
   "stadium": "TD Garden",
   "city": "Boston",
   "indoor": true,
-  "status": "live",
+  "status": "completed",
   "timeTbd": false,
   "homeScore": 1,
-  "awayScore": 2,
+  "awayScore": 4,
   "lines": {
    "home": [
     1,
@@ -42947,7 +42949,7 @@
    "away": [
     2,
     0,
-    0
+    2
    ]
   },
   "leaders": {
@@ -42976,12 +42978,12 @@
     },
     {
      "k": "A",
-     "name": "Connor McDavid",
+     "name": "Ryan Nugent-Hopkins",
      "value": "2"
     },
     {
      "k": "PTS",
-     "name": "Connor McDavid",
+     "name": "Evan Bouchard",
      "value": "2"
     }
    ]
@@ -43005,25 +43007,27 @@
   "status": "live",
   "timeTbd": false,
   "homeScore": 2,
-  "awayScore": 0,
+  "awayScore": 1,
   "lines": {
    "home": [
-    2
+    2,
+    0
    ],
    "away": [
-    0
+    0,
+    1
    ]
   },
   "leaders": {
    "home": [
     {
      "k": "G",
-     "name": "Brendan Gallagher",
+     "name": "Drew O'Connor",
      "value": "1"
     },
     {
      "k": "A",
-     "name": "Paul Cotter",
+     "name": "Linus Karlsson",
      "value": "1"
     },
     {
@@ -43032,7 +43036,23 @@
      "value": "1"
     }
    ],
-   "away": []
+   "away": [
+    {
+     "k": "G",
+     "name": "Matthew Wood",
+     "value": "1"
+    },
+    {
+     "k": "A",
+     "name": "Jordan Eberle",
+     "value": "1"
+    },
+    {
+     "k": "PTS",
+     "name": "Matthew Wood",
+     "value": "1"
+    }
+   ]
   },
   "tv": [
    "ESPN+"
@@ -43050,8 +43070,40 @@
   "stadium": "crypto.com Arena",
   "city": "Los Angeles",
   "indoor": true,
-  "status": "scheduled",
+  "status": "live",
   "timeTbd": false,
+  "homeScore": 0,
+  "awayScore": 2,
+  "lines": {
+   "home": [
+    0,
+    0
+   ],
+   "away": [
+    2,
+    0
+   ]
+  },
+  "leaders": {
+   "home": [],
+   "away": [
+    {
+     "k": "G",
+     "name": "John Tavares",
+     "value": "1"
+    },
+    {
+     "k": "A",
+     "name": "Morgan Rielly",
+     "value": "1"
+    },
+    {
+     "k": "PTS",
+     "name": "John Tavares",
+     "value": "1"
+    }
+   ]
+  },
   "tv": [
    "ESPN+"
   ],
