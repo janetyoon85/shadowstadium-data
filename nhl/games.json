@@ -43142,14 +43142,18 @@
   "indoor": true,
   "status": "live",
   "timeTbd": false,
-  "homeScore": 1,
-  "awayScore": 0,
+  "homeScore": 5,
+  "awayScore": 1,
   "lines": {
    "home": [
-    1
+    3,
+    2,
+    0
    ],
    "away": [
-    0
+    0,
+    0,
+    1
    ]
   },
   "leaders": {
@@ -43157,20 +43161,36 @@
     {
      "k": "G",
      "name": "Claude Giroux",
+     "value": "2"
+    },
+    {
+     "k": "A",
+     "name": "Drake Batherson",
+     "value": "2"
+    },
+    {
+     "k": "PTS",
+     "name": "Drake Batherson",
+     "value": "3"
+    }
+   ],
+   "away": [
+    {
+     "k": "G",
+     "name": "Spencer Stastney",
      "value": "1"
     },
     {
      "k": "A",
-     "name": "Thomas Chabot",
+     "name": "Ville Koivunen",
      "value": "1"
     },
     {
      "k": "PTS",
-     "name": "Claude Giroux",
+     "name": "Spencer Stastney",
      "value": "1"
     }
-   ],
-   "away": []
+   ]
   },
   "tv": [
    "ESPN+"
@@ -43190,22 +43210,40 @@
   "indoor": true,
   "status": "live",
   "timeTbd": false,
-  "homeScore": 0,
-  "awayScore": 1,
+  "homeScore": 2,
+  "awayScore": 3,
   "lines": {
    "home": [
-    0
+    1,
+    1
    ],
    "away": [
-    1
+    3,
+    0
    ]
   },
   "leaders": {
-   "home": [],
+   "home": [
+    {
+     "k": "G",
+     "name": "Anton Johansson",
+     "value": "1"
+    },
+    {
+     "k": "A",
+     "name": "Andrew Copp",
+     "value": "1"
+    },
+    {
+     "k": "PTS",
+     "name": "Moritz Seider",
+     "value": "1"
+    }
+   ],
    "away": [
     {
      "k": "G",
-     "name": "Jaccob Slavin",
+     "name": "Logan Stankoven",
      "value": "1"
     },
     {
@@ -43215,8 +43253,8 @@
     },
     {
      "k": "PTS",
-     "name": "Jaccob Slavin",
-     "value": "1"
+     "name": "Logan Stankoven",
+     "value": "2"
     }
    ]
   },
@@ -43238,14 +43276,52 @@
   "indoor": true,
   "status": "live",
   "timeTbd": false,
-  "homeScore": 0,
-  "awayScore": 0,
+  "homeScore": 1,
+  "awayScore": 3,
   "lines": {
    "home": [
+    1,
     0
    ],
    "away": [
-    0
+    1,
+    2
+   ]
+  },
+  "leaders": {
+   "home": [
+    {
+     "k": "G",
+     "name": "Jake Guentzel",
+     "value": "1"
+    },
+    {
+     "k": "A",
+     "name": "JJ Moser",
+     "value": "1"
+    },
+    {
+     "k": "PTS",
+     "name": "Jake Guentzel",
+     "value": "1"
+    }
+   ],
+   "away": [
+    {
+     "k": "G",
+     "name": "Josh Anderson",
+     "value": "1"
+    },
+    {
+     "k": "A",
+     "name": "Arber Xhekaj",
+     "value": "1"
+    },
+    {
+     "k": "PTS",
+     "name": "Josh Anderson",
+     "value": "1"
+    }
    ]
   },
   "tv": [
@@ -43266,14 +43342,18 @@
   "indoor": true,
   "status": "live",
   "timeTbd": false,
-  "homeScore": 1,
-  "awayScore": 2,
+  "homeScore": 3,
+  "awayScore": 6,
   "lines": {
    "home": [
-    1
+    2,
+    1,
+    0
    ],
    "away": [
-    2
+    2,
+    4,
+    0
    ]
   },
   "leaders": {
@@ -43281,34 +43361,34 @@
     {
      "k": "G",
      "name": "Charlie Coyle",
-     "value": "1"
+     "value": "2"
     },
     {
      "k": "A",
-     "name": "Sean Monahan",
-     "value": "1"
+     "name": "Conor Garland",
+     "value": "2"
     },
     {
      "k": "PTS",
      "name": "Charlie Coyle",
-     "value": "1"
+     "value": "2"
     }
    ],
    "away": [
     {
      "k": "G",
-     "name": "Pierre-Luc Dubois",
-     "value": "1"
+     "name": "Aliaksei Protas",
+     "value": "2"
     },
     {
      "k": "A",
-     "name": "Tom Wilson",
-     "value": "1"
+     "name": "Vincent Desharnais",
+     "value": "2"
     },
     {
      "k": "PTS",
-     "name": "Pierre-Luc Dubois",
-     "value": "1"
+     "name": "Aliaksei Protas",
+     "value": "3"
     }
    ]
   },
@@ -43328,8 +43408,56 @@
   "stadium": "T-Mobile Arena",
   "city": "Las Vegas",
   "indoor": true,
-  "status": "scheduled",
+  "status": "live",
   "timeTbd": false,
+  "homeScore": 2,
+  "awayScore": 1,
+  "lines": {
+   "home": [
+    2,
+    0
+   ],
+   "away": [
+    1,
+    0
+   ]
+  },
+  "leaders": {
+   "home": [
+    {
+     "k": "G",
+     "name": "Mitch Marner",
+     "value": "1"
+    },
+    {
+     "k": "A",
+     "name": "William Karlsson",
+     "value": "1"
+    },
+    {
+     "k": "PTS",
+     "name": "Mitch Marner",
+     "value": "1"
+    }
+   ],
+   "away": [
+    {
+     "k": "G",
+     "name": "Connor McMichael",
+     "value": "1"
+    },
+    {
+     "k": "A",
+     "name": "Brandon Carlo",
+     "value": "1"
+    },
+    {
+     "k": "PTS",
+     "name": "Connor McMichael",
+     "value": "1"
+    }
+   ]
+  },
   "tv": [
    "ESPN+"
   ],
