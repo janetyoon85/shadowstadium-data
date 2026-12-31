@@ -1,10 +1,9 @@
 {
  "baseline": {
-  "추가 종목 좌표 없는 구장:Kotambi Stadium": true
+  "추가 종목 방향각 없는 구장(14일 내 경기):Kotambi Stadium": true
  },
  "alerted": {
-  "추가 종목 좌표 없는 구장:Kotambi Stadium": 1798686163772,
-  "한국 재생 비율 변동(알려진 제한 리그):ASIANGAMESFOOTBALL:100": 1798686163772
+  "추가 종목 방향각 없는 구장(14일 내 경기):Kotambi Stadium": 1798701857779
  },
  "leagueCounts": {
   "OLYMPICBASEBALL": 15,
@@ -16,7 +15,7 @@
   "LVBP": 500,
   "LIDOM": 377,
   "LMP": 647,
-  "PWL": 261,
+  "PWL": 275,
   "ABL": 159,
   "COBASEBALL": 62,
   "COLOMBIA": 430,
@@ -144,7 +143,7 @@
  },
  "dataCounts": {
   "koNames": 2633,
-  "photos": 33673
+  "photos": 33688
  },
  "krRatio": {
   "NPB": 0.7848101265822784,
@@ -254,11 +253,11 @@
   "BRASILEIRAO": 99,
   "CHINA": 17,
   "COLOMBIA": 118,
-  "COSTARICA": 32,
+  "COSTARICA": 33,
   "DENMARK": 30,
   "ELSALVADOR": 97,
   "INDIA": 57,
-  "LIDOM": 211,
+  "LIDOM": 213,
   "LIGAMX": 75,
   "LMP": 323,
   "LVBP": 201,
@@ -292,13 +291,11 @@
   "bearing": true
  },
  "alertedText": {
-  "추가 종목 좌표 없는 구장:Kotambi Stadium": "Kotambi Stadium",
-  "한국 재생 비율 변동(알려진 제한 리그):ASIANGAMESFOOTBALL:100": "ASIANGAMESFOOTBALL: 재생불가 0% → 100% (15/15건)"
+  "추가 종목 방향각 없는 구장(14일 내 경기):Kotambi Stadium": "Kotambi Stadium"
  },
  "firstSeen": {
   "방향각 없는 구장(14일 내 경기):dyn_be2ml0": 1798686163772,
   "방향각 없는 구장(14일 내 경기):dyn_efzp66": 1798686163772,
-  "방향각 없는 구장(14일 내 경기):dyn_k3wgah": 1798686163772,
   "방향각 없는 구장(14일 내 경기):dyn_xi6u46": 1798686163772
  },
  "bkNoInfoSeen": {},
@@ -486,6 +483,11 @@
    "fieldBearing": 104,
    "size": "117×72m",
    "at": 1798686163772
+  },
+  "dyn_xi6u46": {
+   "found": false,
+   "why": "OSM 에서 같은 이름을 못 찾음",
+   "at": 1798701857779
   }
  },
  "bootsReportedTs": 1797546634464,
