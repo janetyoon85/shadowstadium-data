@@ -1,6 +1,11 @@
 {
- "baseline": {},
- "alerted": {},
+ "baseline": {
+  "추가 종목 좌표 없는 구장:Kotambi Stadium": true
+ },
+ "alerted": {
+  "추가 종목 좌표 없는 구장:Kotambi Stadium": 1798686163772,
+  "한국 재생 비율 변동(알려진 제한 리그):ASIANGAMESFOOTBALL:100": 1798686163772
+ },
  "leagueCounts": {
   "OLYMPICBASEBALL": 15,
   "ESBASEBALL": 130,
@@ -22,8 +27,8 @@
   "PERU": 310,
   "CHILE": 240,
   "CARIBBEANSERIES": 13,
-  "URUGUAY": 300,
-  "ECUADOR": 313,
+  "URUGUAY": 308,
+  "ECUADOR": 316,
   "MLS": 538,
   "K리그1": 230,
   "K리그2": 275,
@@ -76,30 +81,30 @@
   "AFFCUP": 28,
   "E1WOMEN": 1,
   "WORLDCUP": 104,
-  "LIGAMX": 197,
+  "LIGAMX": 202,
   "COSTARICA": 108,
   "RUSSIA": 136,
   "ELSALVADOR": 132,
-  "AUSTRIA": 103,
+  "AUSTRIA": 105,
   "SOUTHAFRICA": 135,
   "HYBRIDFRIENDLY": 1,
   "J1": 232,
-  "BELGIUM": 162,
+  "BELGIUM": 166,
   "PORTUGAL": 171,
   "UEFASUPERCUP": 1,
-  "TURKEY": 163,
+  "TURKEY": 166,
   "COMMUNITYSHIELD": 1,
   "FRENCHSUPERCUP": 1,
   "KOREACUP": 8,
-  "GREECE": 126,
+  "GREECE": 129,
   "GERMANSUPERCUP": 1,
   "BRASILEIROB": 146,
   "INTERCONTINENTALCUP": 5,
   "NWSL": 74,
   "LIGAMXW": 96,
   "HONDURAS": 76,
-  "CAFCC": 108,
-  "CAFCL": 118,
+  "CAFCC": 112,
+  "CAFCL": 122,
   "WSL": 91,
   "PREMIERELIGUE": 71,
   "USLSUPER": 48,
@@ -122,8 +127,8 @@
   "U15BASEBALLWORLDCUP": 50,
   "SCOTTISHCUP": 70,
   "CHINA": 32,
-  "INDIA": 85,
-  "AUSTRALIA": 79,
+  "INDIA": 87,
+  "AUSTRALIA": 82,
   "ALEAGUEW": 50,
   "U17WOMENWORLDCUP": 52,
   "U23BASEBALLWORLDCUP": 50,
@@ -139,7 +144,7 @@
  },
  "dataCounts": {
   "koNames": 2633,
-  "photos": 33543
+  "photos": 33673
  },
  "krRatio": {
   "NPB": 0.7848101265822784,
@@ -170,7 +175,7 @@
   "UCL": 0.36,
   "DFBPOKAL": 0,
   "ARGENTINA": 0,
-  "ASIANGAMESFOOTBALL": 0,
+  "ASIANGAMESFOOTBALL": 1,
   "AUSTRALIA": 0.07142857142857142,
   "AUSTRIA": 0.07142857142857142,
   "BELGIUM": 0,
@@ -217,9 +222,9 @@
   "ACL": 77,
   "EFL": 337,
   "UNL": 67,
-  "SCOTLAND": 159,
+  "SCOTLAND": 164,
   "SERIEA": 149,
-  "EPL": 126,
+  "EPL": 133,
   "MLS": 217,
   "J1": 198,
   "U20WOMENWORLDCUP": 36,
@@ -256,11 +261,11 @@
   "LIDOM": 211,
   "LIGAMX": 75,
   "LMP": 323,
-  "LVBP": 205,
+  "LVBP": 201,
   "NORWAY": 105,
   "PARAGUAY": 104,
   "PERU": 94,
-  "PORTUGAL": 119,
+  "PORTUGAL": 120,
   "SWEDEN": 129,
   "TURKEY": 90,
   "URUGUAY": 73,
@@ -286,8 +291,16 @@
  "seeded": {
   "bearing": true
  },
- "alertedText": {},
- "firstSeen": {},
+ "alertedText": {
+  "추가 종목 좌표 없는 구장:Kotambi Stadium": "Kotambi Stadium",
+  "한국 재생 비율 변동(알려진 제한 리그):ASIANGAMESFOOTBALL:100": "ASIANGAMESFOOTBALL: 재생불가 0% → 100% (15/15건)"
+ },
+ "firstSeen": {
+  "방향각 없는 구장(14일 내 경기):dyn_be2ml0": 1798686163772,
+  "방향각 없는 구장(14일 내 경기):dyn_efzp66": 1798686163772,
+  "방향각 없는 구장(14일 내 경기):dyn_k3wgah": 1798686163772,
+  "방향각 없는 구장(14일 내 경기):dyn_xi6u46": 1798686163772
+ },
  "bkNoInfoSeen": {},
  "bearingSuggest": {
   "dyn_12n7a7z": {
@@ -450,11 +463,34 @@
    "lat": -32.9315278,
    "lon": 151.7633045,
    "at": 1798167744340
+  },
+  "dyn_be2ml0": {
+   "found": true,
+   "lat": 40.62555,
+   "lon": 22.96698,
+   "fieldBearing": 243,
+   "size": "86×48m",
+   "at": 1798686163772
+  },
+  "dyn_efzp66": {
+   "found": false,
+   "why": "근처에 사각형 피치 없음",
+   "lat": -29.8673336,
+   "lon": 31.044886,
+   "at": 1798686163772
+  },
+  "dyn_k3wgah": {
+   "found": true,
+   "lat": -29.74421,
+   "lon": 30.97113,
+   "fieldBearing": 104,
+   "size": "117×72m",
+   "at": 1798686163772
   }
  },
  "bootsReportedTs": 1797546634464,
  "extraCounts": {
-  "cricket": 76,
+  "cricket": 84,
   "nfl": 284,
   "nhl": 880
  }
