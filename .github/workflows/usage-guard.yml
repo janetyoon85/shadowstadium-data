@@ -1,9 +1,9 @@
 name: Usage Guard
 
-# 사용량 이상 징후 감시(2026-12-23) — RTDB 다운로드·저장·연결과 저장소 크기를 3시간마다 점검해 한도에 다가가거나 급증하면 Discord 로 알린다. 읽기 전용(상태는 비공개 저장소 state/usage-guard.json).
+# 사용량 이상 징후 감시(2026-12-23) — RTDB 다운로드·저장·연결과 저장소 크기를 30분마다 점검해 한도에 다가가거나 급증하면 Discord 로 알린다. 읽기 전용(상태는 비공개 저장소 state/usage-guard.json).
 on:
   schedule:
-    - cron: '17 */3 * * *'
+    - cron: '7,37 * * * *'
   workflow_dispatch:
 
 permissions:
