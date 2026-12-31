@@ -43004,18 +43004,20 @@
   "stadium": "Rogers Arena",
   "city": "Vancouver",
   "indoor": true,
-  "status": "live",
+  "status": "completed",
   "timeTbd": false,
-  "homeScore": 2,
+  "homeScore": 3,
   "awayScore": 1,
   "lines": {
    "home": [
     2,
-    0
+    0,
+    1
    ],
    "away": [
     0,
-    1
+    1,
+    0
    ]
   },
   "leaders": {
@@ -43070,22 +43072,40 @@
   "stadium": "crypto.com Arena",
   "city": "Los Angeles",
   "indoor": true,
-  "status": "live",
+  "status": "completed",
   "timeTbd": false,
-  "homeScore": 0,
+  "homeScore": 3,
   "awayScore": 2,
   "lines": {
    "home": [
     0,
-    0
+    1,
+    2
    ],
    "away": [
     2,
+    0,
     0
    ]
   },
   "leaders": {
-   "home": [],
+   "home": [
+    {
+     "k": "G",
+     "name": "Alex Laferriere",
+     "value": "2"
+    },
+    {
+     "k": "A",
+     "name": "Artemi Panarin",
+     "value": "1"
+    },
+    {
+     "k": "PTS",
+     "name": "Alex Laferriere",
+     "value": "2"
+    }
+   ],
    "away": [
     {
      "k": "G",
@@ -43094,7 +43114,7 @@
     },
     {
      "k": "A",
-     "name": "Morgan Rielly",
+     "name": "Gavin McKenna",
      "value": "1"
     },
     {
