@@ -43480,15 +43480,15 @@
   "stadium": "Rice-Eccles Stadium",
   "city": "Salt Lake City",
   "indoor": false,
-  "status": "live",
+  "status": "completed",
   "timeTbd": false,
-  "homeScore": 0,
+  "homeScore": 2,
   "awayScore": 1,
   "lines": {
    "home": [
     0,
     0,
-    0
+    2
    ],
    "away": [
     0,
@@ -43497,7 +43497,23 @@
    ]
   },
   "leaders": {
-   "home": [],
+   "home": [
+    {
+     "k": "G",
+     "name": "MacKenzie Weegar",
+     "value": "1"
+    },
+    {
+     "k": "A",
+     "name": "MacKenzie Weegar",
+     "value": "1"
+    },
+    {
+     "k": "PTS",
+     "name": "MacKenzie Weegar",
+     "value": "2"
+    }
+   ],
    "away": [
     {
      "k": "G",
@@ -43506,7 +43522,7 @@
     },
     {
      "k": "A",
-     "name": "Nathan MacKinnon",
+     "name": "Martin Necas",
      "value": "1"
     },
     {
@@ -43535,13 +43551,17 @@
   "indoor": true,
   "status": "live",
   "timeTbd": false,
-  "homeScore": 2,
+  "homeScore": 3,
   "awayScore": 0,
   "lines": {
    "home": [
-    2
+    2,
+    1,
+    0
    ],
    "away": [
+    0,
+    0,
     0
    ]
   },
@@ -43581,8 +43601,54 @@
   "stadium": "American Airlines Center",
   "city": "Dallas",
   "indoor": true,
-  "status": "scheduled",
+  "status": "live",
   "timeTbd": false,
+  "homeScore": 1,
+  "awayScore": 2,
+  "lines": {
+   "home": [
+    1
+   ],
+   "away": [
+    2
+   ]
+  },
+  "leaders": {
+   "home": [
+    {
+     "k": "G",
+     "name": "Wyatt Johnston",
+     "value": "1"
+    },
+    {
+     "k": "A",
+     "name": "Jamie Benn",
+     "value": "1"
+    },
+    {
+     "k": "PTS",
+     "name": "Wyatt Johnston",
+     "value": "1"
+    }
+   ],
+   "away": [
+    {
+     "k": "G",
+     "name": "Tye Kartye",
+     "value": "1"
+    },
+    {
+     "k": "A",
+     "name": "Mika Zibanejad",
+     "value": "1"
+    },
+    {
+     "k": "PTS",
+     "name": "Tye Kartye",
+     "value": "1"
+    }
+   ]
+  },
   "tv": [
    "ESPN+"
   ],
