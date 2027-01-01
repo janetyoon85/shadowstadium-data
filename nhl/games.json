@@ -43757,7 +43757,7 @@
   "stadium": "United Center",
   "city": "Chicago",
   "indoor": true,
-  "status": "live",
+  "status": "completed",
   "timeTbd": false,
   "homeScore": 3,
   "awayScore": 2,
@@ -43825,18 +43825,56 @@
   "stadium": "Honda Center",
   "city": "Anaheim",
   "indoor": true,
-  "status": "live",
+  "status": "completed",
   "timeTbd": false,
-  "homeScore": 0,
-  "awayScore": 0,
+  "homeScore": 3,
+  "awayScore": 1,
   "lines": {
    "home": [
     0,
-    0
+    0,
+    3
    ],
    "away": [
     0,
+    1,
     0
+   ]
+  },
+  "leaders": {
+   "home": [
+    {
+     "k": "G",
+     "name": "Judd Caulfield",
+     "value": "1"
+    },
+    {
+     "k": "A",
+     "name": "Mikael Granlund",
+     "value": "2"
+    },
+    {
+     "k": "PTS",
+     "name": "Mikael Granlund",
+     "value": "2"
+    }
+   ],
+   "away": [
+    {
+     "k": "G",
+     "name": "Timo Meier",
+     "value": "1"
+    },
+    {
+     "k": "A",
+     "name": "Jack Hughes",
+     "value": "1"
+    },
+    {
+     "k": "PTS",
+     "name": "Timo Meier",
+     "value": "1"
+    }
    ]
   },
   "tv": [
@@ -43855,22 +43893,40 @@
   "stadium": "SAP Center at San Jose",
   "city": "San Jose",
   "indoor": true,
-  "status": "live",
+  "status": "completed",
   "timeTbd": false,
-  "homeScore": 0,
-  "awayScore": 1,
+  "homeScore": 1,
+  "awayScore": 2,
   "lines": {
    "home": [
     0,
-    0
+    0,
+    1
    ],
    "away": [
+    1,
     1,
     0
    ]
   },
   "leaders": {
-   "home": [],
+   "home": [
+    {
+     "k": "G",
+     "name": "Kiefer Sherwood",
+     "value": "1"
+    },
+    {
+     "k": "A",
+     "name": "Mason Marchment",
+     "value": "1"
+    },
+    {
+     "k": "PTS",
+     "name": "Kiefer Sherwood",
+     "value": "1"
+    }
+   ],
    "away": [
     {
      "k": "G",
@@ -43879,7 +43935,7 @@
     },
     {
      "k": "A",
-     "name": "Simon Benoit",
+     "name": "Matvei Michkov",
      "value": "1"
     },
     {
@@ -43905,8 +43961,54 @@
   "stadium": "PPG Paints Arena",
   "city": "Pittsburgh",
   "indoor": true,
-  "status": "scheduled",
+  "status": "live",
   "timeTbd": false,
+  "homeScore": 2,
+  "awayScore": 1,
+  "lines": {
+   "home": [
+    2
+   ],
+   "away": [
+    1
+   ]
+  },
+  "leaders": {
+   "home": [
+    {
+     "k": "G",
+     "name": "Elmer Soderblom",
+     "value": "1"
+    },
+    {
+     "k": "A",
+     "name": "Connor Dewar",
+     "value": "2"
+    },
+    {
+     "k": "PTS",
+     "name": "Elmer Soderblom",
+     "value": "2"
+    }
+   ],
+   "away": [
+    {
+     "k": "G",
+     "name": "Jared Spurgeon",
+     "value": "1"
+    },
+    {
+     "k": "A",
+     "name": "Kirill Kaprizov",
+     "value": "1"
+    },
+    {
+     "k": "PTS",
+     "name": "Jared Spurgeon",
+     "value": "1"
+    }
+   ]
+  },
   "tv": [
    "NHL Net"
   ],
