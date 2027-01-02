@@ -1,6 +1,6 @@
 {
   "KBO": {
-    "updatedAt": "2027-01-02T16:01:24.348Z",
+    "updatedAt": "2027-01-02T16:21:07.210Z",
     "seasonCode": "2026",
     "rows": [
       {
@@ -768,7 +768,7 @@
     ]
   },
   "K리그1": {
-    "updatedAt": "2027-01-02T16:01:28.422Z",
+    "updatedAt": "2027-01-02T16:21:11.529Z",
     "seasonCode": "2026",
     "rows": [
       {
@@ -1384,7 +1384,7 @@
     ]
   },
   "K리그2": {
-    "updatedAt": "2027-01-02T16:01:31.422Z",
+    "updatedAt": "2027-01-02T16:21:14.389Z",
     "seasonCode": "2026",
     "rows": [
       {
@@ -2098,7 +2098,7 @@
     ]
   },
   "MLB": {
-    "updatedAt": "2027-01-02T16:01:34.502Z",
+    "updatedAt": "2027-01-02T16:21:17.550Z",
     "seasonCode": "2026",
     "rows": [
       {
@@ -3456,7 +3456,7 @@
     ]
   },
   "NPB": {
-    "updatedAt": "2027-01-02T16:01:38.472Z",
+    "updatedAt": "2027-01-02T16:21:21.451Z",
     "seasonCode": "2026",
     "rows": [
       {
@@ -4073,17 +4073,17 @@
     ]
   },
   "EPL": {
-    "updatedAt": "2027-01-02T16:01:42.414Z",
+    "updatedAt": "2027-01-02T16:21:25.477Z",
     "seasonCode": "gMoc",
     "rows": [
       {
         "team": "아스널",
         "rank": 1,
         "played": 18,
-        "win": 12,
+        "win": 13,
         "loss": 1,
-        "draw": 6,
-        "pts": 42,
+        "draw": 5,
+        "pts": 44,
         "gd": 15
       },
       {
@@ -4131,9 +4131,9 @@
         "rank": 6,
         "played": 18,
         "win": 7,
-        "loss": 4,
-        "draw": 8,
-        "pts": 29,
+        "loss": 3,
+        "draw": 9,
+        "pts": 30,
         "gd": 14
       },
       {
@@ -4157,8 +4157,18 @@
         "gd": 5
       },
       {
-        "team": "뉴캐슬 유나이티드",
+        "team": "헐 시티",
         "rank": 9,
+        "played": 18,
+        "win": 7,
+        "loss": 5,
+        "draw": 7,
+        "pts": 28,
+        "gd": 1
+      },
+      {
+        "team": "뉴캐슬 유나이티드",
+        "rank": 10,
         "played": 18,
         "win": 7,
         "loss": 6,
@@ -4168,21 +4178,11 @@
       },
       {
         "team": "본머스",
-        "rank": 10,
+        "rank": 11,
         "played": 18,
         "win": 7,
         "loss": 6,
         "draw": 5,
-        "pts": 26,
-        "gd": 1
-      },
-      {
-        "team": "헐 시티",
-        "rank": 11,
-        "played": 18,
-        "win": 6,
-        "loss": 5,
-        "draw": 8,
         "pts": 26,
         "gd": 1
       },
@@ -4227,18 +4227,8 @@
         "gd": -21
       },
       {
-        "team": "선덜랜드",
-        "rank": 16,
-        "played": 18,
-        "win": 4,
-        "loss": 9,
-        "draw": 6,
-        "pts": 18,
-        "gd": -11
-      },
-      {
         "team": "맨체스터 유나이티드",
-        "rank": 17,
+        "rank": 16,
         "played": 19,
         "win": 4,
         "loss": 10,
@@ -4247,18 +4237,18 @@
         "gd": -12
       },
       {
-        "team": "크리스털 팰리스",
-        "rank": 18,
+        "team": "선덜랜드",
+        "rank": 17,
         "played": 18,
         "win": 4,
-        "loss": 11,
-        "draw": 4,
-        "pts": 16,
-        "gd": -18
+        "loss": 10,
+        "draw": 5,
+        "pts": 17,
+        "gd": -11
       },
       {
         "team": "풀럼",
-        "rank": 19,
+        "rank": 18,
         "played": 18,
         "win": 2,
         "loss": 9,
@@ -4267,13 +4257,23 @@
         "gd": -13
       },
       {
-        "team": "입스위치 타운",
-        "rank": 20,
+        "team": "크리스털 팰리스",
+        "rank": 19,
         "played": 18,
         "win": 3,
         "loss": 11,
         "draw": 5,
         "pts": 14,
+        "gd": -18
+      },
+      {
+        "team": "입스위치 타운",
+        "rank": 20,
+        "played": 18,
+        "win": 3,
+        "loss": 12,
+        "draw": 4,
+        "pts": 13,
         "gd": -21
       }
     ],
@@ -4375,6 +4375,18 @@
         "redCards": 3
       },
       {
+        "team": "헐 시티",
+        "goals": 23,
+        "goalsConceded": 22,
+        "shots": 141,
+        "shotsOnTarget": 65,
+        "possession": 31.7,
+        "passesAccuracy": 68.22,
+        "fouls": 195,
+        "yellowCards": 55,
+        "redCards": 0
+      },
+      {
         "team": "뉴캐슬 유나이티드",
         "goals": 28,
         "goalsConceded": 25,
@@ -4397,18 +4409,6 @@
         "fouls": 232,
         "yellowCards": 39,
         "redCards": 1
-      },
-      {
-        "team": "헐 시티",
-        "goals": 23,
-        "goalsConceded": 22,
-        "shots": 141,
-        "shotsOnTarget": 65,
-        "possession": 31.7,
-        "passesAccuracy": 68.22,
-        "fouls": 195,
-        "yellowCards": 55,
-        "redCards": 0
       },
       {
         "team": "토트넘 홋스퍼",
@@ -4459,18 +4459,6 @@
         "redCards": 2
       },
       {
-        "team": "선덜랜드",
-        "goals": 16,
-        "goalsConceded": 27,
-        "shots": 133,
-        "shotsOnTarget": 56,
-        "possession": 42.4,
-        "passesAccuracy": 76.1,
-        "fouls": 218,
-        "yellowCards": 34,
-        "redCards": 4
-      },
-      {
         "team": "맨체스터 유나이티드",
         "goals": 27,
         "goalsConceded": 39,
@@ -4483,16 +4471,16 @@
         "redCards": 2
       },
       {
-        "team": "크리스털 팰리스",
-        "goals": 23,
-        "goalsConceded": 41,
-        "shots": 136,
-        "shotsOnTarget": 63,
-        "possession": 42.6,
-        "passesAccuracy": 78.21,
-        "fouls": 201,
-        "yellowCards": 37,
-        "redCards": 2
+        "team": "선덜랜드",
+        "goals": 16,
+        "goalsConceded": 27,
+        "shots": 133,
+        "shotsOnTarget": 56,
+        "possession": 42.4,
+        "passesAccuracy": 76.1,
+        "fouls": 218,
+        "yellowCards": 34,
+        "redCards": 4
       },
       {
         "team": "풀럼",
@@ -4504,6 +4492,18 @@
         "passesAccuracy": 84.98,
         "fouls": 192,
         "yellowCards": 36,
+        "redCards": 2
+      },
+      {
+        "team": "크리스털 팰리스",
+        "goals": 23,
+        "goalsConceded": 41,
+        "shots": 136,
+        "shotsOnTarget": 63,
+        "possession": 42.6,
+        "passesAccuracy": 78.21,
+        "fouls": 201,
+        "yellowCards": 37,
         "redCards": 2
       },
       {
@@ -4853,7 +4853,7 @@
     ]
   },
   "EFL": {
-    "updatedAt": "2027-01-02T16:01:45.264Z",
+    "updatedAt": "2027-01-02T16:21:28.483Z",
     "seasonCode": "Gpa6",
     "rows": [
       {
@@ -5721,7 +5721,7 @@
     ]
   },
   "LALIGA": {
-    "updatedAt": "2027-01-02T16:01:48.323Z",
+    "updatedAt": "2027-01-02T16:21:31.673Z",
     "seasonCode": "AKz3",
     "rows": [
       {
@@ -6501,7 +6501,7 @@
     ]
   },
   "BUNDESLIGA": {
-    "updatedAt": "2027-01-02T16:01:51.191Z",
+    "updatedAt": "2027-01-02T16:21:34.663Z",
     "seasonCode": "QAF5",
     "rows": [
       {
@@ -7237,18 +7237,18 @@
     ]
   },
   "SERIEA": {
-    "updatedAt": "2027-01-02T16:01:54.029Z",
+    "updatedAt": "2027-01-02T16:21:37.677Z",
     "seasonCode": "YUEy",
     "rows": [
       {
         "team": "라치오",
         "rank": 1,
-        "played": 16,
+        "played": 17,
         "win": 13,
         "loss": 1,
         "draw": 3,
         "pts": 42,
-        "gd": 25
+        "gd": 22
       },
       {
         "team": "인테르나치오날레",
@@ -7333,12 +7333,12 @@
       {
         "team": "토리노",
         "rank": 10,
-        "played": 16,
+        "played": 17,
         "win": 6,
         "loss": 7,
         "draw": 4,
         "pts": 22,
-        "gd": -3
+        "gd": -2
       },
       {
         "team": "나폴리",
@@ -7393,12 +7393,12 @@
       {
         "team": "피오렌티나",
         "rank": 16,
-        "played": 16,
+        "played": 17,
         "win": 4,
         "loss": 10,
         "draw": 3,
         "pts": 15,
-        "gd": -13
+        "gd": -10
       },
       {
         "team": "레체",
@@ -7433,25 +7433,25 @@
       {
         "team": "베네치아",
         "rank": 20,
-        "played": 16,
+        "played": 17,
         "win": 3,
         "loss": 12,
         "draw": 2,
         "pts": 11,
-        "gd": -17
+        "gd": -18
       }
     ],
     "teamRecords": [
       {
         "team": "라치오",
-        "goals": 40,
-        "goalsConceded": 15,
-        "shots": 174,
-        "shotsOnTarget": 79,
-        "possession": 54.3,
+        "goals": 42,
+        "goalsConceded": 20,
+        "shots": 187,
+        "shotsOnTarget": 84,
+        "possession": 54.5,
         "passesAccuracy": 85.15,
-        "fouls": 177,
-        "yellowCards": 26,
+        "fouls": 188,
+        "yellowCards": 29,
         "redCards": 1
       },
       {
@@ -7552,14 +7552,14 @@
       },
       {
         "team": "토리노",
-        "goals": 22,
-        "goalsConceded": 25,
-        "shots": 140,
-        "shotsOnTarget": 62,
-        "possession": 48.1,
-        "passesAccuracy": 81.54,
-        "fouls": 168,
-        "yellowCards": 20,
+        "goals": 24,
+        "goalsConceded": 26,
+        "shots": 148,
+        "shotsOnTarget": 66,
+        "possession": 48.9,
+        "passesAccuracy": 81.93,
+        "fouls": 175,
+        "yellowCards": 22,
         "redCards": 1
       },
       {
@@ -7624,14 +7624,14 @@
       },
       {
         "team": "피오렌티나",
-        "goals": 21,
-        "goalsConceded": 34,
-        "shots": 201,
-        "shotsOnTarget": 88,
-        "possession": 47.6,
-        "passesAccuracy": 84.73,
-        "fouls": 199,
-        "yellowCards": 32,
+        "goals": 26,
+        "goalsConceded": 36,
+        "shots": 215,
+        "shotsOnTarget": 96,
+        "possession": 47.3,
+        "passesAccuracy": 84.67,
+        "fouls": 215,
+        "yellowCards": 34,
         "redCards": 1
       },
       {
@@ -7672,14 +7672,14 @@
       },
       {
         "team": "베네치아",
-        "goals": 11,
-        "goalsConceded": 28,
-        "shots": 157,
-        "shotsOnTarget": 62,
-        "possession": 49.7,
-        "passesAccuracy": 84.37,
-        "fouls": 158,
-        "yellowCards": 37,
+        "goals": 12,
+        "goalsConceded": 30,
+        "shots": 167,
+        "shotsOnTarget": 68,
+        "possession": 49.1,
+        "passesAccuracy": 84.01,
+        "fouls": 164,
+        "yellowCards": 39,
         "redCards": 0
       }
     ],
@@ -7729,6 +7729,17 @@
         "country": "프랑스"
       },
       {
+        "name": "마테오 펠레그리노",
+        "team": "피오렌티나",
+        "pos": "FW",
+        "played": 17,
+        "goals": 10,
+        "assists": 0,
+        "yellowCards": 2,
+        "redCards": 0,
+        "country": "아르헨티나"
+      },
+      {
         "name": "안토니오 라이몬도",
         "team": "프로시노네",
         "pos": "FW",
@@ -7751,15 +7762,15 @@
         "country": "아르헨티나"
       },
       {
-        "name": "마테오 펠레그리노",
-        "team": "피오렌티나",
-        "pos": "FW",
-        "played": 16,
+        "name": "다비데 프라테시",
+        "team": "라치오",
+        "pos": "MF",
+        "played": 17,
         "goals": 7,
-        "assists": 0,
-        "yellowCards": 2,
+        "assists": 1,
+        "yellowCards": 0,
         "redCards": 0,
-        "country": "아르헨티나"
+        "country": "이탈리아"
       },
       {
         "name": "아드리앙 라비오",
@@ -7776,23 +7787,12 @@
         "name": "구스타프 이삭센",
         "team": "라치오",
         "pos": "FW",
-        "played": 16,
+        "played": 17,
         "goals": 6,
         "assists": 4,
         "yellowCards": 1,
         "redCards": 0,
         "country": "덴마크"
-      },
-      {
-        "name": "다비데 프라테시",
-        "team": "라치오",
-        "pos": "MF",
-        "played": 16,
-        "goals": 6,
-        "assists": 1,
-        "yellowCards": 0,
-        "redCards": 0,
-        "country": "이탈리아"
       },
       {
         "name": "밀루틴 오스마이치",
@@ -7820,7 +7820,7 @@
         "name": "마티아 자카니",
         "team": "라치오",
         "pos": "MF",
-        "played": 14,
+        "played": 15,
         "goals": 5,
         "assists": 7,
         "yellowCards": 4,
@@ -7971,6 +7971,17 @@
         "country": "벨기에"
       },
       {
+        "name": "알리우 니예",
+        "team": "피오렌티나",
+        "pos": "FW",
+        "played": 15,
+        "goals": 3,
+        "assists": 3,
+        "yellowCards": 2,
+        "redCards": 0,
+        "country": "스웨덴"
+      },
+      {
         "name": "곤살루 하무스",
         "team": "밀란",
         "pos": "FW",
@@ -8002,22 +8013,11 @@
         "yellowCards": 1,
         "redCards": 0,
         "country": "이탈리아"
-      },
-      {
-        "name": "알리우 니예",
-        "team": "피오렌티나",
-        "pos": "FW",
-        "played": 14,
-        "goals": 3,
-        "assists": 2,
-        "yellowCards": 2,
-        "redCards": 0,
-        "country": "스웨덴"
       }
     ]
   },
   "LIGUE1": {
-    "updatedAt": "2027-01-02T16:01:57.062Z",
+    "updatedAt": "2027-01-02T16:21:40.456Z",
     "seasonCode": "yEGP",
     "rows": [
       {
@@ -8753,7 +8753,7 @@
     ]
   },
   "EREDIVISIE": {
-    "updatedAt": "2027-01-02T16:02:00.249Z",
+    "updatedAt": "2027-01-02T16:21:43.602Z",
     "seasonCode": "rY5l",
     "rows": [
       {
@@ -10519,7 +10519,7 @@
     ]
   },
   "SCOTLAND": {
-    "updatedAt": "2027-01-02T16:02:06.082Z",
+    "updatedAt": "2027-01-02T16:21:49.653Z",
     "seasonCode": "tcRg",
     "rows": [
       {
@@ -10573,8 +10573,18 @@
         "gd": 3
       },
       {
-        "team": "하이버니언",
+        "team": "머더웰",
         "rank": 6,
+        "played": 21,
+        "win": 6,
+        "loss": 9,
+        "draw": 7,
+        "pts": 25,
+        "gd": -6
+      },
+      {
+        "team": "하이버니언",
+        "rank": 7,
         "played": 20,
         "win": 7,
         "loss": 11,
@@ -10584,7 +10594,7 @@
       },
       {
         "team": "던디",
-        "rank": 7,
+        "rank": 8,
         "played": 22,
         "win": 7,
         "loss": 12,
@@ -10593,23 +10603,13 @@
         "gd": -15
       },
       {
-        "team": "머더웰",
-        "rank": 8,
-        "played": 21,
-        "win": 5,
-        "loss": 9,
-        "draw": 8,
-        "pts": 23,
-        "gd": -6
-      },
-      {
         "team": "세인트 존스턴",
         "rank": 9,
         "played": 20,
         "win": 5,
-        "loss": 8,
-        "draw": 8,
-        "pts": 23,
+        "loss": 9,
+        "draw": 7,
+        "pts": 22,
         "gd": -7
       },
       {
@@ -10705,6 +10705,18 @@
         "redCards": 0
       },
       {
+        "team": "머더웰",
+        "goals": 24,
+        "goalsConceded": 30,
+        "shots": 197,
+        "shotsOnTarget": 89,
+        "possession": 51.4,
+        "passesAccuracy": 84.88,
+        "fouls": 236,
+        "yellowCards": 35,
+        "redCards": 3
+      },
+      {
         "team": "하이버니언",
         "goals": 23,
         "goalsConceded": 31,
@@ -10726,18 +10738,6 @@
         "passesAccuracy": 74.54,
         "fouls": 227,
         "yellowCards": 28,
-        "redCards": 3
-      },
-      {
-        "team": "머더웰",
-        "goals": 24,
-        "goalsConceded": 30,
-        "shots": 197,
-        "shotsOnTarget": 89,
-        "possession": 51.4,
-        "passesAccuracy": 84.88,
-        "fouls": 236,
-        "yellowCards": 35,
         "redCards": 3
       },
       {
@@ -11123,7 +11123,7 @@
     ]
   },
   "DENMARK": {
-    "updatedAt": "2027-01-02T16:02:09.277Z",
+    "updatedAt": "2027-01-02T16:21:52.460Z",
     "seasonCode": "ut8A",
     "rows": [
       {
@@ -11727,7 +11727,7 @@
     ]
   },
   "SAUDI": {
-    "updatedAt": "2027-01-02T16:02:12.089Z",
+    "updatedAt": "2027-01-02T16:21:55.746Z",
     "seasonCode": "mNWf",
     "rows": [
       {
@@ -12463,7 +12463,7 @@
     ]
   },
   "J1": {
-    "updatedAt": "2027-01-02T16:02:15.413Z",
+    "updatedAt": "2027-01-02T16:21:58.582Z",
     "seasonCode": "sxaF",
     "rows": [
       {
@@ -13243,7 +13243,7 @@
     ]
   },
   "UCL": {
-    "updatedAt": "2027-01-02T16:02:18.455Z",
+    "updatedAt": "2027-01-02T16:22:01.484Z",
     "seasonCode": "SwZB",
     "rows": [
       {
@@ -14375,7 +14375,7 @@
     ]
   },
   "UEL": {
-    "updatedAt": "2027-01-02T16:02:21.215Z",
+    "updatedAt": "2027-01-02T16:22:04.281Z",
     "seasonCode": "zKAT",
     "rows": [
       {
@@ -15507,7 +15507,7 @@
     ]
   },
   "UECL": {
-    "updatedAt": "2027-01-02T16:02:24.361Z",
+    "updatedAt": "2027-01-02T16:22:07.278Z",
     "seasonCode": "cKUe",
     "rows": [
       {
@@ -16639,7 +16639,7 @@
     ]
   },
   "ACL": {
-    "updatedAt": "2027-01-02T16:02:27.235Z",
+    "updatedAt": "2027-01-02T16:22:10.548Z",
     "seasonCode": "oNJx",
     "rows": [
       {
@@ -17715,7 +17715,7 @@
     ]
   },
   "ACL2": {
-    "updatedAt": "2027-01-02T16:02:30.140Z",
+    "updatedAt": "2027-01-02T16:22:13.533Z",
     "seasonCode": "PtcK",
     "rows": [
       {
@@ -18791,7 +18791,7 @@
     ]
   },
   "WORLDCUP": {
-    "updatedAt": "2027-01-02T16:02:33.488Z",
+    "updatedAt": "2027-01-02T16:22:16.488Z",
     "seasonCode": "3F9X",
     "rows": [
       {
@@ -20235,7 +20235,7 @@
     ]
   },
   "AFRICACUP": {
-    "updatedAt": "2027-01-02T16:02:36.097Z",
+    "updatedAt": "2027-01-02T16:22:19.412Z",
     "seasonCode": "GZMA",
     "rows": [
       {
@@ -21127,7 +21127,7 @@
     ]
   },
   "U17WORLDCUP": {
-    "updatedAt": "2027-01-02T16:02:39.228Z",
+    "updatedAt": "2027-01-02T16:22:22.587Z",
     "seasonCode": "LjKn",
     "rows": [
       {
@@ -22571,7 +22571,7 @@
     ]
   },
   "CONCACAFCUP": {
-    "updatedAt": "2027-01-02T16:02:42.130Z",
+    "updatedAt": "2027-01-02T16:22:25.383Z",
     "seasonCode": "G9oo",
     "rows": [
       {
@@ -23505,7 +23505,7 @@
     ]
   },
   "UNL": {
-    "updatedAt": "2027-01-02T16:02:45.162Z",
+    "updatedAt": "2027-01-02T16:22:28.456Z",
     "seasonCode": "0Eel",
     "rows": [
       {
@@ -25087,7 +25087,7 @@
     ]
   },
   "WCQUEFA": {
-    "updatedAt": "2027-01-02T16:02:48.304Z",
+    "updatedAt": "2027-01-02T16:22:31.694Z",
     "seasonCode": "lbrT",
     "rows": [
       {
@@ -26669,7 +26669,7 @@
     ]
   },
   "WCQAFC": {
-    "updatedAt": "2027-01-02T16:02:51.367Z",
+    "updatedAt": "2027-01-02T16:22:34.317Z",
     "seasonCode": "ECsm",
     "rows": [
       {
@@ -27837,7 +27837,7 @@
     ]
   },
   "ASIANCUP": {
-    "updatedAt": "2027-01-02T16:02:54.131Z",
+    "updatedAt": "2027-01-02T16:22:37.639Z",
     "seasonCode": "h5za",
     "rows": [
       {
@@ -28639,7 +28639,7 @@
     ]
   },
   "U17ASIANCUP": {
-    "updatedAt": "2027-01-02T16:02:57.331Z",
+    "updatedAt": "2027-01-02T16:22:40.234Z",
     "seasonCode": "W0Pm",
     "rows": [
       {
@@ -29324,7 +29324,7 @@
     ]
   },
   "U20ASIANCUP": {
-    "updatedAt": "2027-01-02T16:03:00.357Z",
+    "updatedAt": "2027-01-02T16:22:43.686Z",
     "seasonCode": "fVyG",
     "rows": [
       {
@@ -29669,7 +29669,7 @@
     "players": []
   },
   "U23ASIANCUP": {
-    "updatedAt": "2027-01-02T16:03:03.513Z",
+    "updatedAt": "2027-01-02T16:22:46.552Z",
     "seasonCode": "Ui6E",
     "rows": [
       {
@@ -30377,7 +30377,7 @@
     ]
   },
   "WOMENASIANCUP": {
-    "updatedAt": "2027-01-02T16:03:06.163Z",
+    "updatedAt": "2027-01-02T16:22:49.374Z",
     "seasonCode": "HlL4",
     "rows": [
       {
@@ -30993,7 +30993,7 @@
     ]
   },
   "U20WOMENASIANCUP": {
-    "updatedAt": "2027-01-02T16:03:09.449Z",
+    "updatedAt": "2027-01-02T16:22:52.318Z",
     "seasonCode": "BMHu",
     "rows": [
       {
@@ -31609,7 +31609,7 @@
     ]
   },
   "AFFCUP": {
-    "updatedAt": "2027-01-02T16:03:12.060Z",
+    "updatedAt": "2027-01-02T16:22:55.451Z",
     "seasonCode": "lOl0",
     "rows": [
       {
@@ -32179,7 +32179,7 @@
     ]
   },
   "E1MEN": {
-    "updatedAt": "2027-01-02T16:03:15.344Z",
+    "updatedAt": "2027-01-02T16:22:58.305Z",
     "seasonCode": "uqX4",
     "rows": [
       {
@@ -32607,7 +32607,7 @@
     ]
   },
   "E1WOMEN": {
-    "updatedAt": "2027-01-02T16:03:18.099Z",
+    "updatedAt": "2027-01-02T16:23:01.419Z",
     "seasonCode": "fIhY",
     "rows": [
       {
@@ -32919,7 +32919,7 @@
     ]
   },
   "COPAAMERICA": {
-    "updatedAt": "2027-01-02T16:03:21.462Z",
+    "updatedAt": "2027-01-02T16:23:04.635Z",
     "seasonCode": "2bjq",
     "rows": [
       {
@@ -33627,7 +33627,7 @@
     ]
   },
   "CLUBWORLDCUP": {
-    "updatedAt": "2027-01-02T16:03:24.470Z",
+    "updatedAt": "2027-01-02T16:23:07.387Z",
     "seasonCode": "o2Rl",
     "rows": [
       {
@@ -34703,7 +34703,7 @@
     ]
   },
   "UEFAEURO": {
-    "updatedAt": "2027-01-02T16:03:27.029Z",
+    "updatedAt": "2027-01-02T16:23:10.483Z",
     "seasonCode": "bNU9",
     "rows": [
       {
@@ -35595,7 +35595,7 @@
     ]
   },
   "U20WORLDCUP": {
-    "updatedAt": "2027-01-02T16:03:30.282Z",
+    "updatedAt": "2027-01-02T16:23:13.383Z",
     "seasonCode": "o26O",
     "rows": [
       {
@@ -36487,7 +36487,7 @@
     ]
   },
   "U20WOMENWORLDCUP": {
-    "updatedAt": "2027-01-02T16:03:33.309Z",
+    "updatedAt": "2027-01-02T16:23:16.545Z",
     "seasonCode": "0Lw5",
     "rows": [
       {
@@ -37379,7 +37379,7 @@
     ]
   },
   "U17WOMENASIANCUP": {
-    "updatedAt": "2027-01-02T16:03:36.099Z",
+    "updatedAt": "2027-01-02T16:23:19.419Z",
     "seasonCode": "IO5T",
     "rows": [
       {
